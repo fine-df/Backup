@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070154 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070155 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,213 +10,82 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- type: vless
-  encryption: none
-  udp: true
-  name: 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
-  server: ev.zoom.us
-  client-fingerprint: chrome
-  uuid: c9b4fb55-1634-436f-beb7-3b1db5b0131d
-  network: ws
-  port: 8443
-  ws-opts:
-    path: /free-server.techsonic.dev
-    headers:
-      Host: free-server.techsonic.dev
-  servername: free-server.techsonic.dev
+- encryption: none
   tls: true
-- type: vless
-  encryption: none
-  udp: true
-  name: 🇺🇸 United States, Newark (Central Business District) | [BL]
-  server: 48.102.201.124
-  client-fingerprint: firefox
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  reality-opts:
-    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
-    short-id: a16c828fc2b70207
-  network: tcp
-  port: 443
-  flow: xtls-rprx-vision
-  servername: lesson11.schoolpizorbz.xyz
-  tls: true
-- type: vless
-  encryption: none
-  udp: true
-  name: 🇺🇸 United States, Orem | [BL] [f2c35cd3]
+  type: vless
   server: 177.202.76.30
   client-fingerprint: firefox
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  servername: lesson14.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  network: tcp
   reality-opts:
     public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
     short-id: d52f9a703c9bf2d9
-  network: tcp
-  port: 443
   flow: xtls-rprx-vision
-  servername: lesson14.schoolpizorbz.xyz
+  name: 🇺🇸 United States, Orem | [BL] [f2c35cd3]
+- encryption: none
   tls: true
-- type: vless
-  encryption: none
-  udp: true
-  name: 🇺🇸 United States, Orem | [BL] [78de88fa]
+  type: vless
   server: lesson14.schoolpizorbz.xyz
   client-fingerprint: firefox
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  servername: lesson14.schoolpizorbz.xyz
+  port: 443
+  udp: true
+  network: tcp
   reality-opts:
     public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
     short-id: d52f9a703c9bf2d9
-  network: tcp
-  port: 443
   flow: xtls-rprx-vision
-  servername: lesson14.schoolpizorbz.xyz
+  name: 🇺🇸 United States, Orem | [BL] [78de88fa]
+- encryption: none
   tls: true
-- type: vless
-  name: 🇨🇦 Canada, Vancouver | [BL] [b592b293]
-  server: 172.67.219.189
-  port: 443
-  udp: true
-  uuid: d027b485-4e11-4485-9d0f-2ef1f1129eff
-  encryption: none
-  tls: true
-  servername: cdn4.salamfox.ir
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /d027b485-4e11-4485-9d0f-2ef1f1129eff
-    headers:
-      Host: cdn4.salamfox.ir
-- type: vless
-  name: 🇨🇦 Canada, Vancouver | [BL] [5c26a320]
-  server: 172.67.219.189
-  port: 443
-  udp: true
-  uuid: d027b485-4e11-4485-9d0f-2ef1f1129eff
-  encryption: none
-  tls: true
-  servername: cdn4.salamfox.ir
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /d027b485-4e11-4485-9d0f-2ef1f1129eff
-    headers:
-      Host: cdn4.salamfox.ir
-- type: vless
-  name: 🇳🇱 The Netherlands | 🌐 | [BL] [d716adc6]
-  server: 104.18.151.231
-  port: 443
-  udp: true
-  uuid: eaf76557-2219-4799-8171-d7020adfefd0
-  encryption: none
-  tls: true
-  servername: workers.retaxay188.workers.dev
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: workers.retaxay188.workers.dev
-- type: vless
-  name: 🇳🇱 The Netherlands | 🌐 | [BL] [933ea1d9]
-  server: 104.18.151.231
-  port: 443
-  udp: true
-  uuid: eaf76557-2219-4799-8171-d7020adfefd0
-  encryption: none
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    headers:
-      Host: shiny-base-4d9a.mifolan4697928.workers.dev
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [8fdbf26e]
-  server: 104.17.70.206
-  port: 8443
-  udp: true
-  uuid: 1acec266-04ee-4769-b96b-402358531dcb
-  encryption: none
-  tls: true
-  servername: highspeed.sahanwickramasinghe.com
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    headers:
-      Host: highspeed.sahanwickramasinghe.com
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2d665ab9]
-  server: 172.66.40.229
-  port: 8443
-  udp: true
-  uuid: 1acec266-04ee-4769-b96b-402358531dcb
-  encryption: none
-  tls: true
-  servername: highspeed.sahanwickramasinghe.com
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    headers:
-      Host: highspeed.sahanwickramasinghe.com
-- type: vless
-  name: 🇫🇷 France | 🌐 | [BL] [36b82c85]
+  type: vless
   server: 108.159.247.2
-  port: 443
-  udp: true
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  encryption: none
-  tls: true
-  servername: d1aedflfr97jes.cloudfront.net
   client-fingerprint: chrome
-  network: ws
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  servername: d1aedflfr97jes.cloudfront.net
+  port: 443
   ws-opts:
     path: /
     headers:
       Host: d1aedflfr97jes.cloudfront.net
-- type: vless
-  name: 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  server: 108.158.198.2
-  port: 443
   udp: true
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  encryption: none
-  tls: true
-  servername: dkfsoyk9ju2as.cloudfront.net
-  client-fingerprint: chrome
   network: ws
+  name: 🇫🇷 France | 🌐 | [BL] [36b82c85]
+- encryption: none
+  tls: true
+  type: vless
+  server: 108.158.198.2
+  client-fingerprint: chrome
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  servername: dkfsoyk9ju2as.cloudfront.net
+  port: 443
   ws-opts:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
+  udp: true
+  network: ws
+  name: 🇫🇷 France | 🌐 | [BL] [fe637a8e]
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
-  - 🇺🇸 United States, Newark (Central Business District) | [BL]
   - 🇺🇸 United States, Orem | [BL] [f2c35cd3]
   - 🇺🇸 United States, Orem | [BL] [78de88fa]
-  - 🇨🇦 Canada, Vancouver | [BL] [b592b293]
-  - 🇨🇦 Canada, Vancouver | [BL] [5c26a320]
-  - 🇳🇱 The Netherlands | 🌐 | [BL] [d716adc6]
-  - 🇳🇱 The Netherlands | 🌐 | [BL] [933ea1d9]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [8fdbf26e]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2d665ab9]
   - 🇫🇷 France | 🌐 | [BL] [36b82c85]
   - 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  default-selected: 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
+  default-selected: 🇺🇸 United States, Orem | [BL] [f2c35cd3]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇳🇱 The Netherlands, Amsterdam | 🌐 | [BL]
-  - 🇺🇸 United States, Newark (Central Business District) | [BL]
   - 🇺🇸 United States, Orem | [BL] [f2c35cd3]
   - 🇺🇸 United States, Orem | [BL] [78de88fa]
-  - 🇨🇦 Canada, Vancouver | [BL] [b592b293]
-  - 🇨🇦 Canada, Vancouver | [BL] [5c26a320]
-  - 🇳🇱 The Netherlands | 🌐 | [BL] [d716adc6]
-  - 🇳🇱 The Netherlands | 🌐 | [BL] [933ea1d9]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [8fdbf26e]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2d665ab9]
   - 🇫🇷 France | 🌐 | [BL] [36b82c85]
   - 🇫🇷 France | 🌐 | [BL] [fe637a8e]
   url: https://play.google.com/store
