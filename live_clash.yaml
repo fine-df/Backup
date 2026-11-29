@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070155 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070156 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,84 +10,258 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- encryption: none
-  tls: true
-  type: vless
-  server: 177.202.76.30
-  client-fingerprint: firefox
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  servername: lesson14.schoolpizorbz.xyz
-  port: 443
-  udp: true
-  network: tcp
-  reality-opts:
-    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
-    short-id: d52f9a703c9bf2d9
-  flow: xtls-rprx-vision
-  name: 🇺🇸 United States, Orem | [BL] [f2c35cd3]
-- encryption: none
-  tls: true
-  type: vless
-  server: lesson14.schoolpizorbz.xyz
-  client-fingerprint: firefox
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  servername: lesson14.schoolpizorbz.xyz
-  port: 443
-  udp: true
-  network: tcp
-  reality-opts:
-    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
-    short-id: d52f9a703c9bf2d9
-  flow: xtls-rprx-vision
-  name: 🇺🇸 United States, Orem | [BL] [78de88fa]
-- encryption: none
-  tls: true
-  type: vless
-  server: 108.159.247.2
+- tls: true
   client-fingerprint: chrome
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  servername: d1aedflfr97jes.cloudfront.net
   port: 443
+  servername: d1aedflfr97jes.cloudfront.net
+  encryption: none
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  network: ws
   ws-opts:
     path: /
     headers:
       Host: d1aedflfr97jes.cloudfront.net
   udp: true
-  network: ws
-  name: 🇫🇷 France | 🌐 | [BL] [36b82c85]
-- encryption: none
-  tls: true
   type: vless
-  server: 108.158.198.2
+  name: 🇫🇷 France | 🌐 | [BL] [36b82c85]
+  server: 108.159.247.2
+- tls: true
   client-fingerprint: chrome
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  servername: dkfsoyk9ju2as.cloudfront.net
   port: 443
+  servername: dkfsoyk9ju2as.cloudfront.net
+  encryption: none
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  network: ws
   ws-opts:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
   udp: true
-  network: ws
+  type: vless
   name: 🇫🇷 France | 🌐 | [BL] [fe637a8e]
+  server: 108.158.198.2
+- type: vless
+  name: 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [8293d67d]
+  server: 141.193.213.20
+  port: 8443
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  encryption: none
+  tls: true
+  servername: speed.dulacloud.store
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /dula
+    headers:
+      Host: speed.dulacloud.store
+- type: vless
+  name: 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [ba24ea67]
+  server: 141.193.213.20
+  port: 8443
+  udp: true
+  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
+  encryption: none
+  tls: true
+  servername: speed.dulacloud.store
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /dula
+    headers:
+      Host: speed.dulacloud.store
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [c964c763]
+  server: 104.17.70.206
+  port: 8443
+  udp: true
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  encryption: none
+  tls: true
+  servername: free.sahanwickramasinghe.com
+  client-fingerprint: ios
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.com
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [3c31b30b]
+  server: 104.17.70.206
+  port: 8443
+  udp: true
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  encryption: none
+  tls: true
+  servername: free.sahanwickramasinghe.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.sahanwickramasinghe.com
+- type: vless
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [6749a93c]
+  server: 141.193.213.21
+  port: 8443
+  udp: true
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  encryption: none
+  tls: true
+  servername: matrix.learnpodedu.com
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    headers:
+      Host: matrix.learnpodedu.com
+- type: vless
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [da3a8581]
+  server: news.zoom.us
+  port: 8443
+  udp: true
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  encryption: none
+  tls: true
+  servername: matrix.learnpodedu.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    headers:
+      Host: matrix.learnpodedu.com
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [54c566eb]
+  server: 104.27.97.42
+  port: 8443
+  udp: true
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
+  encryption: none
+  tls: true
+  servername: free.sahanwickramasinghe.com
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.sahanwickramasinghe.com
+- type: vless
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [e93104fe]
+  server: 141.193.213.21
+  port: 8443
+  udp: true
+  uuid: 4d8d9640-7cc7-4c55-ba54-6ce0d1709541
+  encryption: none
+  tls: true
+  servername: matrix.learnpodedu.com
+  network: ws
+  ws-opts:
+    headers:
+      Host: matrix.learnpodedu.com
+- type: vless
+  name: 🇭🇰 Hong Kong | 🌐 | [BL] [583dd8ae]
+  server: free.fugui.lol
+  port: 54075
+  udp: true
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+  encryption: none
+  tls: true
+  servername: swdist.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: ios
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  network: tcp
+- type: vless
+  name: 🇪🇪 Estonia, Tallinn | [BL] [49f15c1a]
+  server: 196.198.111.189
+  port: 8443
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  encryption: none
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+- type: vless
+  name: 🌐 Anycast-IP | 🇩🇪 🇬🇧 | [BL]
+  server: 18.193.69.87
+  port: 443
+  udp: true
+  uuid: 632a4f96-e02f-4f9f-a995-8a5f1ffffd04
+  encryption: none
+  tls: true
+  servername: www.amazon.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: B2ZQo5nrMuDMDePWEcLkJB41hYRMkguc6FzbMm4cYyI
+  network: tcp
+- type: vless
+  name: 🇪🇪 Estonia, Tallinn | [BL] [cb971cb0]
+  server: 196.198.111.173
+  port: 8443
+  udp: true
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  encryption: none
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+- type: vless
+  name: 🇭🇰 Hong Kong | 🌐 | [BL] [12fc17f7]
+  server: free.fugui.lol
+  port: 54075
+  udp: true
+  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+  encryption: none
+  tls: true
+  servername: swdist.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  network: tcp
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States, Orem | [BL] [f2c35cd3]
-  - 🇺🇸 United States, Orem | [BL] [78de88fa]
   - 🇫🇷 France | 🌐 | [BL] [36b82c85]
   - 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  default-selected: 🇺🇸 United States, Orem | [BL] [f2c35cd3]
+  - 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [8293d67d]
+  - 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [ba24ea67]
+  - 🇩🇪 Germany | 🌐 | [BL] [c964c763]
+  - 🇩🇪 Germany | 🌐 | [BL] [3c31b30b]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [6749a93c]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [da3a8581]
+  - 🇩🇪 Germany | 🌐 | [BL] [54c566eb]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [e93104fe]
+  - 🇭🇰 Hong Kong | 🌐 | [BL] [583dd8ae]
+  - 🇪🇪 Estonia, Tallinn | [BL] [49f15c1a]
+  - 🌐 Anycast-IP | 🇩🇪 🇬🇧 | [BL]
+  - 🇪🇪 Estonia, Tallinn | [BL] [cb971cb0]
+  - 🇭🇰 Hong Kong | 🌐 | [BL] [12fc17f7]
+  default-selected: 🇫🇷 France | 🌐 | [BL] [36b82c85]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States, Orem | [BL] [f2c35cd3]
-  - 🇺🇸 United States, Orem | [BL] [78de88fa]
   - 🇫🇷 France | 🌐 | [BL] [36b82c85]
   - 🇫🇷 France | 🌐 | [BL] [fe637a8e]
+  - 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [8293d67d]
+  - 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [ba24ea67]
+  - 🇩🇪 Germany | 🌐 | [BL] [c964c763]
+  - 🇩🇪 Germany | 🌐 | [BL] [3c31b30b]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [6749a93c]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [da3a8581]
+  - 🇩🇪 Germany | 🌐 | [BL] [54c566eb]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [e93104fe]
+  - 🇭🇰 Hong Kong | 🌐 | [BL] [583dd8ae]
+  - 🇪🇪 Estonia, Tallinn | [BL] [49f15c1a]
+  - 🌐 Anycast-IP | 🇩🇪 🇬🇧 | [BL]
+  - 🇪🇪 Estonia, Tallinn | [BL] [cb971cb0]
+  - 🇭🇰 Hong Kong | 🌐 | [BL] [12fc17f7]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
