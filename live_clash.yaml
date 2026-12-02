@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070160 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070161 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,254 +10,168 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- servername: www.tradingview.com
-  server: 83.243.86.189
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
-  tls: true
+- tls: true
   network: tcp
-  type: vless
-  port: 443
+  server: 83.243.86.189
   reality-opts:
     public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
     short-id: 3d6eb45b18abfd6a
   client-fingerprint: chrome
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  encryption: none
+  udp: true
   name: 🇫🇷 France, Paris | [BL] [33fb1abd]
-  udp: true
+  servername: www.tradingview.com
+  type: vless
+  port: 443
+- tls: true
+  flow: xtls-rprx-vision
+  network: tcp
+  server: 178.172.227.228
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  client-fingerprint: firefox
+  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
   encryption: none
-- type: vless
+  udp: true
   name: 🇧🇾 Belarus, Bol’shoye Stiklevo | [BL] [639e01ef]
-  server: 178.172.227.228
-  port: 10444
-  udp: true
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
-  encryption: none
-  tls: true
   servername: ads.x5.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
-    short-id: 8debcf36f1cc69ff
-  network: tcp
-- type: vless
-  name: 🇧🇾 Belarus, Bol’shoye Stiklevo | [BL] [b50919fb]
-  server: 178.172.227.228
+  type: vless
   port: 10444
-  udp: true
-  uuid: b6e5dc56-836f-48c1-9163-b0b0b43b647d
-  encryption: none
-  tls: true
-  servername: ads.x5.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: safari
-  reality-opts:
-    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
-    short-id: 8debcf36f1cc69ff
-  network: tcp
-- type: vless
-  name: 🇫🇮 Finland, Helsinki | [BL] [fa6c3866]
-  server: 92.242.165.10
-  port: 2083
-  udp: true
-  uuid: 75b517db-1f97-4bda-a479-863d988c31a0
-  encryption: none
-  tls: true
-  servername: speedtestmark.com
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /vless-ws
-- type: vless
-  name: 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  server: 108.158.198.2
-  port: 443
-  udp: true
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  encryption: none
-  tls: true
-  servername: dkfsoyk9ju2as.cloudfront.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
+- ws-opts:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
-- type: vless
-  name: 🇨🇦 Canada, Montreal | [BL]
-  server: 66.163.113.197
-  port: 443
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  encryption: none
   tls: true
-  servername: kuruish.org
-  network: tcp
-- type: vless
+  network: ws
+  server: 108.158.198.2
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  encryption: none
+  udp: true
   name: 🇫🇷 France | 🌐 | [BL] [817f433f]
-  server: 108.158.198.2
-  port: 443
-  udp: true
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  encryption: none
-  tls: true
   servername: dkfsoyk9ju2as.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-- type: vless
-  name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [02abd2a4]
-  server: 31.77.9.66
+  type: vless
   port: 443
-  udp: true
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  encryption: none
-  tls: true
-  servername: lesson36.schoolpizorbz.xyz
+- tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  network: tcp
+  server: 31.77.9.66
   reality-opts:
     public-key: Ab7oAUxKPnFWCtz_KKs1iUgAZyV8-AxbBo6ojcngQjM
     short-id: db0ba51484982eb2
+  client-fingerprint: firefox
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  encryption: none
+  udp: true
+  name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [02abd2a4]
+  servername: lesson36.schoolpizorbz.xyz
+  type: vless
+  port: 443
+- tls: true
+  flow: xtls-rprx-vision
   network: tcp
-- type: vless
+  server: 194.87.242.41
+  reality-opts:
+    public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
+    short-id: b0f839d2a5c7e146
+  client-fingerprint: ios
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
+  encryption: none
+  udp: true
   name: 🇫🇷 France, Paris | [BL] [711ff1f0]
-  server: 194.87.242.41
-  port: 443
-  udp: true
-  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
-  encryption: none
-  tls: true
   servername: stream.selectus.ru
+  type: vless
+  port: 443
+- tls: true
   flow: xtls-rprx-vision
+  network: tcp
+  server: 152.53.182.222
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
   client-fingerprint: ios
-  reality-opts:
-    public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
-    short-id: b0f839d2a5c7e146
-  network: tcp
-- type: vless
-  name: 🇫🇷 France | 🌐 | [BL] [be134715]
-  server: 108.159.202.2
-  port: 443
-  udp: true
-  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
   encryption: none
-  tls: true
-  servername: d1aedflfr97jes.cloudfront.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d1aedflfr97jes.cloudfront.net
-- type: vless
-  name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [51c32caf]
-  server: 185.71.216.177
-  port: 2089
   udp: true
-  uuid: e1eaef08-e4ff-4843-9926-c0c84a034bad
-  encryption: none
-  tls: true
-  servername: www.apple.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34
-    short-id: deccc6fac1ddb0ff
-  network: tcp
-- type: vless
-  name: 🇫🇮 Finland, Helsinki | [BL] [47acbb98]
-  server: 185.70.223.43
-  port: 443
-  udp: true
-  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
-  encryption: none
-  tls: true
-  servername: conf.emaar.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: safari
-  reality-opts:
-    public-key: n6uqg76Ky-Vl-HUDF_iwZTaK3L_iQ_YoFP92U8PPYS0
-    short-id: 6d2a8e5f1b9c3704
-  network: tcp
-- type: vless
-  name: 🇫🇮 Finland, Helsinki | [BL] [6d4e62f2]
-  server: 2.26.89.19
-  port: 443
-  udp: true
-  uuid: b8bc7065-dc18-4a1a-a376-e7385012cce9
-  encryption: none
-  tls: true
-  servername: assets-ms-38.ecom-ai-solutions.com
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-  reality-opts:
-    public-key: nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA
-    short-id: 7ad73ab960ab7556
-- type: vless
   name: 🇩🇪 Germany | 🌐 | [BL] [3cb9520f]
-  server: 152.53.182.222
-  port: 8443
-  udp: true
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-  encryption: none
-  tls: true
   servername: www.github.com
+  type: vless
+  port: 8443
+- tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: ios
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
   network: tcp
-- type: vless
-  name: 🇫🇷 France, Paris | [BL] [669e71aa]
   server: 194.87.242.41
-  port: 443
-  udp: true
-  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
-  encryption: none
-  tls: true
-  servername: stream.selectus.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: edge
   reality-opts:
     public-key: ub1PHBkdqrCahRc4rgavIBm9EvIDWrZi0ff_OvEv8FU
     short-id: b0f839d2a5c7e146
-  network: tcp
-- type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL] [712a8a28]
-  server: 152.53.182.222
-  port: 8443
-  udp: true
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  client-fingerprint: edge
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
   encryption: none
-  tls: true
-  servername: www.github.com
+  udp: true
+  name: 🇫🇷 France, Paris | [BL] [669e71aa]
+  servername: stream.selectus.ru
+  type: vless
+  port: 443
+- tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  network: tcp
+  server: 152.53.182.222
   reality-opts:
     public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
     short-id: 10e6b484e4ec
-  network: tcp
-- type: vless
-  name: 🇧🇪 Belgium, Bruges | [BL]
-  server: 94.183.234.245
-  port: 443
-  udp: true
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  client-fingerprint: chrome
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
   encryption: none
-  tls: true
-  servername: www.bing.com
+  udp: true
+  name: 🇩🇪 Germany | 🌐 | [BL] [712a8a28]
+  servername: www.github.com
+  type: vless
+  port: 8443
+- tls: true
   flow: xtls-rprx-vision
-  client-fingerprint: qq
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
   network: tcp
-- type: vless
-  name: 🇫🇷 France, Paris | [BL] [72de9a6f]
   server: 167.17.64.176
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  udp: true
+  name: 🇫🇷 France, Paris | [BL] [72de9a6f]
+  servername: cloudflare.com
+  type: vless
+  port: 52014
+- tls: true
+  network: grpc
+  server: 77.90.161.15
+  client-fingerprint: chrome
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  encryption: none
+  udp: true
+  name: 🇫🇮 Finland, Helsinki | [BL] [ee534941]
+  servername: help-b8i3.saffronheath.org
+  type: vless
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  port: 443
+- tls: true
+  network: grpc
+  server: 77.90.161.15
+  client-fingerprint: firefox
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  encryption: none
+  udp: true
+  name: 🇫🇮 Finland, Helsinki | [BL] [3b329899]
+  servername: help-b8i3.saffronheath.org
+  type: vless
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+  port: 443
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [e19495bd]
+  server: 172.99.189.133
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -271,31 +185,125 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   network: tcp
 - type: vless
-  name: 🇫🇮 Finland, Helsinki | [BL] [ee534941]
-  server: 77.90.161.15
-  port: 443
+  name: 🇩🇪 Germany | 🌐 | [BL] [59ebf6eb]
+  server: 152.53.182.222
+  port: 8443
   udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
   encryption: none
   tls: true
-  servername: help-b8i3.saffronheath.org
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
+  servername: www.github.com
+  flow: xtls-rprx-vision
+  client-fingerprint: safari
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  network: tcp
 - type: vless
-  name: 🇫🇮 Finland, Helsinki | [BL] [3b329899]
-  server: 77.90.161.15
+  name: 🇩🇪 Germany, Düsseldorf | 🌐 | [BL] [9616836a]
+  server: 82.118.19.153
   port: 443
   udp: true
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
   encryption: none
   tls: true
-  servername: help-b8i3.saffronheath.org
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  network: tcp
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [eb6de498]
+  server: 152.53.182.222
+  port: 8443
+  udp: true
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  encryption: none
+  tls: true
+  servername: www.github.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  network: tcp
+- type: vless
+  name: 🇧🇬 Bulgaria, Sofia (Rayon Mladost) | [BL]
+  server: 194.147.88.91
+  port: 20116
+  udp: true
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  encryption: none
+  tls: true
+  servername: betmenvpn.store
+  flow: xtls-rprx-vision
+  client-fingerprint: ios
+  reality-opts:
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+  network: tcp
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [8f06bb4c]
+  server: 185.71.216.177
+  port: 2092
+  udp: true
+  uuid: ca21222b-caf1-4418-b404-345ea713daa4
+  encryption: none
+  tls: true
+  servername: www.apple.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI
+    short-id: 716b7eba38125f3a
+  network: tcp
+- type: vless
+  name: 🇩🇪 Germany, Düsseldorf | 🌐 | [BL] [688f627a]
+  server: 82.118.19.153
+  port: 443
+  udp: true
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+  encryption: none
+  tls: true
+  servername: www.cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: safari
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  network: tcp
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [9540808f]
+  server: 167.17.64.42
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [24aabc8d]
+  server: 167.17.64.176
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
 proxy-groups:
 - name: Fine
   type: select
@@ -304,48 +312,48 @@ proxy-groups:
   - DIRECT
   - 🇫🇷 France, Paris | [BL] [33fb1abd]
   - 🇧🇾 Belarus, Bol’shoye Stiklevo | [BL] [639e01ef]
-  - 🇧🇾 Belarus, Bol’shoye Stiklevo | [BL] [b50919fb]
-  - 🇫🇮 Finland, Helsinki | [BL] [fa6c3866]
-  - 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  - 🇨🇦 Canada, Montreal | [BL]
   - 🇫🇷 France | 🌐 | [BL] [817f433f]
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [02abd2a4]
   - 🇫🇷 France, Paris | [BL] [711ff1f0]
-  - 🇫🇷 France | 🌐 | [BL] [be134715]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [51c32caf]
-  - 🇫🇮 Finland, Helsinki | [BL] [47acbb98]
-  - 🇫🇮 Finland, Helsinki | [BL] [6d4e62f2]
   - 🇩🇪 Germany | 🌐 | [BL] [3cb9520f]
   - 🇫🇷 France, Paris | [BL] [669e71aa]
   - 🇩🇪 Germany | 🌐 | [BL] [712a8a28]
-  - 🇧🇪 Belgium, Bruges | [BL]
   - 🇫🇷 France, Paris | [BL] [72de9a6f]
   - 🇫🇮 Finland, Helsinki | [BL] [ee534941]
   - 🇫🇮 Finland, Helsinki | [BL] [3b329899]
+  - 🇫🇷 France, Paris | [BL] [e19495bd]
+  - 🇩🇪 Germany | 🌐 | [BL] [59ebf6eb]
+  - 🇩🇪 Germany, Düsseldorf | 🌐 | [BL] [9616836a]
+  - 🇩🇪 Germany | 🌐 | [BL] [eb6de498]
+  - 🇧🇬 Bulgaria, Sofia (Rayon Mladost) | [BL]
+  - 🇫🇷 France, Paris | [BL] [8f06bb4c]
+  - 🇩🇪 Germany, Düsseldorf | 🌐 | [BL] [688f627a]
+  - 🇫🇷 France, Paris | [BL] [9540808f]
+  - 🇫🇷 France, Paris | [BL] [24aabc8d]
   default-selected: 🇫🇷 France, Paris | [BL] [33fb1abd]
 - name: AUTO
   type: url-test
   proxies:
   - 🇫🇷 France, Paris | [BL] [33fb1abd]
   - 🇧🇾 Belarus, Bol’shoye Stiklevo | [BL] [639e01ef]
-  - 🇧🇾 Belarus, Bol’shoye Stiklevo | [BL] [b50919fb]
-  - 🇫🇮 Finland, Helsinki | [BL] [fa6c3866]
-  - 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  - 🇨🇦 Canada, Montreal | [BL]
   - 🇫🇷 France | 🌐 | [BL] [817f433f]
   - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [02abd2a4]
   - 🇫🇷 France, Paris | [BL] [711ff1f0]
-  - 🇫🇷 France | 🌐 | [BL] [be134715]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [51c32caf]
-  - 🇫🇮 Finland, Helsinki | [BL] [47acbb98]
-  - 🇫🇮 Finland, Helsinki | [BL] [6d4e62f2]
   - 🇩🇪 Germany | 🌐 | [BL] [3cb9520f]
   - 🇫🇷 France, Paris | [BL] [669e71aa]
   - 🇩🇪 Germany | 🌐 | [BL] [712a8a28]
-  - 🇧🇪 Belgium, Bruges | [BL]
   - 🇫🇷 France, Paris | [BL] [72de9a6f]
   - 🇫🇮 Finland, Helsinki | [BL] [ee534941]
   - 🇫🇮 Finland, Helsinki | [BL] [3b329899]
+  - 🇫🇷 France, Paris | [BL] [e19495bd]
+  - 🇩🇪 Germany | 🌐 | [BL] [59ebf6eb]
+  - 🇩🇪 Germany, Düsseldorf | 🌐 | [BL] [9616836a]
+  - 🇩🇪 Germany | 🌐 | [BL] [eb6de498]
+  - 🇧🇬 Bulgaria, Sofia (Rayon Mladost) | [BL]
+  - 🇫🇷 France, Paris | [BL] [8f06bb4c]
+  - 🇩🇪 Germany, Düsseldorf | 🌐 | [BL] [688f627a]
+  - 🇫🇷 France, Paris | [BL] [9540808f]
+  - 🇫🇷 France, Paris | [BL] [24aabc8d]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
