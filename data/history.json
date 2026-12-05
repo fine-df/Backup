@@ -797,11 +797,16 @@
   },
   "013d9b41ac7629229b2b": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 1,
-    "seen_count": 1
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 2,
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856890+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "014357b97f44cb734db8": {
     "first_seen": "2026-10-10",
@@ -1101,6 +1106,19 @@
     "play_pass_count": 0,
     "seen_count": 1
   },
+  "01ca445d1701bfe39fab": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856720+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
+  },
   "01cf69e4f8611f821a93": {
     "first_seen": "2026-10-23",
     "gemini_pass_count": 0,
@@ -1149,10 +1167,10 @@
   "01f18bda574f8cc33377": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 4
+    "seen_count": 5
   },
   "01fb5edfe22d972ae284": {
     "first_seen": "2026-10-29",
@@ -1193,6 +1211,19 @@
     "pass_count": 2,
     "play_pass_count": 2,
     "seen_count": 2
+  },
+  "020b62ad6b43716ca84b": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856460+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "020f55fe4eaa24f8e2eb": {
     "first_seen": "2026-11-16",
@@ -1271,10 +1302,10 @@
   "02301eb38adbadee4bb6": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 1,
-    "seen_count": 1
+    "seen_count": 2
   },
   "0232b795e32d1b42618e": {
     "first_seen": "2026-11-08",
@@ -1593,11 +1624,16 @@
   },
   "02ebe5a38a6c36ca26b2": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 2
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856478+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "02ed51e6faf4b4f52652": {
     "first_seen": "2026-10-04",
@@ -2900,11 +2936,11 @@
   },
   "055505ee047e171b31c3": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 1,
-    "seen_count": 3
+    "play_pass_count": 2,
+    "seen_count": 4
   },
   "0555c0f7305919d2fffc": {
     "first_seen": "2026-10-22",
@@ -4574,11 +4610,16 @@
   },
   "08632ab9acfcef557777": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-03",
-    "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 1
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856854+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 238.5,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "0865e0ef04bd36c1abe2": {
     "first_seen": "2026-11-03",
@@ -4654,10 +4695,10 @@
   "08944930033297c46339": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "0896191361a04e50c29b": {
     "first_seen": "2026-10-12",
@@ -4881,10 +4922,10 @@
   "08ee26e6252cc6fdd789": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 5,
-    "seen_count": 5
+    "play_pass_count": 6,
+    "seen_count": 6
   },
   "08ef8de124dbbac92f59": {
     "first_seen": "2026-11-02",
@@ -5287,11 +5328,11 @@
   },
   "09b105780f114f066427": {
     "first_seen": "2026-11-06",
-    "gemini_pass_count": 5,
-    "last_seen": "2026-11-29",
-    "pass_count": 3,
-    "play_pass_count": 6,
-    "seen_count": 7
+    "gemini_pass_count": 6,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 7,
+    "seen_count": 8
   },
   "09b22b9ab827eb1f511d": {
     "first_seen": "2026-10-29",
@@ -5546,11 +5587,16 @@
   },
   "0a1fdcb37bd3e75d6ae5": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856796+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "0a2256cab24a10a147aa": {
     "first_seen": "2026-10-18",
@@ -5589,10 +5635,10 @@
   "0a325538b6065c218cf1": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 5,
-    "seen_count": 5
+    "play_pass_count": 6,
+    "seen_count": 6
   },
   "0a340295bdfbb9957305": {
     "first_seen": "2026-10-21",
@@ -5621,10 +5667,10 @@
   "0a498c21173dedf32480": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "0a53720b96f75c65c071": {
     "first_seen": "2026-10-10",
@@ -5686,16 +5732,24 @@
   },
   "0a5dc73fa9757c20def7": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 5,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402881+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 6,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856565+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
     "shenzhen_status": "no-stats"
+  },
+  "0a61374747b1a3fa3b40": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
   },
   "0a6f05a7439694eef231": {
     "first_seen": "2026-12-03",
@@ -7090,10 +7144,10 @@
   "0ccb7baef8674afea2a3": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "0ccbb0de4842f6d21df3": {
     "first_seen": "2026-11-02",
@@ -7330,6 +7384,19 @@
     "play_pass_count": 1,
     "seen_count": 1,
     "shenzhen_checked_at": "2026-11-02T20:58:16.682528+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
+  },
+  "0d2bd692b7c9356b84c3": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856850+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -7846,10 +7913,10 @@
   "0e44aeaf157486841962": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 2
+    "seen_count": 3
   },
   "0e4a38f74cba7ac137d2": {
     "first_seen": "2026-10-25",
@@ -8476,6 +8543,14 @@
     "play_pass_count": 1,
     "seen_count": 1
   },
+  "0f82c265b1e5187d92e9": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "0f83d2ae26a292fbf1e7": {
     "first_seen": "2026-10-04",
     "gemini_pass_count": 0,
@@ -8996,10 +9071,10 @@
   "1099b30b3da69675ff8d": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 2
+    "seen_count": 3
   },
   "109afcde5690b5f0ce32": {
     "first_seen": "2026-11-04",
@@ -9361,12 +9436,12 @@
   },
   "117d6376d05c7fe11834": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 4,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648513+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 5,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856781+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -9685,12 +9760,12 @@
   },
   "1235cf5a00c99356c3e2": {
     "first_seen": "2026-11-17",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 2,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402894+00:00",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 3,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856597+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -10063,11 +10138,11 @@
   },
   "12ec6e4ee98de633b6f6": {
     "first_seen": "2026-11-20",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-11-26",
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "play_pass_count": 2,
+    "seen_count": 3
   },
   "12f21e58aa6490e172fa": {
     "first_seen": "2026-10-25",
@@ -10284,11 +10359,16 @@
   },
   "13489fa21fee9ca1f11e": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856665+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "134d527d3c391b286b92": {
     "first_seen": "2026-10-18",
@@ -10433,12 +10513,12 @@
   },
   "13991351327738067e39": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 2,
-    "seen_count": 2,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402885+00:00",
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 3,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856686+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -10718,12 +10798,12 @@
   },
   "1430d79c9e809c4e9c4a": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 4,
-    "shenzhen_checked_at": "2026-12-02T13:22:33.891979+00:00",
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 5,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856619+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -12070,19 +12150,19 @@
   },
   "16ed0292a9881b8c1986": {
     "first_seen": "2026-10-30",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 2,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 3,
+    "seen_count": 3
   },
   "16edd429226df740c9b7": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 4
+    "seen_count": 5
   },
   "16eeaf7cd9a664407314": {
     "first_seen": "2026-11-18",
@@ -13145,10 +13225,10 @@
   "18f6a27a6a49354892a8": {
     "first_seen": "2026-10-16",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 6,
-    "seen_count": 6,
+    "play_pass_count": 7,
+    "seen_count": 7,
     "shenzhen_checked_at": "2026-10-16T08:37:10.073496+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
@@ -13284,12 +13364,12 @@
   },
   "193af101e2b6f23bf924": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 2,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648588+00:00",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 3,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856537+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -15153,6 +15233,14 @@
     "play_pass_count": 0,
     "seen_count": 4
   },
+  "1c79f9fd0c61aefd77e9": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "1c8200ee5ecacfa08059": {
     "first_seen": "2026-10-29",
     "gemini_pass_count": 1,
@@ -15176,11 +15264,11 @@
   },
   "1c960466645c9fb18e7d": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T20:02:12.402837+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 227.4,
@@ -15190,10 +15278,10 @@
   "1c9f49228053acd043be": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "1ca609f86c20710db258": {
     "first_seen": "2026-10-24",
@@ -15669,6 +15757,19 @@
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 1
+  },
+  "1dc6c35e9e8fe16b201a": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856611+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "1dcabb633b6cc2f8d086": {
     "first_seen": "2026-10-04",
@@ -17231,11 +17332,16 @@
   },
   "209e4fd45f7175fa5bf3": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 3,
-    "seen_count": 3
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856586+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "20a937f0126e61c2e1df": {
     "first_seen": "2026-10-15",
@@ -17298,10 +17404,10 @@
   "20be448f2edffb390734": {
     "first_seen": "2026-11-07",
     "gemini_pass_count": 3,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 4,
-    "seen_count": 6
+    "play_pass_count": 5,
+    "seen_count": 7
   },
   "20c6ae640122689a9aec": {
     "first_seen": "2026-11-12",
@@ -17500,11 +17606,16 @@
   },
   "215a80697befcb7b64af": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 2
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856590+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 242.7,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "2162d57c0836ad2dede6": {
     "first_seen": "2026-10-06",
@@ -17521,6 +17632,14 @@
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 7
+  },
+  "2177d62a061c3bb7b47f": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
   },
   "2178b2313d95a94a8fe6": {
     "first_seen": "2026-10-16",
@@ -18178,10 +18297,10 @@
   "22aa8058c68952af8be4": {
     "first_seen": "2026-12-02",
     "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 2,
     "play_pass_count": 2,
-    "seen_count": 2,
+    "seen_count": 3,
     "shenzhen_checked_at": "2026-12-02T13:22:33.891954+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
@@ -19154,11 +19273,11 @@
   },
   "24aabc8da1b4fb7dbab5": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 3,
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 4,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662415+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 3.777,
@@ -19543,10 +19662,10 @@
   "256efc071114f0a50a67": {
     "first_seen": "2026-10-16",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 6,
-    "seen_count": 6,
+    "play_pass_count": 7,
+    "seen_count": 7,
     "shenzhen_checked_at": "2026-10-16T08:37:10.073364+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
@@ -19838,10 +19957,10 @@
   "25fcdc90054e71b4a6c8": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "260242ce164631cc1c68": {
     "first_seen": "2026-10-26",
@@ -23438,6 +23557,19 @@
     "shenzhen_probe_city": null,
     "shenzhen_status": "timeout"
   },
+  "2d454aeb2b37d9fc50cb": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856873+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
+  },
   "2d4c008fd32735915bef": {
     "first_seen": "2026-11-05",
     "gemini_pass_count": 3,
@@ -24088,6 +24220,19 @@
     "play_pass_count": 0,
     "seen_count": 3
   },
+  "2e9c1f03208899f2251d": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856816+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
+  },
   "2e9c26cf4c03b8d0b10e": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
@@ -24698,6 +24843,19 @@
     "shenzhen_ping_ms": 247.3,
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
+  },
+  "2fbf978e92cf3891511f": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856569+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "2fc99845e81c2216a12f": {
     "first_seen": "2026-11-06",
@@ -25957,10 +26115,10 @@
   "3286ba3188953e58f818": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "32876ce41877919fa18a": {
     "first_seen": "2026-10-20",
@@ -26112,16 +26270,16 @@
   },
   "33169783932fbc462ebc": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402844+00:00",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856521+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "no-stats"
+    "shenzhen_status": "timeout"
   },
   "331e7563b7bad360e21c": {
     "first_seen": "2026-10-15",
@@ -26509,10 +26667,10 @@
   "33fb1abdb5a38ac6a91e": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 5,
-    "seen_count": 5,
+    "play_pass_count": 6,
+    "seen_count": 6,
     "shenzhen_checked_at": "2026-12-04T20:02:12.402726+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 216.2,
@@ -27221,11 +27379,11 @@
   },
   "3583ceaecd958d9cdff4": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T20:02:12.402787+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 237.3,
@@ -28506,11 +28664,11 @@
   },
   "37b99f42086b0aef7921": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662430+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 228.1,
@@ -28905,11 +29063,11 @@
   },
   "3885bb13c0899b07d11c": {
     "first_seen": "2026-11-21",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-11-21",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 1,
-    "seen_count": 1
+    "seen_count": 2
   },
   "38868415a35525f1af4d": {
     "first_seen": "2026-10-05",
@@ -29046,12 +29204,12 @@
   },
   "38d4af62e86f1fc3e0eb": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 5,
-    "shenzhen_checked_at": "2026-12-04T10:06:34.662576+00:00",
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 6,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856812+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -29702,11 +29860,11 @@
   },
   "39edc824bd2aa448b971": {
     "first_seen": "2026-11-27",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 2,
-    "seen_count": 3
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 3,
+    "seen_count": 4
   },
   "39f0ef1c81e052b30030": {
     "first_seen": "2026-10-13",
@@ -29800,11 +29958,11 @@
   },
   "3a19bd694dbfd0c24460": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662579+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 2.894,
@@ -30083,10 +30241,10 @@
   "3a90277d57a85b41818c": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "3a9e1c5f901055836899": {
     "first_seen": "2026-10-23",
@@ -30594,10 +30752,10 @@
   "3b95a87ce2023ee36cf1": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 1,
-    "seen_count": 1,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662496+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
@@ -31123,16 +31281,16 @@
   },
   "3cb9520fa250843be7c0": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 4,
-    "shenzhen_checked_at": "2026-12-02T13:22:33.891989+00:00",
-    "shenzhen_loss_pct": 0.0,
-    "shenzhen_ping_ms": 4.205,
-    "shenzhen_probe_city": "Shenzhen",
-    "shenzhen_status": "ok"
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 5,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856691+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "3cba0dcd8e3b3e684394": {
     "first_seen": "2026-10-04",
@@ -31341,6 +31499,14 @@
     "first_seen": "2026-10-13",
     "gemini_pass_count": 0,
     "last_seen": "2026-10-13",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
+  "3d2abd1731f44b3704fe": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 1
@@ -33265,10 +33431,10 @@
   "40e158204e0a4642c137": {
     "first_seen": "2026-11-27",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 6,
-    "seen_count": 6
+    "play_pass_count": 7,
+    "seen_count": 7
   },
   "40ea39c9b2a7fae49bcd": {
     "first_seen": "2026-10-10",
@@ -35355,10 +35521,10 @@
   "44d0f8f47c049378008c": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "44d6c6b85256c68cf413": {
     "first_seen": "2026-11-29",
@@ -36388,10 +36554,10 @@
   "46cc2ea08fdc5e0f06bd": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 5
+    "seen_count": 6
   },
   "46dac452cf94633028aa": {
     "first_seen": "2026-10-04",
@@ -37491,10 +37657,10 @@
   "491e096c3252abc84f7c": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 5,
-    "seen_count": 5
+    "play_pass_count": 6,
+    "seen_count": 6
   },
   "4921942914085610535c": {
     "first_seen": "2026-10-28",
@@ -38408,6 +38574,14 @@
     "play_pass_count": 0,
     "seen_count": 1
   },
+  "4ab2b2c8b0a722169021": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1
+  },
   "4ab5b4a1d862e7f101a1": {
     "first_seen": "2026-11-22",
     "gemini_pass_count": 0,
@@ -38664,12 +38838,12 @@
   },
   "4b1d8f6cd2cff3d6cc72": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 2,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648633+00:00",
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 3,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856631+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -39287,10 +39461,10 @@
   "4c45d918f71f5911159c": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 2,
-    "seen_count": 3
+    "play_pass_count": 3,
+    "seen_count": 4
   },
   "4c479d92001a517bd471": {
     "first_seen": "2026-10-14",
@@ -39815,12 +39989,12 @@
   },
   "4d6de16a5ea3f53dfb8d": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402834+00:00",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856859+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -40898,10 +41072,10 @@
   "4ff7f8a0baf4f6d9727a": {
     "first_seen": "2026-10-16",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 6,
-    "seen_count": 6,
+    "play_pass_count": 7,
+    "seen_count": 7,
     "shenzhen_checked_at": "2026-10-16T08:37:10.073273+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
@@ -41047,11 +41221,11 @@
   },
   "504907fcfaad3b573096": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2
   },
   "504c23e4066ebcaee6f2": {
     "first_seen": "2026-11-01",
@@ -42260,11 +42434,11 @@
   },
   "52aa995e27f064cb4806": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 3
+    "play_pass_count": 2,
+    "seen_count": 4
   },
   "52abde5555cd585ac22e": {
     "first_seen": "2026-10-24",
@@ -42735,10 +42909,10 @@
   "5377212ad3da6ca32d77": {
     "first_seen": "2026-10-16",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 6,
-    "seen_count": 6,
+    "play_pass_count": 7,
+    "seen_count": 7,
     "shenzhen_checked_at": "2026-10-16T08:37:10.073477+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
@@ -43857,10 +44031,10 @@
   "55d5558800f9bc8b0f40": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 5
+    "seen_count": 6
   },
   "55d81eef5d90afa1cac7": {
     "first_seen": "2026-10-20",
@@ -44281,12 +44455,12 @@
   },
   "569dba86b02a1ffc0d7f": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 3,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648652+00:00",
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856623+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -44610,6 +44784,14 @@
     "first_seen": "2026-10-20",
     "gemini_pass_count": 0,
     "last_seen": "2026-10-20",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
+  "5703dae69526e06423ec": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 1
@@ -45011,10 +45193,10 @@
   "57d8cfa1f428b0dd4dd8": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 2
+    "seen_count": 3
   },
   "57e4f1d158b81fcea945": {
     "first_seen": "2026-11-15",
@@ -45250,16 +45432,16 @@
   },
   "583136f0de714a4c5495": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 5,
-    "seen_count": 5,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402850+00:00",
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 6,
+    "seen_count": 6,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856423+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "no-stats"
+    "shenzhen_status": "timeout"
   },
   "5832e331749299e5543c": {
     "first_seen": "2026-10-23",
@@ -46108,16 +46290,16 @@
   },
   "59ebf6ebb5fa15603316": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 4,
-    "shenzhen_checked_at": "2026-12-02T13:22:33.892010+00:00",
-    "shenzhen_loss_pct": 0.0,
-    "shenzhen_ping_ms": 4.227,
-    "shenzhen_probe_city": "Shenzhen",
-    "shenzhen_status": "ok"
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 5,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856775+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "59f47b54f510ac7c9f5d": {
     "first_seen": "2026-10-15",
@@ -46187,11 +46369,11 @@
   },
   "5a13e57e6a4089627e68": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2
   },
   "5a1bbda4f101b2763ccd": {
     "first_seen": "2026-10-23",
@@ -46847,10 +47029,10 @@
   "5b7e7090d9fe3b0bb01f": {
     "first_seen": "2026-11-08",
     "gemini_pass_count": 3,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-05",
     "pass_count": 2,
-    "play_pass_count": 4,
-    "seen_count": 4
+    "play_pass_count": 5,
+    "seen_count": 5
   },
   "5b8398f5bbac32d3d805": {
     "first_seen": "2026-10-18",
@@ -46915,16 +47097,16 @@
   },
   "5b97dbacbe6022886367": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-03",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 1,
-    "seen_count": 1,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648685+00:00",
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856607+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "timeout"
+    "shenzhen_status": "no-stats"
   },
   "5b99bb918557cfe58b77": {
     "first_seen": "2026-10-14",
@@ -47425,10 +47607,10 @@
   "5c741d3e04b13a570e4a": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "5c75085e8815f95d4db1": {
     "first_seen": "2026-11-26",
@@ -47808,16 +47990,16 @@
   },
   "5d1a08e6adefc57fcf77": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 2,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648676+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 3,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856698+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "timeout"
+    "shenzhen_status": "no-stats"
   },
   "5d222fc74d024b0abee7": {
     "first_seen": "2026-11-28",
@@ -48534,6 +48716,14 @@
     "play_pass_count": 1,
     "seen_count": 1
   },
+  "5e856e0c9eeeb7902a7c": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "5e8a04786a5ed872e8f9": {
     "first_seen": "2026-10-15",
     "gemini_pass_count": 2,
@@ -49239,11 +49429,11 @@
   },
   "5fec286666c030eea612": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 2,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 3,
+    "seen_count": 3
   },
   "5ff3a28f1a99a3a86e0c": {
     "first_seen": "2026-10-18",
@@ -50082,6 +50272,14 @@
     "play_pass_count": 0,
     "seen_count": 1
   },
+  "6187fd83e27bcd9aead0": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "61896f1f250dd0d50531": {
     "first_seen": "2026-10-08",
     "gemini_pass_count": 0,
@@ -50491,11 +50689,11 @@
   },
   "6276bc3a9404f21b7d61": {
     "first_seen": "2026-11-24",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-03",
-    "pass_count": 3,
-    "play_pass_count": 4,
-    "seen_count": 5
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 5,
+    "seen_count": 6
   },
   "62814967a59cb5722e5a": {
     "first_seen": "2026-10-06",
@@ -50759,11 +50957,11 @@
   },
   "630e656a2524894c5f21": {
     "first_seen": "2026-11-27",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 2,
-    "seen_count": 4
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 3,
+    "seen_count": 5
   },
   "6310143af120207f9842": {
     "first_seen": "2026-10-15",
@@ -53753,12 +53951,12 @@
   },
   "6903e72dcef4413ca570": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402768+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856835+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -54090,6 +54288,19 @@
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
   },
+  "69a9535418e069075470": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856908+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 86.14,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
+  },
   "69ad2a1ae600121824fa": {
     "first_seen": "2026-11-02",
     "gemini_pass_count": 3,
@@ -54159,10 +54370,10 @@
   "69e21dd0eddca7d76632": {
     "first_seen": "2026-10-15",
     "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 2,
-    "play_pass_count": 7,
-    "seen_count": 7,
+    "play_pass_count": 8,
+    "seen_count": 8,
     "shenzhen_checked_at": "2026-10-16T08:37:10.073356+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
@@ -54737,10 +54948,10 @@
   "6aece6dc834851f69fd3": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "6aef12feb1ae1e5e06cc": {
     "first_seen": "2026-10-13",
@@ -54853,10 +55064,10 @@
   "6b291e7109885a825244": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "6b29f44c4f419c5c2c37": {
     "first_seen": "2026-10-03",
@@ -54935,10 +55146,10 @@
   "6b51e57aa914aa1011bc": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "6b51fc25777df87dd4bb": {
     "first_seen": "2026-10-14",
@@ -56544,11 +56755,11 @@
   },
   "6e56100abf05ff193125": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 3,
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 4,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662510+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 2.684,
@@ -57181,6 +57392,14 @@
     "first_seen": "2026-11-15",
     "gemini_pass_count": 0,
     "last_seen": "2026-11-15",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
+  "6f8ed5af512b4c5dd5f0": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 1
@@ -58073,16 +58292,16 @@
   },
   "712a8a28d60d19312cd1": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 4,
-    "shenzhen_checked_at": "2026-12-02T13:22:33.892065+00:00",
-    "shenzhen_loss_pct": 0.0,
-    "shenzhen_ping_ms": 5.362,
-    "shenzhen_probe_city": "Shenzhen",
-    "shenzhen_status": "ok"
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 5,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856576+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "712f9a560851832cc1db": {
     "first_seen": "2026-10-15",
@@ -58229,6 +58448,14 @@
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 2
+  },
+  "719a20c6f2c2f6e4554c": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
   },
   "719acaabd84268dbefbe": {
     "first_seen": "2026-11-29",
@@ -58876,16 +59103,16 @@
   },
   "72de9a6fbf78641b4a44": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 4,
-    "shenzhen_checked_at": "2026-12-04T10:06:34.662526+00:00",
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 5,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856572+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "timeout"
+    "shenzhen_status": "no-stats"
   },
   "72e01679851ba9f36075": {
     "first_seen": "2026-10-06",
@@ -59072,10 +59299,10 @@
   "732e8afdf2ae422e897a": {
     "first_seen": "2026-11-17",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 4,
-    "seen_count": 5
+    "play_pass_count": 5,
+    "seen_count": 6
   },
   "732f633f6c49ac2fe521": {
     "first_seen": "2026-11-03",
@@ -59409,10 +59636,10 @@
   "73d1f06d4ca1eaef1a8f": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 2
+    "seen_count": 3
   },
   "73d39fc6a385b8d24689": {
     "first_seen": "2026-10-25",
@@ -60248,16 +60475,16 @@
   },
   "75848090f18a6768e360": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 3,
-    "seen_count": 4,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648604+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 4,
+    "seen_count": 5,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856532+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "no-stats"
+    "shenzhen_status": "timeout"
   },
   "758fa0588fe4b61ab312": {
     "first_seen": "2026-11-07",
@@ -61404,10 +61631,10 @@
   "77cc14dd6dd94a7e0442": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 1,
-    "seen_count": 1
+    "seen_count": 2
   },
   "77cc98a006b9930545f7": {
     "first_seen": "2026-10-04",
@@ -61643,11 +61870,11 @@
   },
   "78164706094c25845635": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 4,
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 5,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662521+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 2.403,
@@ -61854,10 +62081,10 @@
   "7880d0af219ab0b9463c": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "7885f682b32ae5d3a52a": {
     "first_seen": "2026-10-14",
@@ -61866,6 +62093,19 @@
     "pass_count": 1,
     "play_pass_count": 1,
     "seen_count": 1
+  },
+  "7890863ae705007f79d1": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856840+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "7897c12a8a460e626cd5": {
     "first_seen": "2026-10-09",
@@ -63208,10 +63448,10 @@
   "7b0f305cb60db47aad1c": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "7b1b8713652a5196ddc6": {
     "first_seen": "2026-11-22",
@@ -63735,11 +63975,16 @@
   },
   "7c6d3b5f5422deaca5e7": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 2
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856899+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 249.5,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "7c724d95779518ce347b": {
     "first_seen": "2026-10-14",
@@ -64495,10 +64740,10 @@
   "7dcdab66011340fc115f": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 2
+    "seen_count": 3
   },
   "7dd080087f3237f170d0": {
     "first_seen": "2026-09-30",
@@ -65035,11 +65280,11 @@
   },
   "7ef680b4a5e5dadbf298": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2
   },
   "7ef8bb81600369a95e0e": {
     "first_seen": "2026-10-06",
@@ -65323,11 +65568,16 @@
   },
   "7f9da0748853ee656730": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856864+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "7f9e79eba07700965895": {
     "first_seen": "2026-10-11",
@@ -65721,10 +65971,10 @@
   "8058fc8cfa433c0d3f12": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 1
+    "play_pass_count": 1,
+    "seen_count": 2
   },
   "805939a0b1e61d4123a7": {
     "first_seen": "2026-10-11",
@@ -66329,11 +66579,11 @@
   },
   "81684f4dfc6b3fea7dba": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 3,
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 4,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662481+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 3.518,
@@ -66366,11 +66616,11 @@
   },
   "817f433ffa8b1d36d7cb": {
     "first_seen": "2026-11-29",
-    "gemini_pass_count": 6,
-    "last_seen": "2026-12-04",
-    "pass_count": 6,
-    "play_pass_count": 6,
-    "seen_count": 6,
+    "gemini_pass_count": 7,
+    "last_seen": "2026-12-05",
+    "pass_count": 7,
+    "play_pass_count": 7,
+    "seen_count": 7,
     "shenzhen_checked_at": "2026-12-04T20:02:12.402855+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 330.1,
@@ -67595,6 +67845,14 @@
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
   },
+  "83aa234dfde1e0de8ff7": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "83ad0d392f217914b836": {
     "first_seen": "2026-10-09",
     "gemini_pass_count": 0,
@@ -67643,10 +67901,10 @@
   "83bd76f147be9502ba08": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "83c16fb7c9c71f560e84": {
     "first_seen": "2026-10-21",
@@ -68689,6 +68947,14 @@
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 2
+  },
+  "85cb2b9320a22592f6c3": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
   },
   "85cf8abf0d51f0ab7f48": {
     "first_seen": "2026-10-17",
@@ -69841,11 +70107,11 @@
   },
   "87ec08f67cf1e6fc0bb2": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 2,
-    "seen_count": 2
+    "play_pass_count": 3,
+    "seen_count": 3
   },
   "87ed66200b8072568a36": {
     "first_seen": "2026-10-07",
@@ -70108,6 +70374,14 @@
     "play_pass_count": 0,
     "seen_count": 1
   },
+  "888ec11b34d87865f70b": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "888f95dc42fc33866061": {
     "first_seen": "2026-10-18",
     "gemini_pass_count": 1,
@@ -70316,16 +70590,16 @@
   },
   "88bc696877442c6201a6": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 2,
-    "seen_count": 2,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402870+00:00",
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856483+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "no-stats"
+    "shenzhen_status": "timeout"
   },
   "88bdef848f7f20d2be83": {
     "first_seen": "2026-11-24",
@@ -70804,11 +71078,11 @@
   },
   "89bc4e89a27ade4d483e": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-03",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 1,
-    "seen_count": 1
+    "seen_count": 2
   },
   "89c2a9ff718d5fdb88bf": {
     "first_seen": "2026-10-05",
@@ -71666,12 +71940,12 @@
   },
   "8bc51133cdcaab6225e3": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-03",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648592+00:00",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856711+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -72919,16 +73193,16 @@
   },
   "8e3a43a174ec8f2e3f42": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648637+00:00",
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856800+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "timeout"
+    "shenzhen_status": "no-stats"
   },
   "8e3b44ec26408f91e754": {
     "first_seen": "2026-10-07",
@@ -73363,12 +73637,12 @@
   },
   "8f0df9940f6cef060c8a": {
     "first_seen": "2026-11-17",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 3,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402779+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856670+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -76554,12 +76828,12 @@
   },
   "9540808fc1d46051da81": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402889+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856736+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -77326,13 +77600,13 @@
   "96ac3426d37b437405b1": {
     "first_seen": "2026-12-01",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
-    "shenzhen_checked_at": "2026-12-01T12:29:44.802426+00:00",
+    "play_pass_count": 2,
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856634+00:00",
     "shenzhen_loss_pct": 0.0,
-    "shenzhen_ping_ms": 7.341,
+    "shenzhen_ping_ms": 1215.0,
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
   },
@@ -77639,11 +77913,16 @@
   },
   "973273a09ccfbb5b4c68": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856547+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "97358aa669204fb3519f": {
     "first_seen": "2026-11-03",
@@ -78841,6 +79120,14 @@
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
   },
+  "9959955e4ef7a20181cf": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1
+  },
   "9961646367a68c899605": {
     "first_seen": "2026-10-08",
     "gemini_pass_count": 2,
@@ -79996,10 +80283,10 @@
   "9bce068b66c273353ef2": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 5,
-    "seen_count": 5
+    "play_pass_count": 6,
+    "seen_count": 6
   },
   "9bd1db336ff5f8f62ba8": {
     "first_seen": "2026-10-26",
@@ -81104,10 +81391,10 @@
   "9debd3112302d3461344": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "9decc29f426d52e5c87a": {
     "first_seen": "2026-10-11",
@@ -81514,6 +81801,19 @@
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 3
+  },
+  "9ed1c6d7db743a0352ae": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856791+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 213.9,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "9ede76dea673a883e26d": {
     "first_seen": "2026-10-26",
@@ -81926,11 +82226,16 @@
   },
   "9f9a4e6232be1f1203a5": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 2
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856489+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 243.7,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "9f9b137a631a5159eab8": {
     "first_seen": "2026-10-02",
@@ -83241,6 +83546,19 @@
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
   },
+  "a246d6b00d9027673796": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856552+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
+  },
   "a25557f0880150486290": {
     "first_seen": "2026-11-05",
     "gemini_pass_count": 3,
@@ -83628,6 +83946,19 @@
     "shenzhen_ping_ms": 29.75,
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
+  },
+  "a2db81b99b057c230d68": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856615+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "a2e0657b553901250089": {
     "first_seen": "2026-11-01",
@@ -85024,12 +85355,12 @@
   },
   "a588581dd22268978bf8": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 2,
-    "seen_count": 2,
-    "shenzhen_checked_at": "2026-12-04T10:06:34.662505+00:00",
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 3,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856516+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -86230,11 +86561,16 @@
   },
   "a7feadc1088b0baec975": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 2
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856542+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 754.5,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "a800991a7a90aa110472": {
     "first_seen": "2026-10-25",
@@ -87222,6 +87558,14 @@
     "play_pass_count": 5,
     "seen_count": 8
   },
+  "a9774da04a02cb366cfe": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "a978bf5a87aaddb9e913": {
     "first_seen": "2026-11-20",
     "gemini_pass_count": 1,
@@ -87668,11 +88012,16 @@
   },
   "aa29d7ea7f3f640cf99a": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856594+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "aa2a569b3afcdb0defb4": {
     "first_seen": "2026-10-30",
@@ -87797,11 +88146,11 @@
   },
   "aa5a7b7ee4d71eefa045": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2
   },
   "aa63041bf93938fd4257": {
     "first_seen": "2026-10-15",
@@ -88161,11 +88510,11 @@
   },
   "ab28925ad1cceac06509": {
     "first_seen": "2026-11-22",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-11-29",
-    "pass_count": 2,
-    "play_pass_count": 5,
-    "seen_count": 5
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 6,
+    "seen_count": 6
   },
   "ab35a602cebe3c7e7b49": {
     "first_seen": "2026-11-03",
@@ -90744,6 +91093,14 @@
     "shenzhen_probe_city": null,
     "shenzhen_status": "no-stats"
   },
+  "b02a1fad29f7a2fac7be": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1
+  },
   "b02b10ea54a36ddb4930": {
     "first_seen": "2026-11-21",
     "gemini_pass_count": 2,
@@ -90991,11 +91348,11 @@
   },
   "b09849f612067d3683e0": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662555+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 2.724,
@@ -92184,10 +92541,10 @@
   "b3206caaaa32d57db79d": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 1
+    "play_pass_count": 1,
+    "seen_count": 2
   },
   "b3211ea89486b3afc665": {
     "first_seen": "2026-10-17",
@@ -95856,11 +96213,11 @@
   },
   "b9c22924bc0f488e9ffb": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T20:02:12.402812+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 214.6,
@@ -96133,12 +96490,12 @@
   },
   "ba4559868f947d185f60": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 5,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402864+00:00",
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 6,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856510+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -96256,10 +96613,10 @@
   "ba6b498437a82361c6fe": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 5,
-    "seen_count": 5
+    "play_pass_count": 6,
+    "seen_count": 6
   },
   "ba6bc94811ab83c4ee3c": {
     "first_seen": "2026-10-27",
@@ -96731,16 +97088,16 @@
   },
   "bb47f77902c0cc52bf4f": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 3,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648630+00:00",
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856583+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "timeout"
+    "shenzhen_status": "no-stats"
   },
   "bb4fdae3e49cc8ca1f3e": {
     "first_seen": "2026-10-04",
@@ -97145,6 +97502,14 @@
     "last_seen": "2026-12-01",
     "pass_count": 0,
     "play_pass_count": 0,
+    "seen_count": 1
+  },
+  "bc40aa95e292dbdc14f9": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
     "seen_count": 1
   },
   "bc469aaf9bffba94dacb": {
@@ -98371,11 +98736,11 @@
   },
   "be8eb1619ac5535c4129": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 2,
-    "seen_count": 2,
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 3,
+    "seen_count": 3,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662454+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 3.039,
@@ -99862,10 +100227,10 @@
   "c1f42852817a3d88a0cb": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 2
+    "seen_count": 3
   },
   "c1ff36803edb6c128dbd": {
     "first_seen": "2026-10-06",
@@ -99906,6 +100271,19 @@
     "shenzhen_checked_at": "2026-10-19T09:24:29.212823+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 273.0,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
+  },
+  "c20f50587ed5161e349b": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856707+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 225.1,
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
   },
@@ -101009,10 +101387,10 @@
   "c422839cf9b2dc3c5dc6": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "c431cdfdd3a87f338848": {
     "first_seen": "2026-10-06",
@@ -101430,10 +101808,10 @@
   "c4d250fbb354304d244a": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 3
+    "seen_count": 4
   },
   "c4dc9c22d663e31876ce": {
     "first_seen": "2026-11-27",
@@ -102025,11 +102403,16 @@
   },
   "c61b3e240a573583c185": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 2
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856660+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 250.1,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "c62206fde47a32e73a5b": {
     "first_seen": "2026-10-09",
@@ -103049,10 +103432,10 @@
   "c813bc4a6c188c0da927": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 2,
-    "play_pass_count": 2,
-    "seen_count": 2
+    "play_pass_count": 3,
+    "seen_count": 3
   },
   "c818ab9eb1da258f6064": {
     "first_seen": "2026-11-02",
@@ -103974,11 +104357,11 @@
   },
   "c9dcd0f50c1f7ff0752f": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662566+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 227.5,
@@ -104593,10 +104976,10 @@
   "cb258f393b8ca482fe3b": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "cb29c8e373e2e1209356": {
     "first_seen": "2026-10-11",
@@ -104967,11 +105350,11 @@
   },
   "cc31b8a53de4969cdc7e": {
     "first_seen": "2026-10-30",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 3,
-    "seen_count": 3
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 4,
+    "seen_count": 4
   },
   "cc339e8b046cb976edfd": {
     "first_seen": "2026-11-01",
@@ -105023,10 +105406,10 @@
   "cc477b04184f2f41c97b": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "cc4bf82f36ee3e4fa2bb": {
     "first_seen": "2026-10-25",
@@ -105536,6 +105919,14 @@
     "first_seen": "2026-10-06",
     "gemini_pass_count": 1,
     "last_seen": "2026-10-06",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
+  "cd408ed76e1008318eba": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 1
@@ -106083,11 +106474,16 @@
   },
   "ce83fb54e5134d8f6d4b": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856904+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "ce857e9c4253150708d6": {
     "first_seen": "2026-10-22",
@@ -106136,12 +106532,12 @@
   },
   "cead3abdb8ba2cbd3fb7": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648655+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856703+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -106149,11 +106545,11 @@
   },
   "ceb22da591d702d172e1": {
     "first_seen": "2026-12-04",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662544+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 2.805,
@@ -108103,11 +108499,11 @@
   },
   "d24642d22961cf1a7b1f": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-03",
-    "pass_count": 0,
-    "play_pass_count": 1,
-    "seen_count": 1
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 2,
+    "seen_count": 2
   },
   "d247921c682429478990": {
     "first_seen": "2026-10-25",
@@ -108565,6 +108961,19 @@
     "pass_count": 2,
     "play_pass_count": 4,
     "seen_count": 4
+  },
+  "d33dfdc4f24e08f289ec": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856895+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "d342abed0e904625965f": {
     "first_seen": "2026-11-11",
@@ -110316,10 +110725,10 @@
   "d6b8c77e97ddcbe5fb44": {
     "first_seen": "2026-10-15",
     "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 2,
-    "play_pass_count": 6,
-    "seen_count": 7,
+    "play_pass_count": 7,
+    "seen_count": 8,
     "shenzhen_checked_at": "2026-10-16T08:37:10.073419+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
@@ -110329,10 +110738,10 @@
   "d6c17626a242d8caa439": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "d6c75ce46ac5ae49bd2a": {
     "first_seen": "2026-10-26",
@@ -110982,6 +111391,19 @@
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 1
+  },
+  "d835f88d3cf40c25324c": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856500+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "d8392e72c579cb47898b": {
     "first_seen": "2026-11-24",
@@ -111736,11 +112158,11 @@
   },
   "d95c37b5bf872c2f0817": {
     "first_seen": "2026-11-08",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-11-23",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 2,
-    "seen_count": 5
+    "seen_count": 6
   },
   "d961165e6d2233b39801": {
     "first_seen": "2026-11-27",
@@ -112213,11 +112635,16 @@
   },
   "da40bdacd2f067db6183": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-03",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 1
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 2,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856601+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "da410a11547d701dca2a": {
     "first_seen": "2026-10-22",
@@ -113296,6 +113723,14 @@
     "shenzhen_probe_city": "Shenzhen",
     "shenzhen_status": "ok"
   },
+  "dc714ef9ce58afbd3ac0": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "dc7582279d07afdd2e4a": {
     "first_seen": "2026-10-15",
     "gemini_pass_count": 0,
@@ -113680,10 +114115,10 @@
   "dd20e19f942937c504be": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 1,
-    "seen_count": 1,
+    "play_pass_count": 2,
+    "seen_count": 2,
     "shenzhen_checked_at": "2026-12-04T20:02:12.402829+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 311.1,
@@ -113875,10 +114310,10 @@
   "dd93629320aa881ea548": {
     "first_seen": "2026-11-14",
     "gemini_pass_count": 1,
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 2,
-    "seen_count": 3
+    "seen_count": 4
   },
   "dd972315d604266a1a8e": {
     "first_seen": "2026-10-27",
@@ -114293,10 +114728,15 @@
   "de5b7799fbc94655809c": {
     "first_seen": "2026-12-02",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856729+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 232.0,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "de5f6be10e4de14b8603": {
     "first_seen": "2026-11-22",
@@ -115548,12 +115988,12 @@
   },
   "e0616eb9a818349b762a": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 2,
-    "seen_count": 2,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648616+00:00",
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 3,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856805+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -116071,12 +116511,12 @@
   },
   "e19495bdfdf19229eef2": {
     "first_seen": "2026-12-01",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 4,
-    "shenzhen_checked_at": "2026-12-04T20:02:12.402824+00:00",
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 5,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856472+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
@@ -116425,10 +116865,10 @@
   "e263fd169b55377e001f": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
-    "play_pass_count": 2,
-    "seen_count": 2
+    "play_pass_count": 3,
+    "seen_count": 3
   },
   "e266711a7dc399f377a1": {
     "first_seen": "2026-11-15",
@@ -116992,6 +117432,19 @@
     "play_pass_count": 4,
     "seen_count": 4
   },
+  "e3650947edbe0f1acc94": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856786+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
+  },
   "e367985b3b8344caebf4": {
     "first_seen": "2026-10-01",
     "gemini_pass_count": 1,
@@ -117016,10 +117469,10 @@
   "e36a0ba2a2dc9e28bbe6": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 1,
     "play_pass_count": 1,
-    "seen_count": 1
+    "seen_count": 2
   },
   "e36fb1129c885a641b37": {
     "first_seen": "2026-10-29",
@@ -117136,11 +117589,16 @@
   },
   "e39fb687966e1de59192": {
     "first_seen": "2026-12-03",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856494+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "e3a1fada0c5470f4411f": {
     "first_seen": "2026-11-11",
@@ -117514,10 +117972,10 @@
   "e431830db81674be789b": {
     "first_seen": "2026-12-04",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 1
+    "seen_count": 2
   },
   "e4345eea48a92d5cffaf": {
     "first_seen": "2026-10-15",
@@ -120193,6 +120651,14 @@
     "shenzhen_probe_city": null,
     "shenzhen_status": "no-stats"
   },
+  "e950165665e4196b9e50": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "e955f24d4c27cff5d2d7": {
     "first_seen": "2026-10-23",
     "gemini_pass_count": 0,
@@ -120796,11 +121262,16 @@
   },
   "ea7674bb81de0216d097": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 0,
-    "play_pass_count": 3,
-    "seen_count": 3
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856820+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 245.1,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "ea7717de681d65594ef1": {
     "first_seen": "2026-11-10",
@@ -120833,11 +121304,11 @@
   },
   "ea8a51ba0c12551c8289": {
     "first_seen": "2026-11-27",
-    "gemini_pass_count": 1,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2
+    "gemini_pass_count": 2,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3
   },
   "ea8c503326d1e48111c5": {
     "first_seen": "2026-10-26",
@@ -120913,10 +121384,10 @@
   "eab31635c3b2f2eef0c8": {
     "first_seen": "2026-11-30",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 5
+    "seen_count": 6
   },
   "eaba0270853a1eb13bcf": {
     "first_seen": "2026-11-25",
@@ -121243,16 +121714,16 @@
   },
   "eb6de498dd49900e2807": {
     "first_seen": "2026-11-30",
-    "gemini_pass_count": 4,
-    "last_seen": "2026-12-04",
-    "pass_count": 4,
-    "play_pass_count": 4,
-    "seen_count": 5,
-    "shenzhen_checked_at": "2026-12-02T13:22:33.892049+00:00",
-    "shenzhen_loss_pct": 0.0,
-    "shenzhen_ping_ms": 4.279,
-    "shenzhen_probe_city": "Shenzhen",
-    "shenzhen_status": "ok"
+    "gemini_pass_count": 5,
+    "last_seen": "2026-12-05",
+    "pass_count": 5,
+    "play_pass_count": 5,
+    "seen_count": 6,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856885+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "eb7371214867c347a45e": {
     "first_seen": "2026-11-15",
@@ -121374,6 +121845,19 @@
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 1
+  },
+  "eb9da1179ae4c8cb676a": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856655+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 558.7,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "eb9e9384e4a1813a933e": {
     "first_seen": "2026-10-01",
@@ -121599,11 +122083,11 @@
   },
   "ec0db33833b8c65a193d": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 1,
-    "play_pass_count": 1,
-    "seen_count": 2,
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 2,
+    "play_pass_count": 2,
+    "seen_count": 3,
     "shenzhen_checked_at": "2026-12-04T10:06:34.662446+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 3.778,
@@ -121998,16 +122482,16 @@
   },
   "ecf8922d164e708b50ca": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 3,
-    "last_seen": "2026-12-04",
-    "pass_count": 3,
-    "play_pass_count": 3,
-    "seen_count": 3,
-    "shenzhen_checked_at": "2026-12-03T17:40:48.648543+00:00",
+    "gemini_pass_count": 4,
+    "last_seen": "2026-12-05",
+    "pass_count": 4,
+    "play_pass_count": 4,
+    "seen_count": 4,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856846+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "timeout"
+    "shenzhen_status": "no-stats"
   },
   "ecfe03e46ec7017bd042": {
     "first_seen": "2026-10-09",
@@ -124691,6 +125175,14 @@
     "play_pass_count": 1,
     "seen_count": 1
   },
+  "f1fc5912b0c4aeb6cdb8": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
+  },
   "f1fe0657666003773b92": {
     "first_seen": "2026-11-12",
     "gemini_pass_count": 1,
@@ -124973,16 +125465,16 @@
   },
   "f26775bf72c4ee7886a0": {
     "first_seen": "2026-12-02",
-    "gemini_pass_count": 0,
-    "last_seen": "2026-12-03",
-    "pass_count": 0,
-    "play_pass_count": 1,
-    "seen_count": 2,
-    "shenzhen_checked_at": "2026-12-02T13:22:33.891886+00:00",
-    "shenzhen_loss_pct": 0.0,
-    "shenzhen_ping_ms": 3.448,
-    "shenzhen_probe_city": "Shenzhen",
-    "shenzhen_status": "ok"
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 2,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856526+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "f28a56d39c5c7500b1ab": {
     "first_seen": "2026-11-27",
@@ -124999,6 +125491,14 @@
     "pass_count": 0,
     "play_pass_count": 0,
     "seen_count": 2
+  },
+  "f28afd50a27cdf89260f": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
   },
   "f29149a2434d63c7f6fa": {
     "first_seen": "2026-11-27",
@@ -125061,10 +125561,10 @@
   "f2aec8ffdd6f8ee151a2": {
     "first_seen": "2026-10-16",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 5
+    "seen_count": 6
   },
   "f2b510b71cb21d04f16a": {
     "first_seen": "2026-10-29",
@@ -125781,6 +126281,14 @@
     "pass_count": 1,
     "play_pass_count": 3,
     "seen_count": 4
+  },
+  "f432a861e7e548c18503": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 0,
+    "seen_count": 1
   },
   "f4384cabd52a38577327": {
     "first_seen": "2026-10-18",
@@ -129222,6 +129730,19 @@
     "play_pass_count": 0,
     "seen_count": 2
   },
+  "fa1fd21823c31f30fb05": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 1,
+    "last_seen": "2026-12-05",
+    "pass_count": 1,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856674+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 188.5,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
+  },
   "fa20c32dfc4290e2983e": {
     "first_seen": "2026-10-24",
     "gemini_pass_count": 1,
@@ -129410,6 +129931,19 @@
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
     "shenzhen_status": "timeout"
+  },
+  "fa7638821507efecaba9": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856682+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "fa7b73590b36697943a7": {
     "first_seen": "2026-11-20",
@@ -130057,10 +130591,15 @@
   "fb83d18b9099b0d01c20": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
-    "play_pass_count": 0,
-    "seen_count": 2
+    "play_pass_count": 1,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856561+00:00",
+    "shenzhen_loss_pct": 0.0,
+    "shenzhen_ping_ms": 273.4,
+    "shenzhen_probe_city": "Shenzhen",
+    "shenzhen_status": "ok"
   },
   "fb896936d79555deec42": {
     "first_seen": "2026-10-06",
@@ -130489,10 +131028,10 @@
   "fc1877fa90c9a15c08ea": {
     "first_seen": "2026-12-03",
     "gemini_pass_count": 0,
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-05",
     "pass_count": 0,
     "play_pass_count": 0,
-    "seen_count": 2
+    "seen_count": 3
   },
   "fc1c237852c6fd307656": {
     "first_seen": "2026-10-08",
@@ -130922,16 +131461,16 @@
   },
   "fccd966410f27a3ee9cb": {
     "first_seen": "2026-11-17",
-    "gemini_pass_count": 2,
-    "last_seen": "2026-12-04",
-    "pass_count": 2,
-    "play_pass_count": 2,
-    "seen_count": 2,
-    "shenzhen_checked_at": "2026-12-04T10:06:34.662491+00:00",
+    "gemini_pass_count": 3,
+    "last_seen": "2026-12-05",
+    "pass_count": 3,
+    "play_pass_count": 3,
+    "seen_count": 3,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856716+00:00",
     "shenzhen_loss_pct": null,
     "shenzhen_ping_ms": null,
     "shenzhen_probe_city": null,
-    "shenzhen_status": "timeout"
+    "shenzhen_status": "no-stats"
   },
   "fcd1b942a63c8efabb99": {
     "first_seen": "2026-10-12",
@@ -131114,6 +131653,19 @@
     "pass_count": 7,
     "play_pass_count": 8,
     "seen_count": 12
+  },
+  "fd1f3e85c510b0f591cb": {
+    "first_seen": "2026-12-05",
+    "gemini_pass_count": 0,
+    "last_seen": "2026-12-05",
+    "pass_count": 0,
+    "play_pass_count": 1,
+    "seen_count": 1,
+    "shenzhen_checked_at": "2026-12-05T02:15:11.856879+00:00",
+    "shenzhen_loss_pct": null,
+    "shenzhen_ping_ms": null,
+    "shenzhen_probe_city": null,
+    "shenzhen_status": "no-stats"
   },
   "fd26d1f81565291e2c15": {
     "first_seen": "2026-10-24",
@@ -131692,11 +132244,11 @@
   },
   "fe637a8ec4181c16d8b0": {
     "first_seen": "2026-11-28",
-    "gemini_pass_count": 7,
-    "last_seen": "2026-12-04",
-    "pass_count": 7,
-    "play_pass_count": 7,
-    "seen_count": 7,
+    "gemini_pass_count": 8,
+    "last_seen": "2026-12-05",
+    "pass_count": 8,
+    "play_pass_count": 8,
+    "seen_count": 8,
     "shenzhen_checked_at": "2026-12-04T20:02:12.402800+00:00",
     "shenzhen_loss_pct": 0.0,
     "shenzhen_ping_ms": 326.2,

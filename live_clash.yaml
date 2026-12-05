@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070164 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070165 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,112 +10,168 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- udp: true
-  encryption: none
-  servername: www.tradingview.com
-  type: vless
-  port: 443
-  network: tcp
-  client-fingerprint: chrome
-  name: 🇫🇷 France, Paris | [BL] [33fb1abd]
-  server: 83.243.86.189
-  reality-opts:
+- reality-opts:
     public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
     short-id: 3d6eb45b18abfd6a
+  server: 83.243.86.189
+  name: 🇫🇷 France, Paris | [BL] [33fb1abd]
+  network: tcp
+  type: vless
   uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
   tls: true
-- ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-  udp: true
-  encryption: none
-  servername: dkfsoyk9ju2as.cloudfront.net
-  type: vless
+  servername: www.tradingview.com
   port: 443
-  network: ws
+  encryption: none
   client-fingerprint: chrome
-  name: 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  server: 108.158.198.2
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  tls: true
-- udp: true
-  encryption: none
-  servername: betmenvpn.store
-  type: vless
-  port: 20129
-  network: tcp
-  client-fingerprint: safari
-  name: 🇨🇦 Canada, Toronto | [BL]
-  server: 179.255.176.26
-  reality-opts:
-    public-key: UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8
-    short-id: 0c68c075fb4afb06
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  tls: true
-  flow: xtls-rprx-vision
-- udp: true
-  encryption: none
-  servername: cloudflare.com
-  type: vless
-  port: 52014
-  network: tcp
-  client-fingerprint: random
-  name: 🇫🇷 France, Paris | [BL] [6e56100a]
-  server: 167.17.64.42
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-- udp: true
-  encryption: none
-  servername: cloudflare.com
-  type: vless
-  port: 52014
-  network: tcp
-  client-fingerprint: ios
-  name: 🇫🇷 France, Paris | [BL] [be8eb161]
-  server: 167.17.64.42
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-- udp: true
-  encryption: none
-  servername: www.apple.com
-  type: vless
-  port: 8443
-  network: tcp
-  client-fingerprint: random
-  name: 🇭🇰 Hong Kong, Hong Kong | [BL]
-  server: 8.217.1.203
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  tls: true
-  flow: xtls-rprx-vision
-- type: vless
-  name: 🇫🇷 France | 🌐 | [BL] [817f433f]
-  server: 108.158.198.2
-  port: 443
   udp: true
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  encryption: none
-  tls: true
-  servername: dkfsoyk9ju2as.cloudfront.net
-  network: ws
+- server: 108.158.198.2
+  name: 🇫🇷 France | 🌐 | [BL] [fe637a8e]
   ws-opts:
     path: /
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
-- type: vless
-  name: 🇫🇷 France, Paris | [BL]
+  network: ws
+  type: vless
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  tls: true
+  servername: dkfsoyk9ju2as.cloudfront.net
+  port: 443
+  encryption: none
+  client-fingerprint: chrome
+  udp: true
+- reality-opts:
+    public-key: UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8
+    short-id: 0c68c075fb4afb06
+  server: 179.255.176.26
+  flow: xtls-rprx-vision
+  name: 🇨🇦 Canada, Toronto | [BL]
+  network: tcp
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  tls: true
+  servername: betmenvpn.store
+  port: 20129
+  encryption: none
+  client-fingerprint: safari
+  udp: true
+- reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
   server: 167.17.64.42
+  flow: xtls-rprx-vision
+  name: 🇫🇷 France, Paris | [BL] [6e56100a]
+  network: tcp
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  port: 52014
+  encryption: none
+  client-fingerprint: random
+  udp: true
+- reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 167.17.64.42
+  flow: xtls-rprx-vision
+  name: 🇫🇷 France, Paris | [BL] [be8eb161]
+  network: tcp
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  port: 52014
+  encryption: none
+  client-fingerprint: ios
+  udp: true
+- reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  server: 8.217.1.203
+  flow: xtls-rprx-vision
+  name: 🇭🇰 Hong Kong, Hong Kong | [BL]
+  network: tcp
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  tls: true
+  servername: www.apple.com
+  port: 8443
+  encryption: none
+  client-fingerprint: random
+  udp: true
+- server: 108.158.198.2
+  name: 🇫🇷 France | 🌐 | [BL] [817f433f]
+  ws-opts:
+    path: /
+    headers:
+      Host: dkfsoyk9ju2as.cloudfront.net
+  network: ws
+  type: vless
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  tls: true
+  servername: dkfsoyk9ju2as.cloudfront.net
+  port: 443
+  encryption: none
+  udp: true
+- reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 167.17.64.42
+  flow: xtls-rprx-vision
+  name: 🇫🇷 France, Paris | [BL] [b09849f6]
+  network: tcp
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: cloudflare.com
+  port: 52014
+  encryption: none
+  client-fingerprint: chrome
+  udp: true
+- server: cloudzy.tvbs747.eu.cc
+  name: 🇸🇬 Singapore, Singapore | [BL] [b9c22924]
+  ws-opts:
+    path: /vless
+    headers:
+      Host: cloudzy.tvbs747.eu.cc
+  network: ws
+  type: vless
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  tls: true
+  servername: cloudzy.tvbs747.eu.cc
+  port: 443
+  encryption: none
+  udp: true
+- server: cloudzy.tvbs747.eu.cc
+  name: 🇸🇬 Singapore, Singapore | [BL] [1c960466]
+  ws-opts:
+    path: /vless
+  network: ws
+  type: vless
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  tls: true
+  servername: cloudzy.tvbs747.eu.cc
+  port: 443
+  encryption: none
+  client-fingerprint: chrome
+  udp: true
+- reality-opts:
+    public-key: yZq38R9ZNPnB6UVZtz6VxfMqJtRtQuuN7BbvSIN5CVY
+    short-id: e8744db3979e7814
+  server: 3c9afat.pl4.nodegate.club
+  name: 🇮🇱 Israel, Tel Aviv | [BL]
+  network: tcp
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  servername: 3c9afat.pl4.nodegate.club
+  port: 443
+  encryption: none
+  client-fingerprint: firefox
+  udp: true
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [81684f4d]
+  server: 167.17.64.176
   port: 52014
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -123,13 +179,58 @@ proxies:
   tls: true
   servername: cloudflare.com
   flow: xtls-rprx-vision
-  client-fingerprint: chrome
+  client-fingerprint: ios
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   network: tcp
 - type: vless
-  name: 🇸🇬 Singapore, Singapore | [BL] [b9c22924]
+  name: 🇫🇷 France, Paris | [BL] [24aabc8d]
+  server: 167.17.64.176
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- type: vless
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [c9dcd0f5]
+  server: 185.246.223.36
+  port: 8443
+  udp: true
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  encryption: none
+  tls: true
+  servername: tradingview.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  network: tcp
+- type: vless
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [37b99f42]
+  server: cloud-de04.dynv6.net
+  port: 8443
+  udp: true
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  encryption: none
+  tls: true
+  servername: tradingview.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  network: tcp
+- type: vless
+  name: 🇸🇬 Singapore, Singapore | [BL]
   server: cloudzy.tvbs747.eu.cc
   port: 443
   udp: true
@@ -137,37 +238,71 @@ proxies:
   encryption: none
   tls: true
   servername: cloudzy.tvbs747.eu.cc
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /vless
     headers:
       Host: cloudzy.tvbs747.eu.cc
 - type: vless
-  name: 🇸🇬 Singapore, Singapore | [BL] [1c960466]
-  server: cloudzy.tvbs747.eu.cc
+  name: 🇪🇪 Estonia [*CIDR]
+  server: 168.113.141.142
   port: 443
   udp: true
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
   encryption: none
   tls: true
-  servername: cloudzy.tvbs747.eu.cc
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
+  servername: frames.larchstatic.com
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: 8c5d1aac44870976
+  network: tcp
 - type: vless
-  name: 🇮🇱 Israel, Tel Aviv | [BL]
-  server: 3c9afat.pl4.nodegate.club
-  port: 443
+  name: 🇵🇱 Poland, Warsaw | [BL]
+  server: pol.appict.vip
+  port: 3443
   udp: true
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: 6b9e1acd-643a-446a-be0b-a59f85d8e9dc
   encryption: none
   tls: true
-  servername: 3c9afat.pl4.nodegate.club
+  servername: pol.appict.vip
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
   reality-opts:
-    public-key: yZq38R9ZNPnB6UVZtz6VxfMqJtRtQuuN7BbvSIN5CVY
-    short-id: e8744db3979e7814
+    public-key: 8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI
+    short-id: 79967aaf8d65ffbf
+  network: tcp
+- type: vless
+  name: 🇮🇹 Italy [*CIDR] [08632ab9]
+  server: 168.113.143.31
+  port: 443
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  encryption: none
+  tls: true
+  servername: glyphs.larchstatic.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
+  network: tcp
+- type: vless
+  name: 🇮🇹 Italy [*CIDR] [215a8069]
+  server: 168.113.143.31
+  port: 443
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  encryption: none
+  tls: true
+  servername: glyphs.larchstatic.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+    short-id: c41e35299956dfb4
   network: tcp
 proxy-groups:
 - name: Fine
@@ -182,10 +317,19 @@ proxy-groups:
   - 🇫🇷 France, Paris | [BL] [be8eb161]
   - 🇭🇰 Hong Kong, Hong Kong | [BL]
   - 🇫🇷 France | 🌐 | [BL] [817f433f]
-  - 🇫🇷 France, Paris | [BL]
+  - 🇫🇷 France, Paris | [BL] [b09849f6]
   - 🇸🇬 Singapore, Singapore | [BL] [b9c22924]
   - 🇸🇬 Singapore, Singapore | [BL] [1c960466]
   - 🇮🇱 Israel, Tel Aviv | [BL]
+  - 🇫🇷 France, Paris | [BL] [81684f4d]
+  - 🇫🇷 France, Paris | [BL] [24aabc8d]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL] [c9dcd0f5]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL] [37b99f42]
+  - 🇸🇬 Singapore, Singapore | [BL]
+  - 🇪🇪 Estonia [*CIDR]
+  - 🇵🇱 Poland, Warsaw | [BL]
+  - 🇮🇹 Italy [*CIDR] [08632ab9]
+  - 🇮🇹 Italy [*CIDR] [215a8069]
   default-selected: 🇫🇷 France, Paris | [BL] [33fb1abd]
 - name: AUTO
   type: url-test
@@ -197,10 +341,19 @@ proxy-groups:
   - 🇫🇷 France, Paris | [BL] [be8eb161]
   - 🇭🇰 Hong Kong, Hong Kong | [BL]
   - 🇫🇷 France | 🌐 | [BL] [817f433f]
-  - 🇫🇷 France, Paris | [BL]
+  - 🇫🇷 France, Paris | [BL] [b09849f6]
   - 🇸🇬 Singapore, Singapore | [BL] [b9c22924]
   - 🇸🇬 Singapore, Singapore | [BL] [1c960466]
   - 🇮🇱 Israel, Tel Aviv | [BL]
+  - 🇫🇷 France, Paris | [BL] [81684f4d]
+  - 🇫🇷 France, Paris | [BL] [24aabc8d]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL] [c9dcd0f5]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL] [37b99f42]
+  - 🇸🇬 Singapore, Singapore | [BL]
+  - 🇪🇪 Estonia [*CIDR]
+  - 🇵🇱 Poland, Warsaw | [BL]
+  - 🇮🇹 Italy [*CIDR] [08632ab9]
+  - 🇮🇹 Italy [*CIDR] [215a8069]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
