@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070166 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070167 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -11,119 +11,208 @@ profile:
   store-selected: true
 proxies:
 - client-fingerprint: chrome
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  server: 83.243.86.189
+  tls: true
+  encryption: none
   port: 443
   network: tcp
-  encryption: none
   reality-opts:
     public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
     short-id: 3d6eb45b18abfd6a
+  udp: true
   name: 🇫🇷 France, Paris | [BL] [33fb1abd]
+  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
+  type: vless
   servername: www.tradingview.com
-  server: 83.243.86.189
-  type: vless
-  udp: true
+- server: cloudzy.tvbs747.eu.cc
   tls: true
-- client-fingerprint: chrome
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  encryption: none
   port: 443
   network: ws
-  encryption: none
-  name: 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  servername: dkfsoyk9ju2as.cloudfront.net
   ws-opts:
-    path: /
+    path: /vless
     headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-  server: 108.158.198.2
-  type: vless
+      Host: cloudzy.tvbs747.eu.cc
   udp: true
-  tls: true
-- uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  port: 443
-  network: ws
-  encryption: none
-  name: 🇫🇷 France | 🌐 | [BL] [817f433f]
-  servername: dkfsoyk9ju2as.cloudfront.net
-  ws-opts:
-    path: /
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
-  server: 108.158.198.2
-  type: vless
-  udp: true
-  tls: true
-- uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
-  port: 443
-  network: ws
-  encryption: none
   name: 🇸🇬 Singapore, Singapore | [BL] [b9c22924]
-  servername: cloudzy.tvbs747.eu.cc
-  ws-opts:
-    path: /vless
-    headers:
-      Host: cloudzy.tvbs747.eu.cc
-  server: cloudzy.tvbs747.eu.cc
-  type: vless
-  udp: true
-  tls: true
-- client-fingerprint: chrome
   uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  type: vless
+  servername: cloudzy.tvbs747.eu.cc
+- client-fingerprint: chrome
+  server: cloudzy.tvbs747.eu.cc
+  tls: true
+  encryption: none
   port: 443
   network: ws
-  encryption: none
+  ws-opts:
+    path: /vless
+  udp: true
   name: 🇸🇬 Singapore, Singapore | [BL] [1c960466]
-  servername: cloudzy.tvbs747.eu.cc
-  ws-opts:
-    path: /vless
-  server: cloudzy.tvbs747.eu.cc
-  type: vless
-  udp: true
-  tls: true
-- client-fingerprint: firefox
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  port: 443
-  network: tcp
-  encryption: none
-  reality-opts:
-    public-key: yZq38R9ZNPnB6UVZtz6VxfMqJtRtQuuN7BbvSIN5CVY
-    short-id: e8744db3979e7814
-  name: 🇮🇱 Israel, Tel Aviv | [BL]
-  servername: 3c9afat.pl4.nodegate.club
-  server: 3c9afat.pl4.nodegate.club
-  type: vless
-  udp: true
-  tls: true
-- client-fingerprint: chrome
   uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  type: vless
+  servername: cloudzy.tvbs747.eu.cc
+- client-fingerprint: chrome
+  server: cloudzy.tvbs747.eu.cc
+  tls: true
+  encryption: none
   port: 443
   network: ws
-  encryption: none
-  name: 🇸🇬 Singapore, Singapore | [BL]
-  servername: cloudzy.tvbs747.eu.cc
   ws-opts:
     path: /vless
     headers:
       Host: cloudzy.tvbs747.eu.cc
-  server: cloudzy.tvbs747.eu.cc
-  type: vless
   udp: true
-  tls: true
+  name: 🇸🇬 Singapore, Singapore | [BL]
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  type: vless
+  servername: cloudzy.tvbs747.eu.cc
 - client-fingerprint: firefox
-  uuid: 6b9e1acd-643a-446a-be0b-a59f85d8e9dc
+  server: pol.appict.vip
+  tls: true
+  flow: xtls-rprx-vision
+  encryption: none
   port: 3443
   network: tcp
-  encryption: none
   reality-opts:
     public-key: 8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI
     short-id: 79967aaf8d65ffbf
-  name: 🇵🇱 Poland, Warsaw | [BL]
-  servername: pol.appict.vip
-  flow: xtls-rprx-vision
-  server: pol.appict.vip
-  type: vless
   udp: true
+  name: 🇵🇱 Poland, Warsaw | [BL]
+  uuid: 6b9e1acd-643a-446a-be0b-a59f85d8e9dc
+  type: vless
+  servername: pol.appict.vip
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [e020b6e0]
+  server: pub.plumstatic.com
+  port: 443
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  encryption: none
   tls: true
+  servername: pub.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇮🇳 India, Mumbai | [BL] [c1502c71]
+  server: cdn2.plumstatic.com
+  port: 443
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  encryption: none
+  tls: true
+  servername: cdn2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  server: 13.143.137.15
+  port: 31001
+  udp: true
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  encryption: none
+  tls: true
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc
+    short-id: 5bc6cbb663c9561d
+- type: vless
+  name: 🇷🇴 Romania, Bucharest | [BL]
+  server: 13.143.137.15
+  port: 31503
+  udp: true
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  encryption: none
+  tls: true
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs
+    short-id: baae652d789193fc
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [3f67f424]
+  server: pub.plumstatic.com
+  port: 443
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  encryption: none
+  tls: true
+  servername: pub.plumstatic.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇫🇷 France, Roubaix | 🌐 | [BL]
+  server: 9.247.23.186
+  port: 443
+  udp: true
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  encryption: none
+  tls: true
+  servername: crops-video.download
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+- type: vless
+  name: 🇯🇵 Japan, Minato | [BL] [3a2d00f0]
+  server: 188.114.97.1
+  port: 443
+  udp: true
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  encryption: none
+  tls: true
+  servername: orc.a56.me
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
+- type: vless
+  name: 🇧🇬 Bulgaria, Sofia | [BL]
+  server: assets2.plumstatic.com
+  port: 443
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  encryption: none
+  tls: true
+  servername: assets2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇮🇳 India, Mumbai | [BL] [d9d45b49]
+  server: cdn2.plumstatic.com
+  port: 443
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+  encryption: none
+  tls: true
+  servername: cdn2.plumstatic.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇯🇵 Japan, Minato | [BL] [de3e73e6]
+  server: 188.114.97.1
+  port: 443
+  udp: true
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  encryption: none
+  tls: true
+  servername: orc.a56.me
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
 proxy-groups:
 - name: Fine
   type: select
@@ -131,25 +220,39 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇫🇷 France, Paris | [BL] [33fb1abd]
-  - 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  - 🇫🇷 France | 🌐 | [BL] [817f433f]
   - 🇸🇬 Singapore, Singapore | [BL] [b9c22924]
   - 🇸🇬 Singapore, Singapore | [BL] [1c960466]
-  - 🇮🇱 Israel, Tel Aviv | [BL]
   - 🇸🇬 Singapore, Singapore | [BL]
   - 🇵🇱 Poland, Warsaw | [BL]
+  - 🇫🇷 France, Paris | [BL] [e020b6e0]
+  - 🇮🇳 India, Mumbai | [BL] [c1502c71]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇷🇴 Romania, Bucharest | [BL]
+  - 🇫🇷 France, Paris | [BL] [3f67f424]
+  - 🇫🇷 France, Roubaix | 🌐 | [BL]
+  - 🇯🇵 Japan, Minato | [BL] [3a2d00f0]
+  - 🇧🇬 Bulgaria, Sofia | [BL]
+  - 🇮🇳 India, Mumbai | [BL] [d9d45b49]
+  - 🇯🇵 Japan, Minato | [BL] [de3e73e6]
   default-selected: 🇫🇷 France, Paris | [BL] [33fb1abd]
 - name: AUTO
   type: url-test
   proxies:
   - 🇫🇷 France, Paris | [BL] [33fb1abd]
-  - 🇫🇷 France | 🌐 | [BL] [fe637a8e]
-  - 🇫🇷 France | 🌐 | [BL] [817f433f]
   - 🇸🇬 Singapore, Singapore | [BL] [b9c22924]
   - 🇸🇬 Singapore, Singapore | [BL] [1c960466]
-  - 🇮🇱 Israel, Tel Aviv | [BL]
   - 🇸🇬 Singapore, Singapore | [BL]
   - 🇵🇱 Poland, Warsaw | [BL]
+  - 🇫🇷 France, Paris | [BL] [e020b6e0]
+  - 🇮🇳 India, Mumbai | [BL] [c1502c71]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇷🇴 Romania, Bucharest | [BL]
+  - 🇫🇷 France, Paris | [BL] [3f67f424]
+  - 🇫🇷 France, Roubaix | 🌐 | [BL]
+  - 🇯🇵 Japan, Minato | [BL] [3a2d00f0]
+  - 🇧🇬 Bulgaria, Sofia | [BL]
+  - 🇮🇳 India, Mumbai | [BL] [d9d45b49]
+  - 🇯🇵 Japan, Minato | [BL] [de3e73e6]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
