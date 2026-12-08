@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070171 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070172 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,126 +10,152 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- tls: true
-  type: vless
-  port: 443
-  servername: img2.plumstatic.com
+- network: ws
   server: img2.plumstatic.com
-  udp: true
+  encryption: none
+  ws-opts:
+    path: /ws
+  type: vless
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  network: ws
+  tls: true
+  servername: img2.plumstatic.com
+  port: 443
+  udp: true
   name: 🇮🇳 India, Mumbai | [BL] [4e710c1a]
-  ws-opts:
-    path: /ws
-  encryption: none
-- tls: true
-  type: vless
-  port: 2087
-  servername: se1.vlnet.site
-  server: 8.6.112.0
-  udp: true
-  uuid: efda5555-4c2c-563e-956d-1478ca33eb77
-  network: ws
-  name: 🇮🇪 Ireland, Portlaoise (Knockmay) | [BL] [72a55764]
-  ws-opts:
-    path: /vless
-    headers:
-      Host: se1.vlnet.site
-  encryption: none
-- tls: true
-  type: vless
-  port: 2087
-  servername: se1.vlnet.site
-  client-fingerprint: chrome
-  server: 8.6.112.0
-  udp: true
-  uuid: efda5555-4c2c-563e-956d-1478ca33eb77
-  network: ws
-  name: 🇮🇪 Ireland, Portlaoise (Knockmay) | [BL] [e4f7ad67]
-  ws-opts:
-    headers:
-      Host: se1.vlnet.site
-  encryption: none
-- tls: true
-  type: vless
-  port: 443
-  servername: audio.plumstatic.com
-  client-fingerprint: chrome
-  server: audio.plumstatic.com
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  network: ws
-  name: 🇮🇹 Italy, Palermo | [BL]
-  ws-opts:
-    path: /ws
-  encryption: none
-- tls: true
-  type: vless
-  port: 443
-  servername: upload.plumstatic.com
-  server: upload.plumstatic.com
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  network: ws
-  name: 🇫🇷 France, Paris | [BL] [39a7607d]
-  ws-opts:
-    path: /ws
-  encryption: none
-- tls: true
-  type: vless
-  port: 443
-  servername: img2.plumstatic.com
-  client-fingerprint: chrome
+- network: ws
   server: img2.plumstatic.com
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  network: ws
-  name: 🇮🇳 India, Mumbai | [BL] [9e474bef]
-  ws-opts:
-    path: /ws
   encryption: none
-- tls: true
-  type: vless
-  port: 443
-  servername: data.plumstatic.com
   client-fingerprint: chrome
-  server: data.plumstatic.com
-  udp: true
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  network: ws
-  name: 🇫🇷 France, Paris | [BL] [7731860f]
   ws-opts:
     path: /ws
-  encryption: none
-- tls: true
-  reality-opts:
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: img2.plumstatic.com
+  port: 443
+  udp: true
+  name: 🇮🇳 India, Mumbai | [BL] [9e474bef]
+- reality-opts:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
     short-id: 1463e3da6fb051f8
-  type: vless
-  port: 443
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: firefox
-  server: 95e489t.pl17.hopnode.icu
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   network: tcp
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  server: 95e489t.pl17.hopnode.icu
   encryption: none
+  client-fingerprint: firefox
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  servername: 95e489t.pl17.hopnode.icu
+  port: 443
+  udp: true
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+- network: ws
+  server: mirror.plumstatic.com
+  encryption: none
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: mirror.plumstatic.com
+  port: 443
+  udp: true
+  name: 🇧🇬 Bulgaria, Sofia | [BL] [8ec20457]
 - type: vless
-  name: 🇧🇬 Bulgaria, Sofia | [BL] [8d9e8462]
-  server: assets2.plumstatic.com
+  name: 🇺🇸 United States, Los Angeles | [BL] [62b0b768]
+  server: content.plumstatic.com
   port: 443
   udp: true
   uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   encryption: none
   tls: true
-  servername: assets2.plumstatic.com
+  servername: content.plumstatic.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
+    headers:
+      Host: content.plumstatic.com
 - type: vless
-  name: 🇧🇬 Bulgaria, Sofia | [BL] [8ec20457]
+  name: 🇺🇸 United States, Atlanta | [BL]
+  server: res.plumstatic.com
+  port: 443
+  udp: true
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  encryption: none
+  tls: true
+  servername: res.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL]
+  server: 167.17.74.191
+  port: 443
+  udp: true
+  uuid: a4e33dc8-a0e0-49e5-99a8-59994e2e4653
+  encryption: none
+  tls: true
+  servername: us.4subnodes.com
+  client-fingerprint: firefox
+- type: vless
+  name: 🇺🇸 United States, Los Angeles | [BL] [b5c3e213]
+  server: content.plumstatic.com
+  port: 443
+  udp: true
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  encryption: none
+  tls: true
+  servername: content.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: content.plumstatic.com
+- type: vless
+  name: 🇺🇸 United States, Orem | [BL]
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  udp: true
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  encryption: none
+  tls: true
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  network: tcp
+- type: vless
+  name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  udp: true
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  encryption: none
+  tls: true
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: edge
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  network: tcp
+- type: vless
+  name: 🇸🇬 Singapore, Singapore | [BL] [1c960466]
+  server: cloudzy.tvbs747.eu.cc
+  port: 443
+  udp: true
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  encryption: none
+  tls: true
+  servername: cloudzy.tvbs747.eu.cc
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+- type: vless
+  name: 🇧🇬 Bulgaria, Sofia | [BL]
   server: mirror.plumstatic.com
   port: 443
   udp: true
@@ -137,10 +163,108 @@ proxies:
   encryption: none
   tls: true
   servername: mirror.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇮🇹 Italy, Palermo | [BL]
+  server: audio.plumstatic.com
+  port: 443
+  udp: true
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  encryption: none
+  tls: true
+  servername: audio.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇫🇷 France, Paris | [BL]
+  server: upload.plumstatic.com
+  port: 443
+  udp: true
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  encryption: none
+  tls: true
+  servername: upload.plumstatic.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
+- type: vless
+  name: 🇫🇷 France, Gravelines | [BL] [7f37789e]
+  server: kfz.enzonic.dev
+  port: 443
+  udp: true
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  encryption: none
+  tls: true
+  servername: kfz.enzonic.dev
+  network: ws
+  ws-opts:
+    path: /
+- type: vless
+  name: 🇫🇷 France, Gravelines | [BL] [bf773f97]
+  server: kfz.enzonic.dev
+  port: 443
+  udp: true
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  encryption: none
+  tls: true
+  servername: kfz.enzonic.dev
+  client-fingerprint: chrome
+  network: ws
+- type: vless
+  name: 🇭🇷 Croatia, Sisak | [BL]
+  server: shop-2pbd.sagereef.org
+  port: 443
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  encryption: none
+  tls: true
+  servername: shop-2pbd.sagereef.org
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- type: vless
+  name: 🇸🇬 Singapore, Singapore | [BL] [05a37b6e]
+  server: cloudzy.tvbs747.eu.cc
+  port: 443
+  udp: true
+  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
+  encryption: none
+  tls: true
+  servername: cloudzy.tvbs747.eu.cc
+  network: ws
+  ws-opts:
+    path: /vless
+- type: vless
+  name: 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL] [e06cf07d]
+  server: store-s73x.sagereef.org
+  port: 443
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  encryption: none
+  tls: true
+  servername: store-s73x.sagereef.org
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- type: vless
+  name: 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL] [c8d7f6fe]
+  server: 150.40.126.39
+  port: 443
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  encryption: none
+  tls: true
+  servername: store-s73x.sagereef.org
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: Fine
   type: select
@@ -148,29 +272,49 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇮🇳 India, Mumbai | [BL] [4e710c1a]
-  - 🇮🇪 Ireland, Portlaoise (Knockmay) | [BL] [72a55764]
-  - 🇮🇪 Ireland, Portlaoise (Knockmay) | [BL] [e4f7ad67]
-  - 🇮🇹 Italy, Palermo | [BL]
-  - 🇫🇷 France, Paris | [BL] [39a7607d]
   - 🇮🇳 India, Mumbai | [BL] [9e474bef]
-  - 🇫🇷 France, Paris | [BL] [7731860f]
   - 🇩🇪 Germany, Frankfurt am Main | [BL]
-  - 🇧🇬 Bulgaria, Sofia | [BL] [8d9e8462]
   - 🇧🇬 Bulgaria, Sofia | [BL] [8ec20457]
+  - 🇺🇸 United States, Los Angeles | [BL] [62b0b768]
+  - 🇺🇸 United States, Atlanta | [BL]
+  - 🇺🇸 United States | 🌐 | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL] [b5c3e213]
+  - 🇺🇸 United States, Orem | [BL]
+  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - 🇸🇬 Singapore, Singapore | [BL] [1c960466]
+  - 🇧🇬 Bulgaria, Sofia | [BL]
+  - 🇮🇹 Italy, Palermo | [BL]
+  - 🇫🇷 France, Paris | [BL]
+  - 🇫🇷 France, Gravelines | [BL] [7f37789e]
+  - 🇫🇷 France, Gravelines | [BL] [bf773f97]
+  - 🇭🇷 Croatia, Sisak | [BL]
+  - 🇸🇬 Singapore, Singapore | [BL] [05a37b6e]
+  - 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL] [e06cf07d]
+  - 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL] [c8d7f6fe]
   default-selected: 🇮🇳 India, Mumbai | [BL] [4e710c1a]
 - name: AUTO
   type: url-test
   proxies:
   - 🇮🇳 India, Mumbai | [BL] [4e710c1a]
-  - 🇮🇪 Ireland, Portlaoise (Knockmay) | [BL] [72a55764]
-  - 🇮🇪 Ireland, Portlaoise (Knockmay) | [BL] [e4f7ad67]
-  - 🇮🇹 Italy, Palermo | [BL]
-  - 🇫🇷 France, Paris | [BL] [39a7607d]
   - 🇮🇳 India, Mumbai | [BL] [9e474bef]
-  - 🇫🇷 France, Paris | [BL] [7731860f]
   - 🇩🇪 Germany, Frankfurt am Main | [BL]
-  - 🇧🇬 Bulgaria, Sofia | [BL] [8d9e8462]
   - 🇧🇬 Bulgaria, Sofia | [BL] [8ec20457]
+  - 🇺🇸 United States, Los Angeles | [BL] [62b0b768]
+  - 🇺🇸 United States, Atlanta | [BL]
+  - 🇺🇸 United States | 🌐 | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL] [b5c3e213]
+  - 🇺🇸 United States, Orem | [BL]
+  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - 🇸🇬 Singapore, Singapore | [BL] [1c960466]
+  - 🇧🇬 Bulgaria, Sofia | [BL]
+  - 🇮🇹 Italy, Palermo | [BL]
+  - 🇫🇷 France, Paris | [BL]
+  - 🇫🇷 France, Gravelines | [BL] [7f37789e]
+  - 🇫🇷 France, Gravelines | [BL] [bf773f97]
+  - 🇭🇷 Croatia, Sisak | [BL]
+  - 🇸🇬 Singapore, Singapore | [BL] [05a37b6e]
+  - 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL] [e06cf07d]
+  - 🇷🇸 Serbia, Belgrade (New Belgrade) | [BL] [c8d7f6fe]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
