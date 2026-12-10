@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070175 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070176 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,35 +10,60 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- type: vless
+- tls: true
   name: 🇺🇸 United States, Los Angeles (Central-Alameda) | [BL]
-  server: 23.144.20.42
-  port: 30994
   udp: true
+  server: 23.144.20.42
   uuid: 737cf409-7d00-426a-c09a-2cd9bfbdfa9d
-  encryption: none
-  tls: true
-  servername: lax4837.585456.xyz
-  network: ws
   ws-opts:
     path: /jiezou1
     headers:
       Host: lax4837.585456.xyz
-- type: vless
-  name: 🇵🇱 Poland, Warsaw | [BL]
-  server: 170.168.5.35
-  port: 443
-  udp: true
-  uuid: 1f43201f-a694-0017-bf02-7403987c198b
+  port: 30994
   encryption: none
-  tls: true
-  servername: ru1g.offzaim.online
-  client-fingerprint: firefox
+  type: vless
+  servername: lax4837.585456.xyz
   network: ws
+- tls: true
+  name: 🇵🇱 Poland, Warsaw | [BL]
+  udp: true
+  server: 170.168.5.35
+  uuid: 1f43201f-a694-0017-bf02-7403987c198b
   ws-opts:
     path: /cd
     headers:
       Host: ru1g.offzaim.online
+  port: 443
+  encryption: none
+  client-fingerprint: firefox
+  type: vless
+  servername: ru1g.offzaim.online
+  network: ws
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [6bc8d028]
+  server: upload.plumstatic.com
+  port: 443
+  udp: true
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  encryption: none
+  tls: true
+  servername: upload.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vless
+  name: 🇫🇷 France, Paris | [BL] [23853914]
+  server: upload.plumstatic.com
+  port: 443
+  udp: true
+  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  encryption: none
+  tls: true
+  servername: upload.plumstatic.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
 proxy-groups:
 - name: Fine
   type: select
@@ -47,12 +72,16 @@ proxy-groups:
   - DIRECT
   - 🇺🇸 United States, Los Angeles (Central-Alameda) | [BL]
   - 🇵🇱 Poland, Warsaw | [BL]
+  - 🇫🇷 France, Paris | [BL] [6bc8d028]
+  - 🇫🇷 France, Paris | [BL] [23853914]
   default-selected: 🇺🇸 United States, Los Angeles (Central-Alameda) | [BL]
 - name: AUTO
   type: url-test
   proxies:
   - 🇺🇸 United States, Los Angeles (Central-Alameda) | [BL]
   - 🇵🇱 Poland, Warsaw | [BL]
+  - 🇫🇷 France, Paris | [BL] [6bc8d028]
+  - 🇫🇷 France, Paris | [BL] [23853914]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
