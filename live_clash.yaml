@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070176 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070177 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,78 +10,238 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- tls: true
-  name: 🇺🇸 United States, Los Angeles (Central-Alameda) | [BL]
-  udp: true
-  server: 23.144.20.42
-  uuid: 737cf409-7d00-426a-c09a-2cd9bfbdfa9d
-  ws-opts:
-    path: /jiezou1
-    headers:
-      Host: lax4837.585456.xyz
-  port: 30994
-  encryption: none
-  type: vless
-  servername: lax4837.585456.xyz
-  network: ws
-- tls: true
-  name: 🇵🇱 Poland, Warsaw | [BL]
-  udp: true
-  server: 170.168.5.35
-  uuid: 1f43201f-a694-0017-bf02-7403987c198b
-  ws-opts:
-    path: /cd
-    headers:
-      Host: ru1g.offzaim.online
-  port: 443
-  encryption: none
-  client-fingerprint: firefox
-  type: vless
-  servername: ru1g.offzaim.online
-  network: ws
 - type: vless
-  name: 🇫🇷 France, Paris | [BL] [6bc8d028]
-  server: upload.plumstatic.com
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [d0d24656]
+  server: www.zoom.us
   port: 443
   udp: true
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
   encryption: none
   tls: true
-  servername: upload.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-- type: vless
-  name: 🇫🇷 France, Paris | [BL] [23853914]
-  server: upload.plumstatic.com
-  port: 443
-  udp: true
-  uuid: 397ed0a1-5afd-472b-b3d8-3112146bceef
-  encryption: none
-  tls: true
-  servername: upload.plumstatic.com
+  servername: matrix.phonicsindia.mobi
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- type: vmess
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [235d4f57]
+  server: news.zoom.us
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: /
+- type: vmess
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [79eefa98]
+  server: 141.193.213.20
+  port: 8443
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: /
+- type: vless
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL] [dda2c36d]
+  server: 5d0319t.nl7.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  network: tcp
+- type: vless
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL] [f953aa80]
+  server: 717252g.nl8.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 717252g.nl8.h1clayd.click
+  client-fingerprint: safari
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- type: vless
+  name: 🇺🇸 United States, Cleveland | [BL]
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  encryption: none
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+    short-id: 35743ad235e9b7aa
+  network: tcp
+- type: vless
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL] [4181d61b]
+  server: 15b171g.nl7.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: ios
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- type: vless
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL] [80cf656e]
+  server: 717252g.nl8.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 717252g.nl8.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+    short-id: d3bd772514c87d28
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 204adda7e3da
+- type: vless
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL] [0774dc80]
+  server: 15b171g.nl7.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+- type: vless
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL] [207b27bb]
+  server: 76574ct.nl8.h1clayd.click
+  port: 443
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  encryption: none
+  tls: true
+  servername: 76574ct.nl8.h1clayd.click
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+    short-id: 2ca59bdc5121f921
+  network: tcp
+- type: vless
+  name: 🇺🇸 United States, Dallas | [BL] [5ebfd971]
+  server: a67a39g.us12.safetunn.shop
+  port: 443
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  encryption: none
+  tls: true
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+- type: vless
+  name: 🇺🇸 United States, Dallas | [BL] [7ed7d90d]
+  server: 8cc3e3t.us12.safetunn.shop
+  port: 443
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  encryption: none
+  tls: true
+  servername: 8cc3e3t.us12.safetunn.shop
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  network: tcp
+- type: vless
+  name: 🇸🇪 Sweden, Stockholm | [BL]
+  server: 6d0d3ct.se5.h1clayd.shop
+  port: 443
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  encryption: none
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  network: tcp
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States, Los Angeles (Central-Alameda) | [BL]
-  - 🇵🇱 Poland, Warsaw | [BL]
-  - 🇫🇷 France, Paris | [BL] [6bc8d028]
-  - 🇫🇷 France, Paris | [BL] [23853914]
-  default-selected: 🇺🇸 United States, Los Angeles (Central-Alameda) | [BL]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [d0d24656]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [235d4f57]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [79eefa98]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [dda2c36d]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [f953aa80]
+  - 🇺🇸 United States, Cleveland | [BL]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [4181d61b]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [80cf656e]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [0774dc80]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [207b27bb]
+  - 🇺🇸 United States, Dallas | [BL] [5ebfd971]
+  - 🇺🇸 United States, Dallas | [BL] [7ed7d90d]
+  - 🇸🇪 Sweden, Stockholm | [BL]
+  default-selected: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [d0d24656]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States, Los Angeles (Central-Alameda) | [BL]
-  - 🇵🇱 Poland, Warsaw | [BL]
-  - 🇫🇷 France, Paris | [BL] [6bc8d028]
-  - 🇫🇷 France, Paris | [BL] [23853914]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [d0d24656]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [235d4f57]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [79eefa98]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [dda2c36d]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [f953aa80]
+  - 🇺🇸 United States, Cleveland | [BL]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [4181d61b]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [80cf656e]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [0774dc80]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [207b27bb]
+  - 🇺🇸 United States, Dallas | [BL] [5ebfd971]
+  - 🇺🇸 United States, Dallas | [BL] [7ed7d90d]
+  - 🇸🇪 Sweden, Stockholm | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
