@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070179 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070180 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,101 +10,31 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- flow: xtls-rprx-vision
-  server: 6eceedt.tr2.safetunn.shop
+- type: vless
+  name: 🇭🇰 Hong Kong, Lau Fau Shan | [BL]
+  server: 210.0.244.253
+  port: 443
+  udp: true
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   encryption: none
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: firefox
   reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  client-fingerprint: firefox
-  name: 🇺🇸 United States, Cleveland | [BL]
-  network: tcp
-  udp: true
-  servername: 6eceedt.tr2.safetunn.shop
-  type: vless
-  port: 443
-- type: vless
-  name: 🇺🇸 United States, San Jose | [BL]
-  server: ustv.hkdsync.com
-  port: 2083
-  udp: true
-  uuid: 1d7177e4-bd16-455e-888d-3ae272ddf52a
-  encryption: none
-  tls: true
-  servername: us-dl2.fileuscloud.xyz
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /uslag
-    headers:
-      Host: us-dl2.fileuscloud.xyz
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [8293d67d]
-  server: 141.193.213.20
-  port: 8443
-  udp: true
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  encryption: none
-  tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /dula
-    headers:
-      Host: speed.dulacloud.store
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [ba24ea67]
-  server: 141.193.213.20
-  port: 8443
-  udp: true
-  uuid: 7967bf59-57e3-4cde-9898-527b0fe60022
-  encryption: none
-  tls: true
-  servername: speed.dulacloud.store
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /dula
-    headers:
-      Host: speed.dulacloud.store
-- type: vless
-  name: 🇳🇱 The Netherlands, Eygelshoven | [BL]
-  server: 168.113.137.79
-  port: 443
-  udp: true
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  encryption: none
-  tls: true
-  servername: ridge79.nookandladle.xyz
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: ridge79.nookandladle.xyz
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States, Cleveland | [BL]
-  - 🇺🇸 United States, San Jose | [BL]
-  - 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [8293d67d]
-  - 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [ba24ea67]
-  - 🇳🇱 The Netherlands, Eygelshoven | [BL]
-  default-selected: 🇺🇸 United States, Cleveland | [BL]
+  - 🇭🇰 Hong Kong, Lau Fau Shan | [BL]
+  default-selected: 🇭🇰 Hong Kong, Lau Fau Shan | [BL]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States, Cleveland | [BL]
-  - 🇺🇸 United States, San Jose | [BL]
-  - 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [8293d67d]
-  - 🇸🇬 Singapore, Singapore (Somapah) | 🌐 | [BL] [ba24ea67]
-  - 🇳🇱 The Netherlands, Eygelshoven | [BL]
+  - 🇭🇰 Hong Kong, Lau Fau Shan | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
