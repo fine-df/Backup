@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070183 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070184 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,20 +10,65 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- udp: true
-  name: 🇳🇱 The Netherlands | 🌐 [*CIDR] [3e5fc7b2]
+- port: 443
+  type: vless
+  client-fingerprint: firefox
   uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
+  server: 91.132.190.191
   tls: true
   servername: www.wildberries.ru
-  port: 443
-  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  encryption: none
+  udp: true
   reality-opts:
     public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
     short-id: 793396d68d218397
-  type: vless
-  server: 91.132.190.191
+  name: 🇳🇱 The Netherlands | 🌐 [*CIDR] [3e5fc7b2]
+- type: vless
+  name: 🇮🇹 Italy | 🌐 | [BL]
+  server: 87191.sdwan.digitaldashcloud.com
+  port: 50175
+  udp: true
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
   encryption: none
+  tls: true
+  servername: api.adidas.com
   flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U
+    short-id: 39f91686f6377b
+  network: tcp
+- type: vless
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [d8157125]
+  server: 64.204.147.124
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
+- type: vless
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [95043f86]
+  server: 64.204.147.124
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
 proxy-groups:
 - name: Fine
   type: select
@@ -31,11 +76,17 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇳🇱 The Netherlands | 🌐 [*CIDR] [3e5fc7b2]
+  - 🇮🇹 Italy | 🌐 | [BL]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL] [d8157125]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL] [95043f86]
   default-selected: 🇳🇱 The Netherlands | 🌐 [*CIDR] [3e5fc7b2]
 - name: AUTO
   type: url-test
   proxies:
   - 🇳🇱 The Netherlands | 🌐 [*CIDR] [3e5fc7b2]
+  - 🇮🇹 Italy | 🌐 | [BL]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL] [d8157125]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL] [95043f86]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
