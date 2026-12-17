@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070186 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070187 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,67 +10,48 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- port: 52014
-  encryption: none
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
+  server: cf.meiqiu816.top
+  port: 2083
   udp: true
-  servername: cloudflare.com
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
   tls: true
-  server: 64.204.147.124
-  network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  servername: cf.meiqiu816.top
   client-fingerprint: chrome
-  type: vless
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [d8157125]
-- port: 52014
-  encryption: none
+  network: ws
+  ws-opts:
+    path: /cfws
+    headers:
+      Host: cf.meiqiu816.top
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  server: cf.meiqiu816.top
+  port: 2083
   udp: true
-  servername: cloudflare.com
-  tls: true
-  server: 64.204.147.124
-  network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  type: vless
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [95043f86]
-- port: 52014
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
   encryption: none
-  udp: true
-  servername: cloudflare.com
   tls: true
-  server: 64.204.147.124
-  network: tcp
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  type: vless
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  servername: cf.meiqiu816.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cfws
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [d8157125]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [95043f86]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
-  default-selected: 🇩🇪 Germany, Frankfurt am Main | [BL] [d8157125]
+  - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  default-selected: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [d8157125]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [95043f86]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
