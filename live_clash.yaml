@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070187 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070188 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,23 +10,36 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
+- ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-- type: vless
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  servername: cf.meiqiu816.top
+  encryption: none
+  network: ws
+  client-fingerprint: chrome
+  port: 2083
+  server: cf.meiqiu816.top
+  udp: true
+  tls: true
+  type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
+- ws-opts:
+    path: /cfws
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  servername: cf.meiqiu816.top
+  encryption: none
+  network: ws
+  client-fingerprint: chrome
+  port: 2083
+  server: cf.meiqiu816.top
+  udp: true
+  tls: true
+  type: vless
   name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL]
   server: cf.meiqiu816.top
   port: 2083
   udp: true
@@ -34,10 +47,23 @@ proxies:
   encryption: none
   tls: true
   servername: cf.meiqiu816.top
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /cfws
+- type: vless
+  name: 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]
+  server: 93.177.115.16
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: Fine
   type: select
@@ -46,12 +72,16 @@ proxy-groups:
   - DIRECT
   - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
   - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇺🇸 United States | 🌐 | [BL]
+  - 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]
   default-selected: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
 - name: AUTO
   type: url-test
   proxies:
   - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
   - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇺🇸 United States | 🌐 | [BL]
+  - 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
