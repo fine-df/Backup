@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070189 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070190 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,78 +10,84 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  servername: cf.meiqiu816.top
-  encryption: none
-  port: 2083
+- type: vmess
+  name: 🇺🇸 United States, Los Angeles | [BL] [898b9993]
+  server: 173.232.182.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
   tls: true
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+- type: vmess
+  name: 🇺🇸 United States, Los Angeles | [BL] [1a226153]
+  server: 173.232.182.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  name: 🇺🇸 United States, Los Angeles | [BL] [a9367ea6]
+  server: 173.232.182.105
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL]
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  udp: true
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  encryption: none
+  tls: true
   network: ws
-  server: cf.meiqiu816.top
   ws-opts:
-    path: /cfws
+    path: /vless
     headers:
-      Host: cf.meiqiu816.top
-- udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  servername: cf.meiqiu816.top
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+- type: vless
+  name: 🇱🇺 Luxembourg, Bissen | [BL]
+  server: 172.67.159.162
+  port: 443
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   encryption: none
-  port: 2083
   tls: true
+  servername: abibas.nl.eu.org
   client-fingerprint: chrome
   network: ws
-  server: cf.meiqiu816.top
   ws-opts:
-    path: /cfws
-- udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
-  name: 🇺🇸 United States | 🌐 | [BL]
-  servername: cf.meiqiu816.top
-  encryption: none
-  port: 2083
-  tls: true
-  network: ws
-  server: cf.meiqiu816.top
-  ws-opts:
-    path: /cfws
-- udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  type: vless
-  name: 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]
-  servername: cloudflare.com
-  encryption: none
-  port: 52014
-  tls: true
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  server: 93.177.115.16
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  - 🇺🇸 United States | 🌐 | [BL]
-  - 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]
-  default-selected: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
+  - 🇺🇸 United States, Los Angeles | [BL] [898b9993]
+  - 🇺🇸 United States, Los Angeles | [BL] [1a226153]
+  - 🇺🇸 United States, Los Angeles | [BL] [a9367ea6]
+  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇱🇺 Luxembourg, Bissen | [BL]
+  default-selected: 🇺🇸 United States, Los Angeles | [BL] [898b9993]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  - 🇺🇸 United States | 🌐 | [BL]
-  - 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL] [898b9993]
+  - 🇺🇸 United States, Los Angeles | [BL] [1a226153]
+  - 🇺🇸 United States, Los Angeles | [BL] [a9367ea6]
+  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇱🇺 Luxembourg, Bissen | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
