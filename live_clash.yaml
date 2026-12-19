@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070190 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070191 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,64 +10,178 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- type: vmess
-  name: 🇺🇸 United States, Los Angeles | [BL] [898b9993]
+- servername: xmfhlpy.com
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   server: 173.232.182.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
   cipher: auto
-  udp: true
+  name: 🇺🇸 United States, Los Angeles | [BL] [898b9993]
+  type: vmess
+  alterId: 0
   tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇺🇸 United States, Los Angeles | [BL] [1a226153]
+  port: 11371
+- servername: xmfhlpy.com
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   server: 173.232.182.143
+  cipher: auto
+  name: 🇺🇸 United States, Los Angeles | [BL] [1a226153]
+  type: vmess
+  alterId: 0
+  tls: true
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- servername: xmfhlpy.com
   udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  name: 🇺🇸 United States, Los Angeles | [BL] [a9367ea6]
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   server: 173.232.182.105
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
   cipher: auto
-  udp: true
+  name: 🇺🇸 United States, Los Angeles | [BL] [a9367ea6]
+  type: vmess
+  alterId: 0
   tls: true
-  servername: xmfhlpy.com
-- type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL]
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  port: 443
-  udp: true
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
-  encryption: none
-  tls: true
-  network: ws
-  ws-opts:
+  port: 11371
+- ws-opts:
     path: /vless
     headers:
       Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
-- type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL]
-  server: 172.67.159.162
-  port: 443
   udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  name: 🇩🇪 Germany | 🌐 | [BL]
+  type: vless
   encryption: none
-  tls: true
-  servername: abibas.nl.eu.org
-  client-fingerprint: chrome
   network: ws
+  tls: true
+  port: 443
+- servername: abibas.nl.eu.org
   ws-opts:
     path: /l33tLhx0SFASG4l9FERJ1g
     headers:
       Host: abibas.nl.eu.org
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  server: 172.67.159.162
+  name: 🇱🇺 Luxembourg, Bissen | [BL]
+  type: vless
+  encryption: none
+  client-fingerprint: chrome
+  network: ws
+  tls: true
+  port: 443
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  server: cf.meiqiu816.top
+  port: 2083
+  udp: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
+  tls: true
+  servername: cf.meiqiu816.top
+  network: ws
+  ws-opts:
+    path: /cfws
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  server: cf.meiqiu816.top
+  port: 2083
+  udp: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
+  tls: true
+  servername: cf.meiqiu816.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cfws
+- type: vmess
+  name: 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL] [eaccaae1]
+  server: 93.177.115.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  name: 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL] [32063792]
+  server: 93.177.115.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  name: 🇮🇹 Italy, Milan | [BL]
+  server: 202.50.253.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL]
+  server: 194.58.71.127
+  port: 3746
+  udp: true
+  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
+  encryption: none
+  tls: true
+  servername: e1.vertexcdn.top
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  reality-opts:
+    public-key: 1zH3jRvgIcvJEdX_vel8C0FrmjCIBVGl5HI1-0_Ghi0
+    short-id: 4aedd39bbafa2957
+- type: vless
+  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
+  server: unpkg.com
+  port: 443
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  encryption: none
+  tls: true
+  servername: ws.holograms.media
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.holograms.media
+- type: vless
+  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [0f498697]
+  server: 188.114.98.0
+  port: 443
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  encryption: none
+  tls: true
+  servername: ws.holograms.media
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.holograms.media
+- type: vless
+  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [ea6ffcce]
+  server: ws.holograms.media
+  port: 443
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  encryption: none
+  tls: true
+  servername: ws.holograms.media
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.holograms.media
 proxy-groups:
 - name: Fine
   type: select
@@ -79,6 +193,15 @@ proxy-groups:
   - 🇺🇸 United States, Los Angeles | [BL] [a9367ea6]
   - 🇩🇪 Germany | 🌐 | [BL]
   - 🇱🇺 Luxembourg, Bissen | [BL]
+  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL] [eaccaae1]
+  - 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL] [32063792]
+  - 🇮🇹 Italy, Milan | [BL]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [0f498697]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [ea6ffcce]
   default-selected: 🇺🇸 United States, Los Angeles | [BL] [898b9993]
 - name: AUTO
   type: url-test
@@ -88,6 +211,15 @@ proxy-groups:
   - 🇺🇸 United States, Los Angeles | [BL] [a9367ea6]
   - 🇩🇪 Germany | 🌐 | [BL]
   - 🇱🇺 Luxembourg, Bissen | [BL]
+  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL] [eaccaae1]
+  - 🇪🇸 Spain, Valencia (Quatre Carreres) | [BL] [32063792]
+  - 🇮🇹 Italy, Milan | [BL]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [0f498697]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [ea6ffcce]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
