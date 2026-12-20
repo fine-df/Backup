@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070196 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070197 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,23 +10,21 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- servername: abibas.nl.eu.org
-  port: 443
-  client-fingerprint: chrome
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+- name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  servername: cf.meiqiu816.top
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  port: 2083
+  server: cf.meiqiu816.top
   type: vless
-  name: 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
-  tls: true
-  encryption: none
   ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
+    path: /cfws
+  encryption: none
+  tls: true
+  client-fingerprint: chrome
   network: ws
   udp: true
-  server: 188.114.98.0
 - type: vless
-  name: 🇺🇸 United States | 🌐 | [BL]
+  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
   server: cf.meiqiu816.top
   port: 2083
   udp: true
@@ -34,54 +32,87 @@ proxies:
   encryption: none
   tls: true
   servername: cf.meiqiu816.top
-  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cfws
+    headers:
+      Host: cf.meiqiu816.top
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  server: cf.meiqiu816.top
+  port: 2083
+  udp: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
+  tls: true
+  servername: cf.meiqiu816.top
   network: ws
   ws-opts:
     path: /cfws
 - type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL]
+  name: 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
   server: relieved-alexia-voice-google-7eb68f94.koyeb.app
   port: 443
   udp: true
   uuid: 640943ce-18c9-4136-bc26-edd525292e1a
   encryption: none
   tls: true
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
   network: ws
   ws-opts:
     path: /vless
+    headers:
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
 - type: vless
-  name: 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
-  server: 188.114.98.0
+  name: 🇩🇪 Germany | 🌐 | [BL] [72e8d92a]
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
   port: 443
   udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
   encryption: none
   tls: true
-  servername: abibas.nl.eu.org
-  client-fingerprint: firefox
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
+    path: /vless
     headers:
-      Host: abibas.nl.eu.org
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+- type: vless
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  server: 157.228.134.215
+  port: 8453
+  udp: true
+  uuid: 8dd211ac-fc8c-4adb-b028-97e977384a14
+  encryption: none
+  tls: true
+  servername: neo.fastnet-secure.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: vless-grpc-dehz2
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
-  - 🇺🇸 United States | 🌐 | [BL]
-  - 🇩🇪 Germany | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
-  default-selected: 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  - 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
+  - 🇩🇪 Germany | 🌐 | [BL] [72e8d92a]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  default-selected: 🇺🇸 United States | 🌐 | [BL] [329758ac]
 - name: AUTO
   type: url-test
   proxies:
-  - 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
-  - 🇺🇸 United States | 🌐 | [BL]
-  - 🇩🇪 Germany | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  - 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
+  - 🇩🇪 Germany | 🌐 | [BL] [72e8d92a]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
