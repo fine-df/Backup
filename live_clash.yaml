@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070197 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070198 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,87 +10,272 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  servername: cf.meiqiu816.top
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  port: 2083
+- client-fingerprint: chrome
+  encryption: none
+  tls: true
   server: cf.meiqiu816.top
-  type: vless
+  network: ws
   ws-opts:
     path: /cfws
-  encryption: none
-  tls: true
-  client-fingerprint: chrome
-  network: ws
-  udp: true
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
   uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
+  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  udp: true
   servername: cf.meiqiu816.top
+  port: 2083
+  type: vless
+- encryption: none
+  tls: true
+  server: cf.meiqiu816.top
   network: ws
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
   uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
+  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  udp: true
   servername: cf.meiqiu816.top
+  port: 2083
+  type: vless
+- encryption: none
+  tls: true
+  server: cf.meiqiu816.top
   network: ws
   ws-opts:
     path: /cfws
-- type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  port: 443
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   udp: true
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
-  encryption: none
+  servername: cf.meiqiu816.top
+  port: 2083
+  type: vless
+- encryption: none
   tls: true
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
   network: ws
   ws-opts:
     path: /vless
     headers:
       Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
-- type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL] [72e8d92a]
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  port: 443
-  udp: true
   uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  name: 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
+  udp: true
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  type: vless
+- client-fingerprint: chrome
   encryption: none
   tls: true
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  name: 🇩🇪 Germany | 🌐 | [BL] [72e8d92a]
+  udp: true
   servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  type: vless
+- type: vmess
+  name: 🇺🇸 United States, Redwood City | [BL]
+  server: 76.9.109.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  name: 🇺🇸 United States, Los Angeles | [BL] [b97f471c]
+  server: 173.232.182.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  name: 🇺🇸 United States, Los Angeles | [BL] [b9adf08f]
+  server: 173.232.182.179
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  name: 🇱🇺 Luxembourg, Bissen | [BL] [414d1f7a]
+  server: 172.67.159.162
+  port: 443
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  encryption: none
+  tls: true
+  servername: abibas.nl.eu.org
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- type: vless
+  name: 🇪🇪 Estonia, Tallinn | [BL] [89edb916]
+  server: 4d4f0et.ee5.tidalnest.shop
+  port: 443
+  udp: true
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  encryption: none
+  tls: true
+  servername: 4d4f0et.ee5.tidalnest.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  network: tcp
+- type: vless
+  name: 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  server: 172.67.159.162
+  port: 443
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  encryption: none
+  tls: true
+  servername: abibas.nl.eu.org
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless
+    path: /l33tLhx0SFASG4l9FERJ1g
     headers:
-      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+      Host: abibas.nl.eu.org
 - type: vless
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL]
-  server: 157.228.134.215
-  port: 8453
+  name: 🇪🇪 Estonia, Tallinn | [BL] [30d1248f]
+  server: 4d4f0et.ee5.tidalnest.shop
+  port: 443
   udp: true
-  uuid: 8dd211ac-fc8c-4adb-b028-97e977384a14
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   encryption: none
   tls: true
-  servername: neo.fastnet-secure.com
+  servername: 4d4f0et.ee5.tidalnest.shop
   client-fingerprint: firefox
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  network: tcp
+- type: vless
+  name: 🌐 Anycast-IP | 🇱🇺 | [BL]
+  server: 188.114.98.0
+  port: 443
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  encryption: none
+  tls: true
+  servername: abibas.nl.eu.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL]
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  udp: true
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  encryption: none
+  tls: true
+  network: ws
+  ws-opts:
+    path: /vless
+- type: vless
+  name: 🇵🇱 Poland, Warsaw (Śródmieście) | [BL]
+  server: dc56f0g.pl6.hopnode.icu
+  port: 443
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  encryption: none
+  tls: true
+  servername: dc56f0g.pl6.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
   network: grpc
   grpc-opts:
-    grpc-service-name: vless-grpc-dehz2
+    grpc-service-name: f285e2f0f29d
+- type: vless
+  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
+  server: unpkg.com
+  port: 443
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  encryption: none
+  tls: true
+  servername: ws.holograms.media
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.holograms.media
+- type: vless
+  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [0f498697]
+  server: 188.114.98.0
+  port: 443
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  encryption: none
+  tls: true
+  servername: ws.holograms.media
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: ws.holograms.media
+- type: vless
+  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d013904d]
+  server: ws.holograms.media
+  port: 443
+  udp: true
+  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
+  encryption: none
+  tls: true
+  servername: ws.holograms.media
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- type: vmess
+  name: 🇬🇧 United Kingdom | 🌐 | [BL]
+  server: 104.16.79.73
+  port: 80
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
+- type: vless
+  name: 🇺🇸 United States, Newark (Central Business District) | [BL]
+  server: 4cbbbbt.nl28.kettlemoor.icu
+  port: 443
+  udp: true
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
+  encryption: none
+  tls: true
+  servername: 4cbbbbt.nl28.kettlemoor.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ
+    short-id: fa70d1e471ada5da
 proxy-groups:
 - name: Fine
   type: select
@@ -102,7 +287,21 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   - 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
   - 🇩🇪 Germany | 🌐 | [BL] [72e8d92a]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇺🇸 United States, Redwood City | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL] [b97f471c]
+  - 🇺🇸 United States, Los Angeles | [BL] [b9adf08f]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [414d1f7a]
+  - 🇪🇪 Estonia, Tallinn | [BL] [89edb916]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  - 🇪🇪 Estonia, Tallinn | [BL] [30d1248f]
+  - 🌐 Anycast-IP | 🇱🇺 | [BL]
+  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇵🇱 Poland, Warsaw (Śródmieście) | [BL]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [0f498697]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d013904d]
+  - 🇬🇧 United Kingdom | 🌐 | [BL]
+  - 🇺🇸 United States, Newark (Central Business District) | [BL]
   default-selected: 🇺🇸 United States | 🌐 | [BL] [329758ac]
 - name: AUTO
   type: url-test
@@ -112,7 +311,21 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   - 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
   - 🇩🇪 Germany | 🌐 | [BL] [72e8d92a]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇺🇸 United States, Redwood City | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL] [b97f471c]
+  - 🇺🇸 United States, Los Angeles | [BL] [b9adf08f]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [414d1f7a]
+  - 🇪🇪 Estonia, Tallinn | [BL] [89edb916]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  - 🇪🇪 Estonia, Tallinn | [BL] [30d1248f]
+  - 🌐 Anycast-IP | 🇱🇺 | [BL]
+  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇵🇱 Poland, Warsaw (Śródmieście) | [BL]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [0f498697]
+  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d013904d]
+  - 🇬🇧 United Kingdom | 🌐 | [BL]
+  - 🇺🇸 United States, Newark (Central Business District) | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
