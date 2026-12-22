@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070202 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070203 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,118 +10,220 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- udp: true
+- uuid: cf9b375b-0eff-4762-b312-1ed73c051940
   encryption: none
-  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  servername: cf.meiqiu816.top
-  server: cf.meiqiu816.top
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
   port: 2083
+  servername: cf.meiqiu816.top
+  type: vless
+  network: ws
+  udp: true
+  server: cf.meiqiu816.top
+  client-fingerprint: chrome
   ws-opts:
     path: /cfws
-- udp: true
-  encryption: none
-  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  servername: cf.meiqiu816.top
-  server: cf.meiqiu816.top
   tls: true
-  network: ws
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
+- uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
   port: 2083
+  servername: cf.meiqiu816.top
+  type: vless
+  network: ws
+  udp: true
+  server: cf.meiqiu816.top
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-- udp: true
-  encryption: none
-  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  servername: cf.meiqiu816.top
-  server: cf.meiqiu816.top
   tls: true
-  network: ws
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
+- uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
   port: 2083
+  servername: cf.meiqiu816.top
+  type: vless
+  network: ws
+  udp: true
+  server: cf.meiqiu816.top
   ws-opts:
     path: /cfws
-- udp: true
-  encryption: none
-  name: 🇩🇪 Germany | 🌐 | [BL] [f10a8a7b]
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
   tls: true
-  network: ws
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
-  type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+- uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  encryption: none
   port: 443
+  type: vless
+  network: ws
+  udp: true
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
   ws-opts:
     path: /vless
     headers:
       Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
-- udp: true
-  encryption: none
-  name: 🇺🇸 United States | 🌐 | [BL]
-  servername: cf.meiqiu816.top
-  server: cf.meiqiu816.top
   tls: true
-  network: ws
-  client-fingerprint: chrome
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [f10a8a7b]
+- uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
   port: 2083
+  servername: cf.meiqiu816.top
+  type: vless
+  network: ws
+  udp: true
+  server: cf.meiqiu816.top
+  client-fingerprint: chrome
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-- udp: true
-  encryption: none
-  name: 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
-  servername: abibas.nl.eu.org
-  server: 188.114.98.0
   tls: true
-  network: ws
-  client-fingerprint: chrome
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  type: vless
-  port: 443
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-- udp: true
-  encryption: none
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-  servername: abibas.nl.eu.org
-  server: 188.114.99.137
-  tls: true
-  network: ws
-  client-fingerprint: chrome
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  type: vless
-  port: 443
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
+  name: 🇺🇸 United States | 🌐 | [BL]
 - type: vless
-  name: 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
-  server: 188.114.98.0
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL] [e2b816d3]
+  server: c2a3fcg.de27.hopnode.icu
   port: 443
   udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   encryption: none
   tls: true
-  servername: abibas.nl.eu.org
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- type: vless
+  name: 🇳🇱 The Netherlands, Amsterdam | [BL] [1ebecf18]
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  udp: true
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  encryption: none
+  tls: true
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 7b9452553f64
+- type: vless
+  name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [4d377531]
+  server: 172.66.40.229
+  port: 2096
+  udp: true
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  encryption: none
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- type: vless
+  name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [eb1e6510]
+  server: 104.17.70.206
+  port: 8443
+  udp: true
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  encryption: none
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: '360'
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- type: vless
+  name: 🇨🇦 Canada, Montreal (Ville-Marie) | 🌐 | [BL] [5039d4dc]
+  server: cloudflare-ech.com
+  port: 443
+  udp: true
+  uuid: 166d4362-62c4-4ae4-a8b7-4ccfe808d360
+  encryption: none
+  tls: true
+  servername: career-dish-diamond-campbell.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /203a4e795975a9ea
+    headers:
+      Host: career-dish-diamond-campbell.trycloudflare.com
+- type: vless
+  name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
+  server: 104.17.70.206
+  port: 8443
+  udp: true
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  encryption: none
+  tls: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  client-fingerprint: '360'
+  network: ws
+  ws-opts:
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
+- type: vless
+  name: 🇫🇮 Finland, Helsinki | [BL]
+  server: a3196936.de36.h1clayd.shop
+  port: 443
+  udp: true
+  uuid: e5d459ef-25e2-41dd-a831-99952c9f5805
+  encryption: none
+  tls: true
+  servername: a3196936.de36.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: xHVXc6expS0bsOsNYMin0j4ekHlc0q5OgDomyfS8_3o
+    short-id: 648577679a36897d
+  network: tcp
+- type: vmess
+  name: 🇰🇿 Kazakhstan, Almaty (Jetysu District) | [BL]
+  server: 89.44.193.52
+  port: 443
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: zhongya.glnyhlgc.com
+  ws-opts:
+    path: /7788/secret
+- type: vless
+  name: 🇳🇱 The Netherlands, Eygelshoven | [BL]
+  server: 3635cct.nl20.h1clayd.shop
+  port: 443
+  udp: true
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  encryption: none
+  tls: true
+  servername: 3635cct.nl20.h1clayd.shop
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
+    short-id: ba451acdec853fb8
+  network: tcp
+- type: vless
+  name: 🇨🇦 Canada, Montreal (Ville-Marie) | 🌐 | [BL] [1e429d05]
+  server: 199.34.228.50
+  port: 443
+  udp: true
+  uuid: 166d4362-62c4-4ae4-a8b7-4ccfe808d360
+  encryption: none
+  tls: true
+  servername: career-dish-diamond-campbell.trycloudflare.com
   client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
+    path: /203a4e795975a9ea
     headers:
-      Host: abibas.nl.eu.org
+      Host: career-dish-diamond-campbell.trycloudflare.com
 proxy-groups:
 - name: Fine
   type: select
@@ -133,9 +235,16 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   - 🇩🇪 Germany | 🌐 | [BL] [f10a8a7b]
   - 🇺🇸 United States | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [e2b816d3]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [1ebecf18]
+  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [4d377531]
+  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [eb1e6510]
+  - 🇨🇦 Canada, Montreal (Ville-Marie) | 🌐 | [BL] [5039d4dc]
+  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
+  - 🇫🇮 Finland, Helsinki | [BL]
+  - 🇰🇿 Kazakhstan, Almaty (Jetysu District) | [BL]
+  - 🇳🇱 The Netherlands, Eygelshoven | [BL]
+  - 🇨🇦 Canada, Montreal (Ville-Marie) | 🌐 | [BL] [1e429d05]
   default-selected: 🇺🇸 United States | 🌐 | [BL] [329758ac]
 - name: AUTO
   type: url-test
@@ -145,9 +254,16 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   - 🇩🇪 Germany | 🌐 | [BL] [f10a8a7b]
   - 🇺🇸 United States | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [e2b816d3]
+  - 🇳🇱 The Netherlands, Amsterdam | [BL] [1ebecf18]
+  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [4d377531]
+  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [eb1e6510]
+  - 🇨🇦 Canada, Montreal (Ville-Marie) | 🌐 | [BL] [5039d4dc]
+  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
+  - 🇫🇮 Finland, Helsinki | [BL]
+  - 🇰🇿 Kazakhstan, Almaty (Jetysu District) | [BL]
+  - 🇳🇱 The Netherlands, Eygelshoven | [BL]
+  - 🇨🇦 Canada, Montreal (Ville-Marie) | 🌐 | [BL] [1e429d05]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
