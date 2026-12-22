@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070201 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070202 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,90 +10,105 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+- udp: true
+  encryption: none
   name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
   servername: cf.meiqiu816.top
-  network: ws
-  tls: true
-  encryption: none
   server: cf.meiqiu816.top
+  tls: true
+  network: ws
   client-fingerprint: chrome
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  type: vless
+  port: 2083
   ws-opts:
     path: /cfws
-  type: vless
-- port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+- udp: true
+  encryption: none
   name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
   servername: cf.meiqiu816.top
-  network: ws
-  tls: true
-  encryption: none
   server: cf.meiqiu816.top
+  tls: true
+  network: ws
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  type: vless
+  port: 2083
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-  type: vless
-- port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+- udp: true
+  encryption: none
   name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   servername: cf.meiqiu816.top
-  network: ws
-  tls: true
-  encryption: none
   server: cf.meiqiu816.top
+  tls: true
+  network: ws
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  type: vless
+  port: 2083
   ws-opts:
     path: /cfws
-  type: vless
-- port: 443
-  udp: true
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
-  name: 🇩🇪 Germany | 🌐 | [BL] [f10a8a7b]
-  network: ws
-  tls: true
+- udp: true
   encryption: none
+  name: 🇩🇪 Germany | 🌐 | [BL] [f10a8a7b]
   server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  tls: true
+  network: ws
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  type: vless
+  port: 443
   ws-opts:
     path: /vless
     headers:
       Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
-  type: vless
-- port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+- udp: true
+  encryption: none
   name: 🇺🇸 United States | 🌐 | [BL]
   servername: cf.meiqiu816.top
-  network: ws
-  tls: true
-  encryption: none
   server: cf.meiqiu816.top
+  tls: true
+  network: ws
   client-fingerprint: chrome
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  type: vless
+  port: 2083
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-  type: vless
-- type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
-  server: 172.67.159.162
-  port: 443
-  udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+- udp: true
   encryption: none
-  tls: true
+  name: 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
   servername: abibas.nl.eu.org
-  client-fingerprint: chrome
+  server: 188.114.98.0
+  tls: true
   network: ws
+  client-fingerprint: chrome
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  type: vless
+  port: 443
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- udp: true
+  encryption: none
+  name: 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
+  servername: abibas.nl.eu.org
+  server: 188.114.99.137
+  tls: true
+  network: ws
+  client-fingerprint: chrome
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  type: vless
+  port: 443
   ws-opts:
     path: /l33tLhx0SFASG4l9FERJ1g
     headers:
       Host: abibas.nl.eu.org
 - type: vless
-  name: 🌐 Anycast-IP | 🇱🇺 | [BL]
+  name: 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
   server: 188.114.98.0
   port: 443
   udp: true
@@ -101,72 +116,12 @@ proxies:
   encryption: none
   tls: true
   servername: abibas.nl.eu.org
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: ws
   ws-opts:
     path: /l33tLhx0SFASG4l9FERJ1g
     headers:
       Host: abibas.nl.eu.org
-- type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-  server: 188.114.99.137
-  port: 443
-  udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  encryption: none
-  tls: true
-  servername: abibas.nl.eu.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-- type: vless
-  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
-  server: unpkg.com
-  port: 443
-  udp: true
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  encryption: none
-  tls: true
-  servername: ws.holograms.media
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ws.holograms.media
-- type: vless
-  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [8501e516]
-  server: 104.21.84.217
-  port: 443
-  udp: true
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  encryption: none
-  tls: true
-  servername: ws.holograms.media
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ws.holograms.media
-- type: vless
-  name: 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [ea6ffcce]
-  server: ws.holograms.media
-  port: 443
-  udp: true
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  encryption: none
-  tls: true
-  servername: ws.holograms.media
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ws.holograms.media
 proxy-groups:
 - name: Fine
   type: select
@@ -178,12 +133,9 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   - 🇩🇪 Germany | 🌐 | [BL] [f10a8a7b]
   - 🇺🇸 United States | 🌐 | [BL]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL]
+  - 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
   - 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
-  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [8501e516]
-  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [ea6ffcce]
+  - 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
   default-selected: 🇺🇸 United States | 🌐 | [BL] [329758ac]
 - name: AUTO
   type: url-test
@@ -193,12 +145,9 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   - 🇩🇪 Germany | 🌐 | [BL] [f10a8a7b]
   - 🇺🇸 United States | 🌐 | [BL]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL]
+  - 🌐 Anycast-IP | 🇱🇺 | [BL] [545d78cb]
   - 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [d89b25bf]
-  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [8501e516]
-  - 🌐 Anycast-IP | 🇬🇧 🇸🇪 | [BL] [ea6ffcce]
+  - 🌐 Anycast-IP | 🇱🇺 | [BL] [3c85ed0b]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
