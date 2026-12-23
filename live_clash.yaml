@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070205 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070206 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,207 +10,77 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  type: vless
-  port: 2083
-  client-fingerprint: chrome
+- servername: cf.meiqiu816.top
   server: cf.meiqiu816.top
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  type: vless
   tls: true
   network: ws
   ws-opts:
     path: /cfws
-  servername: cf.meiqiu816.top
   encryption: none
-- name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  type: vless
-  port: 2083
-  server: cf.meiqiu816.top
+  client-fingerprint: chrome
   udp: true
   uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  port: 2083
+- servername: cf.meiqiu816.top
+  server: cf.meiqiu816.top
+  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  type: vless
   tls: true
   network: ws
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-  servername: cf.meiqiu816.top
   encryption: none
-- name: 🇺🇸 United States | 🌐 | [BL]
-  type: vless
-  port: 2083
-  client-fingerprint: chrome
-  server: cf.meiqiu816.top
   udp: true
   uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  port: 2083
+- servername: cf.meiqiu816.top
+  server: cf.meiqiu816.top
+  name: 🇺🇸 United States | 🌐 | [BL]
+  type: vless
   tls: true
   network: ws
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-  servername: cf.meiqiu816.top
   encryption: none
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL] [e2b816d3]
-  type: vless
-  port: 443
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
   client-fingerprint: chrome
-  server: c2a3fcg.de27.hopnode.icu
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  network: grpc
-  servername: c2a3fcg.de27.hopnode.icu
-  encryption: none
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL] [1ebecf18]
-  type: vless
-  port: 443
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
-  client-fingerprint: firefox
-  server: c2a3fcg.de27.hopnode.icu
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  network: grpc
-  servername: c2a3fcg.de27.hopnode.icu
-  encryption: none
-- name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [4d377531]
-  type: vless
-  port: 2096
-  client-fingerprint: chrome
-  server: 172.66.40.229
-  udp: true
-  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  encryption: none
-- name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [eb1e6510]
-  type: vless
-  port: 8443
-  client-fingerprint: '360'
-  server: 104.17.70.206
-  udp: true
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  encryption: none
-- name: 🇰🇿 Kazakhstan, Almaty (Jetysu District) | [BL]
-  type: vmess
-  port: 443
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  port: 2083
+- servername: zhongya.glnyhlgc.com
   server: 89.44.193.52
-  alterId: 0
-  udp: true
-  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  name: 🇰🇿 Kazakhstan, Almaty (Jetysu District) | [BL]
   tls: true
+  type: vmess
   network: ws
-  cipher: auto
   ws-opts:
     path: /7788/secret
-  servername: zhongya.glnyhlgc.com
-- name: 🇳🇱 The Netherlands, Eygelshoven | [BL]
-  type: vless
+  udp: true
+  alterId: 0
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  cipher: auto
   port: 443
-  reality-opts:
-    public-key: 3NaCOBUb50z09hFJyI2X3RyW-FNEiC2PDxP8BssY-2c
-    short-id: ba451acdec853fb8
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  server: 3635cct.nl20.h1clayd.shop
-  udp: true
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  tls: true
-  network: tcp
-  servername: 3635cct.nl20.h1clayd.shop
-  encryption: none
-- name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9c4e68f1]
-  type: vless
-  port: 8443
-  client-fingerprint: chrome
-  server: 104.17.70.206
-  udp: true
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  tls: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  encryption: none
-- name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  type: vless
+- type: vless
+  name: 🇩🇪 Germany, Frankfurt am Main (Innenstadt I) | [BL]
+  server: e62810g.de38.lindqvist.icu
   port: 443
-  reality-opts:
-    public-key: q7ml3L9p9qjbO6j_iAne1kbGEwGUTBIjE-5PBo9gtHg
-    short-id: 72fdcea12cbe1349
+  udp: true
+  uuid: 5a193882-3672-41cc-aef9-bb69bf6fa353
+  encryption: none
+  tls: true
+  servername: e62810g.de38.lindqvist.icu
   client-fingerprint: firefox
-  server: 3b4fabt.al1.safetunn.shop
-  udp: true
-  uuid: 9c4a26fc-cacb-4beb-a13a-9d4df0916277
-  tls: true
-  network: tcp
-  servername: 3b4fabt.al1.safetunn.shop
-  encryption: none
-- type: vless
-  name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
-  server: 104.17.70.206
-  port: 8443
-  udp: true
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  encryption: none
-  tls: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  client-fingerprint: '360'
-  network: ws
-  ws-opts:
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- type: vless
-  name: 🇺🇸 United States, Orem | [BL] [827f1442]
-  server: cli3199.gb2-dkads.wcloud.su
-  port: 8443
-  udp: true
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  encryption: none
-  tls: true
-  servername: cli3199.gb2-dkads.wcloud.su
-  client-fingerprint: edge
+  reality-opts:
+    public-key: G_avFOulv6coaS7JSnRksQQrHtNPQfy_UccVvZTiPm0
+    short-id: f630e6cd677c0acc
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc
-- type: vless
-  name: 🇺🇸 United States, Orem | [BL] [e32811d5]
-  server: cli3199.gb2-dkads.wcloud.su
-  port: 8443
-  udp: true
-  uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-  encryption: none
-  tls: true
-  servername: cli3199.gb2-dkads.wcloud.su
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+    grpc-service-name: f96e79dee0d2
 proxy-groups:
 - name: Fine
   type: select
@@ -220,17 +90,8 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL] [329758ac]
   - 🇺🇸 United States | 🌐 | [BL] [0845799c]
   - 🇺🇸 United States | 🌐 | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL] [e2b816d3]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL] [1ebecf18]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [4d377531]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [eb1e6510]
   - 🇰🇿 Kazakhstan, Almaty (Jetysu District) | [BL]
-  - 🇳🇱 The Netherlands, Eygelshoven | [BL]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9c4e68f1]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
-  - 🇺🇸 United States, Orem | [BL] [827f1442]
-  - 🇺🇸 United States, Orem | [BL] [e32811d5]
+  - 🇩🇪 Germany, Frankfurt am Main (Innenstadt I) | [BL]
   default-selected: 🇺🇸 United States | 🌐 | [BL] [329758ac]
 - name: AUTO
   type: url-test
@@ -238,17 +99,8 @@ proxy-groups:
   - 🇺🇸 United States | 🌐 | [BL] [329758ac]
   - 🇺🇸 United States | 🌐 | [BL] [0845799c]
   - 🇺🇸 United States | 🌐 | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL] [e2b816d3]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL] [1ebecf18]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [4d377531]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [eb1e6510]
   - 🇰🇿 Kazakhstan, Almaty (Jetysu District) | [BL]
-  - 🇳🇱 The Netherlands, Eygelshoven | [BL]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9c4e68f1]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
-  - 🇺🇸 United States, Orem | [BL] [827f1442]
-  - 🇺🇸 United States, Orem | [BL] [e32811d5]
+  - 🇩🇪 Germany, Frankfurt am Main (Innenstadt I) | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
