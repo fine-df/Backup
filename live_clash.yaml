@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070213 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070214 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,289 +10,34 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- encryption: none
-  port: 2083
-  servername: cf.meiqiu816.top
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  client-fingerprint: chrome
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-  network: ws
-  server: cf.meiqiu816.top
-  udp: true
-  tls: true
-  type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-- flow: xtls-rprx-vision
-  encryption: none
-  port: 443
-  servername: kz1.yndx-game.com
-  uuid: b7ee2aa5-f439-4de9-8cda-17bf5c01155d
-  client-fingerprint: firefox
-  server: 5.180.52.135
-  udp: true
-  tls: true
-  type: vless
-  name: 🇰🇿 Kazakhstan, Almaty | [BL]
-- encryption: none
-  port: 443
-  servername: abibas.nl.eu.org
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  client-fingerprint: firefox
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-  network: ws
-  server: 188.114.98.0
-  udp: true
-  tls: true
-  type: vless
-  name: 🌐 Anycast-IP | 🇱🇺 | [BL]
-- encryption: none
-  port: 2083
-  servername: cf.meiqiu816.top
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  ws-opts:
-    path: /cfws
-  network: ws
-  server: cf.meiqiu816.top
-  udp: true
-  tls: true
-  type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-- encryption: none
-  port: 443
-  servername: xx.jimobenpao.com
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-  network: ws
-  server: www.hubspot.com
-  udp: true
-  tls: true
-  type: vless
-  name: 🌐 Anycast-IP | 🇦🇹 🇩🇪 🇮🇩 🇸🇬 🇺🇸 | [BL]
-- encryption: none
-  port: 2083
-  servername: cf.meiqiu816.top
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  client-fingerprint: chrome
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-  network: ws
-  server: 104.21.94.139
-  udp: true
-  tls: true
-  type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-- encryption: none
-  port: 443
-  servername: abibas.nl.eu.org
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  client-fingerprint: chrome
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-  network: ws
-  server: 188.114.99.137
-  udp: true
-  tls: true
-  type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-- encryption: none
-  port: 2083
-  servername: cf.meiqiu816.top
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  client-fingerprint: chrome
-  ws-opts:
-    path: /cfws
-  network: ws
-  server: cf.meiqiu816.top
-  udp: true
-  tls: true
-  type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
-- encryption: none
-  port: 2083
-  servername: cf.meiqiu816.top
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-  network: ws
-  server: cf.meiqiu816.top
-  udp: true
-  tls: true
-  type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
-- type: vless
-  name: 🌐 Anycast-IP | 🇦🇺 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  server: 104.21.83.94
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🌐 Anycast-IP | 🇨🇭 🇩🇪 🇱🇺 🇳🇱 🇸🇬 🇺🇸 | [BL]
-  server: icook.hk
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL]
-  server: 172.67.136.139
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-- type: vless
+- udp: true
   name: 🌐 Anycast-IP | 🇦🇹 🇸🇬 🇺🇸 | [BL]
+  client-fingerprint: chrome
+  network: ws
+  encryption: none
   server: 104.17.135.4
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
   tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  type: vless
   ws-opts:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- type: vless
-  name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [05d5a2fb]
-  server: quasarzone.com
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
   servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 - type: vless
-  name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [79e3ef7b]
-  server: 104.16.20.118
+  name: 美国+罗德岛州普罗维登斯市布朗大学
+  server: 138.16.160.132
   port: 443
   udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: Fluffy_VPN-IrUwcGXw
   encryption: none
   tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  server: 104.18.46.158
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🌐 Anycast-IP | 🇨🇭 🇸🇬 🇺🇸 | [BL]
-  server: www.garmin.com
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🇳🇱 The Netherlands | 🌐 | [BL]
-  server: 150.129.9.126
-  port: 443
-  udp: true
-  uuid: 03248cf9-cbcb-4718-a11d-35b499978d27
-  encryption: none
-  tls: true
-  servername: nl-node.vopn.net
+  servername: ya.ru
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
-    public-key: lBCt9m_PzWWdm1HvyZtJyCupmcySkfphwArSyPLPKXk
-    short-id: bec1a547f54b0a19
-  network: tcp
-- type: vless
-  name: 🌐 Anycast-IP | 🇨🇭 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL]
-  server: blog.cloudflare.com
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🇳🇱 The Netherlands, Amsterdam | [BL]
-  server: app.streamru16.net
-  port: 443
-  udp: true
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  encryption: none
-  tls: true
-  servername: app.streamru16.net
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
+    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
   network: tcp
 proxy-groups:
 - name: Fine
@@ -300,50 +45,14 @@ proxy-groups:
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  - 🇰🇿 Kazakhstan, Almaty | [BL]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL]
-  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  - 🌐 Anycast-IP | 🇦🇹 🇩🇪 🇮🇩 🇸🇬 🇺🇸 | [BL]
-  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🌐 Anycast-IP | 🇦🇺 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇨🇭 🇩🇪 🇱🇺 🇳🇱 🇸🇬 🇺🇸 | [BL]
-  - 🇺🇸 United States | 🌐 | [BL]
   - 🌐 Anycast-IP | 🇦🇹 🇸🇬 🇺🇸 | [BL]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [05d5a2fb]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [79e3ef7b]
-  - 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇨🇭 🇸🇬 🇺🇸 | [BL]
-  - 🇳🇱 The Netherlands | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇨🇭 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
-  default-selected: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
+  - 美国+罗德岛州普罗维登斯市布朗大学
+  default-selected: 🌐 Anycast-IP | 🇦🇹 🇸🇬 🇺🇸 | [BL]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  - 🇰🇿 Kazakhstan, Almaty | [BL]
-  - 🌐 Anycast-IP | 🇱🇺 | [BL]
-  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  - 🌐 Anycast-IP | 🇦🇹 🇩🇪 🇮🇩 🇸🇬 🇺🇸 | [BL]
-  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
-  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🌐 Anycast-IP | 🇦🇺 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇨🇭 🇩🇪 🇱🇺 🇳🇱 🇸🇬 🇺🇸 | [BL]
-  - 🇺🇸 United States | 🌐 | [BL]
   - 🌐 Anycast-IP | 🇦🇹 🇸🇬 🇺🇸 | [BL]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [05d5a2fb]
-  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL] [79e3ef7b]
-  - 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇨🇭 🇸🇬 🇺🇸 | [BL]
-  - 🇳🇱 The Netherlands | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇨🇭 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL]
-  - 🇳🇱 The Netherlands, Amsterdam | [BL]
+  - 美国+罗德岛州普罗维登斯市布朗大学
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
