@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070217 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070218 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,37 +10,24 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  port: 2096
-  network: ws
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [89da4972]
-  server: news.zoom.us
-  udp: true
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-  servername: specialforces.asia
+- udp: true
   tls: true
+  uuid: 17199980-6251-4e11-9e61-878a238b43d7
+  name: 🇺🇸 United States, Kansas City | [BL]
   type: vless
-- type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇹🇼 🇺🇸 | [BL]
-  server: 104.18.37.154
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
   network: ws
+  encryption: none
+  port: 443
   ws-opts:
+    path: /vless
     headers:
-      Host: xx.jimobenpao.com
+      Host: d76eob7wpy03j.cloudfront.net
+  client-fingerprint: chrome
+  server: 18.160.218.56
+  servername: d76eob7wpy03j.cloudfront.net
 - type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇯🇵 🇳🇱 🇸🇬 | [BL]
-  server: 104.18.9.55
+  name: 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇺🇸 | [BL]
+  server: 104.18.45.170
   port: 443
   udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -54,65 +41,7 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇺🇸 | [BL]
-  server: www.pcmag.com
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🌐 Anycast-IP | 🇮🇩 🇸🇬 🇹🇼 | [BL]
-  server: 188.164.248.18
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🌐 Anycast-IP | 🇦🇺 🇩🇪 🇮🇩 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  server: 172.67.67.89
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL]
-  server: 172.67.159.162
-  port: 443
-  udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  encryption: none
-  tls: true
-  servername: abibas.nl.eu.org
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-- type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇹🇼 | [BL]
+  name: 🌐 Anycast-IP | 🇦🇺 🇯🇵 🇹🇼 🇺🇸 | [BL]
   server: www.npmjs.com
   port: 443
   udp: true
@@ -120,58 +49,14 @@ proxies:
   encryption: none
   tls: true
   servername: xx.jimobenpao.com
-  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /
     headers:
       Host: xx.jimobenpao.com
 - type: vless
-  name: 🇺🇸 United States, Kansas City | [BL]
-  server: 18.160.218.56
-  port: 443
-  udp: true
-  uuid: 17199980-6251-4e11-9e61-878a238b43d7
-  encryption: none
-  tls: true
-  servername: d76eob7wpy03j.cloudfront.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: d76eob7wpy03j.cloudfront.net
-- type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇺🇸 | [BL]
-  server: 188.114.98.0
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  server: 141.193.213.20
-  port: 2096
-  udp: true
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  encryption: none
-  tls: true
-  servername: specialforces.asia
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-- type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 | [BL]
-  server: 172.66.193.56
+  name: 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇹🇼 | [BL]
+  server: cu.877774.xyz
   port: 443
   udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
@@ -185,56 +70,55 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [f6c7a933]
-  server: 141.193.213.20
-  port: 2096
+  name: 🌐 Anycast-IP | 🇸🇬 🇹🇼 🇺🇸 | [BL]
+  server: icook.hk
+  port: 443
   udp: true
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   encryption: none
   tls: true
-  servername: specialforces.asia
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- type: vless
+  name: 🇬🇧 United Kingdom, London | [BL]
+  server: 136.148.172.228
+  port: 443
+  udp: true
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  encryption: none
+  tls: true
+  servername: ad3b88t.se5.h1clayd.shop
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: specialforces.asia
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [89da4972]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇹🇼 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇯🇵 🇳🇱 🇸🇬 | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇮🇩 🇸🇬 🇹🇼 | [BL]
-  - 🌐 Anycast-IP | 🇦🇺 🇩🇪 🇮🇩 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  - 🇱🇺 Luxembourg, Bissen | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇹🇼 | [BL]
   - 🇺🇸 United States, Kansas City | [BL]
   - 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇺🇸 | [BL]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 | [BL]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [f6c7a933]
-  default-selected: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [89da4972]
+  - 🌐 Anycast-IP | 🇦🇺 🇯🇵 🇹🇼 🇺🇸 | [BL]
+  - 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇹🇼 | [BL]
+  - 🌐 Anycast-IP | 🇸🇬 🇹🇼 🇺🇸 | [BL]
+  - 🇬🇧 United Kingdom, London | [BL]
+  default-selected: 🇺🇸 United States, Kansas City | [BL]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [89da4972]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇹🇼 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇯🇵 🇳🇱 🇸🇬 | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇮🇩 🇸🇬 🇹🇼 | [BL]
-  - 🌐 Anycast-IP | 🇦🇺 🇩🇪 🇮🇩 🇰🇷 🇸🇬 🇺🇸 | [BL]
-  - 🇱🇺 Luxembourg, Bissen | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 🇹🇼 | [BL]
   - 🇺🇸 United States, Kansas City | [BL]
   - 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇺🇸 | [BL]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  - 🌐 Anycast-IP | 🇩🇪 🇮🇩 🇸🇬 | [BL]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [f6c7a933]
+  - 🌐 Anycast-IP | 🇦🇺 🇯🇵 🇹🇼 🇺🇸 | [BL]
+  - 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇹🇼 | [BL]
+  - 🌐 Anycast-IP | 🇸🇬 🇹🇼 🇺🇸 | [BL]
+  - 🇬🇧 United Kingdom, London | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
