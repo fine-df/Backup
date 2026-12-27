@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070219 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070220 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,66 +10,9 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- port: 443
-  type: vless
-  ws-opts:
-    path: /vless
-    headers:
-      Host: d76eob7wpy03j.cloudfront.net
-  encryption: none
-  client-fingerprint: chrome
-  name: 🇺🇸 United States, Kansas City | [BL]
-  servername: d76eob7wpy03j.cloudfront.net
-  udp: true
-  tls: true
-  uuid: 17199980-6251-4e11-9e61-878a238b43d7
-  network: ws
-  server: 18.160.218.56
 - type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  name: 🇺🇸 United States, Los Angeles | [BL]
   server: cf.meiqiu816.top
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  network: ws
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cfws
-- type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL] [6bcc88ba]
-  server: icook.tw
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-  server: 104.21.94.139
   port: 2083
   udp: true
   uuid: cf9b375b-0eff-4762-b312-1ed73c051940
@@ -83,108 +26,80 @@ proxies:
     headers:
       Host: cf.meiqiu816.top
 - type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 | [BL]
-  server: 172.66.0.118
-  port: 443
+  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  server: cf.meiqiu816.top
+  port: 2083
   udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
   encryption: none
   tls: true
-  servername: xx.jimobenpao.com
+  servername: cf.meiqiu816.top
+  network: ws
+  ws-opts:
+    path: /cfws
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [57acb34c]
+  server: 172.67.136.139
+  port: 2083
+  udp: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
+  tls: true
+  servername: cf.meiqiu816.top
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /
+    path: /cfws
     headers:
-      Host: xx.jimobenpao.com
+      Host: cf.meiqiu816.top
 - type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL] [41c98dcc]
-  server: 104.18.37.154
+  name: 🇺🇸 United States, Atlanta | [BL]
+  server: usa68.tcpdoor.net
   port: 443
   udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
   encryption: none
   tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
+  servername: usa68.tcpdoor.net
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
+    path: /ws
 - type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL]
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  name: 🇱🇺 Luxembourg, Bissen | [BL]
+  server: 172.67.159.162
   port: 443
   udp: true
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   encryption: none
   tls: true
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  servername: abibas.nl.eu.org
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /vless
+    path: /l33tLhx0SFASG4l9FERJ1g
     headers:
-      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
-- type: vless
-  name: 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇺🇸 | [BL]
-  server: 172.64.145.58
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
-- type: vless
-  name: 🌐 Anycast-IP | 🇦🇺 🇩🇪 🇯🇵 🇹🇼 🇺🇸 | [BL]
-  server: 104.21.90.210
-  port: 443
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  encryption: none
-  tls: true
-  servername: xx.jimobenpao.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States, Kansas City | [BL]
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  - 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL] [6bcc88ba]
-  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-  - 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL] [41c98dcc]
-  - 🇩🇪 Germany | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇦🇺 🇩🇪 🇯🇵 🇹🇼 🇺🇸 | [BL]
-  default-selected: 🇺🇸 United States, Kansas City | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL]
+  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  - 🇺🇸 United States | 🌐 | [BL] [57acb34c]
+  - 🇺🇸 United States, Atlanta | [BL]
+  - 🇱🇺 Luxembourg, Bissen | [BL]
+  default-selected: 🇺🇸 United States, Los Angeles | [BL]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States, Kansas City | [BL]
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
-  - 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL] [6bcc88ba]
-  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-  - 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇯🇵 🇸🇬 🇺🇸 | [BL] [41c98dcc]
-  - 🇩🇪 Germany | 🌐 | [BL]
-  - 🌐 Anycast-IP | 🇩🇪 🇸🇬 🇺🇸 | [BL]
-  - 🌐 Anycast-IP | 🇦🇺 🇩🇪 🇯🇵 🇹🇼 🇺🇸 | [BL]
+  - 🇺🇸 United States, Los Angeles | [BL]
+  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
+  - 🇺🇸 United States | 🌐 | [BL] [57acb34c]
+  - 🇺🇸 United States, Atlanta | [BL]
+  - 🇱🇺 Luxembourg, Bissen | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
