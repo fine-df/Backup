@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070220 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070221 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,9 +10,37 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
+- servername: abibas.nl.eu.org
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  network: ws
+  name: 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
+  client-fingerprint: firefox
+  server: 172.67.159.162
+  port: 443
+  encryption: none
+  udp: true
+  tls: true
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+  type: vless
 - type: vless
-  name: 🇺🇸 United States, Los Angeles | [BL]
+  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
   server: cf.meiqiu816.top
+  port: 2083
+  udp: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
+  tls: true
+  servername: cf.meiqiu816.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cfws
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
+  server: 104.21.94.139
   port: 2083
   udp: true
   uuid: cf9b375b-0eff-4762-b312-1ed73c051940
@@ -26,48 +54,23 @@ proxies:
     headers:
       Host: cf.meiqiu816.top
 - type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  network: ws
-  ws-opts:
-    path: /cfws
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [57acb34c]
-  server: 172.67.136.139
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-- type: vless
-  name: 🇺🇸 United States, Atlanta | [BL]
-  server: usa68.tcpdoor.net
+  name: 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  server: 172.67.159.162
   port: 443
   udp: true
-  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   encryption: none
   tls: true
-  servername: usa68.tcpdoor.net
-  client-fingerprint: firefox
+  servername: abibas.nl.eu.org
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
 - type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL]
-  server: 172.67.159.162
+  name: .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  server: 188.114.98.0
   port: 443
   udp: true
   uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
@@ -80,26 +83,59 @@ proxies:
     path: /l33tLhx0SFASG4l9FERJ1g
     headers:
       Host: abibas.nl.eu.org
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL]
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  udp: true
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  encryption: none
+  tls: true
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+- type: vless
+  name: 🇺🇸 United States, Washington D.C. | [BL]
+  server: 151.242.31.70
+  port: 52014
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  encryption: none
+  tls: true
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  network: tcp
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States, Los Angeles | [BL]
-  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  - 🇺🇸 United States | 🌐 | [BL] [57acb34c]
-  - 🇺🇸 United States, Atlanta | [BL]
-  - 🇱🇺 Luxembourg, Bissen | [BL]
-  default-selected: 🇺🇸 United States, Los Angeles | [BL]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇺🇸 United States, Washington D.C. | [BL]
+  default-selected: 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States, Los Angeles | [BL]
-  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  - 🇺🇸 United States | 🌐 | [BL] [57acb34c]
-  - 🇺🇸 United States, Atlanta | [BL]
-  - 🇱🇺 Luxembourg, Bissen | [BL]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  - .𖥔 ݁ ˖ִ🛸༄˖°. | [BL]
+  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇺🇸 United States, Washington D.C. | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
