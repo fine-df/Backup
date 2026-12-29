@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070226 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070227 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,83 +10,30 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-  type: vless
-  network: ws
-  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  server: cf.meiqiu816.top
-  encryption: none
-  port: 2083
-  servername: cf.meiqiu816.top
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  udp: true
-  tls: true
-- ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-  type: vless
-  network: ws
-  name: 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-  server: 104.21.94.139
-  encryption: none
-  port: 2083
-  client-fingerprint: chrome
-  servername: cf.meiqiu816.top
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  udp: true
-  tls: true
 - type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  server: cf.meiqiu816.top
-  port: 2083
+  name: 🇩🇪 Germany | 🌐 | [BL]
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
   udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
   encryption: none
   tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
   network: ws
   ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [57acb34c]
-  server: 172.67.136.139
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
+    path: /vless
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-  - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  - 🇺🇸 United States | 🌐 | [BL] [57acb34c]
-  default-selected: 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  - 🇩🇪 Germany | 🌐 | [BL]
+  default-selected: 🇩🇪 Germany | 🌐 | [BL]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
-  - 🇺🇸 United States | 🌐 | [BL] [cc96fdb1]
-  - 🇺🇸 United States | 🌐 | [BL] [57acb34c]
+  - 🇩🇪 Germany | 🌐 | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
