@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070224 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070225 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,18 +10,238 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- udp: true
-  servername: sw3.abyssguard.online
-  network: tcp
-  port: 8443
-  type: vless
-  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
+- servername: sw3.abyssguard.online
+  udp: true
   name: 🇸🇪 Sweden, Stockholm | [BL]
-  server: sw3.abyssguard.online
-  flow: xtls-rprx-vision
+  network: tcp
+  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
+  port: 8443
   tls: true
   client-fingerprint: qq
+  server: sw3.abyssguard.online
+  flow: xtls-rprx-vision
   encryption: none
+  type: vless
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  server: cf.meiqiu816.top
+  port: 2083
+  udp: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
+  tls: true
+  servername: cf.meiqiu816.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cfws
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  server: cf.meiqiu816.top
+  port: 2083
+  udp: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
+  tls: true
+  servername: cf.meiqiu816.top
+  network: ws
+  ws-opts:
+    path: /cfws
+    headers:
+      Host: cf.meiqiu816.top
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
+  server: 104.21.94.139
+  port: 2083
+  udp: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  encryption: none
+  tls: true
+  servername: cf.meiqiu816.top
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /cfws
+    headers:
+      Host: cf.meiqiu816.top
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [828eada2]
+  server: imaginary-warren.video-streams.org
+  port: 443
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  encryption: none
+  tls: true
+  servername: imaginary-warren.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: imaginary-warren.video-streams.org
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [72b17b68]
+  server: barbered-mattocks.video-streams.org
+  port: 443
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  encryption: none
+  tls: true
+  servername: barbered-mattocks.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: barbered-mattocks.video-streams.org
+- type: vless
+  name: 🇺🇸 United States | 🌐 | [BL] [f371d5d6]
+  server: adheres-scruple.quick-cdn.net
+  port: 443
+  udp: true
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  encryption: none
+  tls: true
+  servername: adheres-scruple.quick-cdn.net
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+- type: vless
+  name: 🇱🇺 Luxembourg, Bissen | [BL] [545d78cb]
+  server: 188.114.98.0
+  port: 443
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  encryption: none
+  tls: true
+  servername: abibas.nl.eu.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- type: vless
+  name: 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  server: 172.67.159.162
+  port: 443
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  encryption: none
+  tls: true
+  servername: abibas.nl.eu.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- type: vless
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
+  server: news.zoom.us
+  port: 2096
+  udp: true
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  encryption: none
+  tls: true
+  servername: specialforces.asia
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: specialforces.asia
+- type: vless
+  name: 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
+  server: 188.114.99.137
+  port: 443
+  udp: true
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  encryption: none
+  tls: true
+  servername: abibas.nl.eu.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- type: vless
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
+  server: 141.193.213.20
+  port: 2096
+  udp: true
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  encryption: none
+  tls: true
+  servername: specialforces.asia
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    headers:
+      Host: specialforces.asia
+- type: vless
+  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
+  server: news.zoom.us
+  port: 2096
+  udp: true
+  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  encryption: none
+  tls: true
+  servername: specialforces.asia
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: specialforces.asia
+- type: vless
+  name: 🇩🇪 Germany, Berlin | [BL] [b8ac8722]
+  server: de2.lalibobi.online
+  port: 443
+  udp: true
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  encryption: none
+  tls: true
+  servername: rheinmode.rtxownerez.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
+  network: tcp
+- type: vless
+  name: 🇫🇷 France, Roubaix | [BL]
+  server: wallweb-europe1-feri.orkant.dev
+  port: 443
+  udp: true
+  uuid: 5a35eab4-740e-49dd-851b-a48c1e7bd6d6
+  encryption: none
+  tls: true
+  servername: wallweb-europe1-feri.orkant.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /alf-ws-17b2
+    headers:
+      Host: wallweb-europe1-feri.orkant.dev
+- type: vless
+  name: 🇩🇪 Germany, Berlin | [BL] [f2b66aaa]
+  server: de2.lalibobi.online
+  port: 443
+  udp: true
+  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
+  encryption: none
+  tls: true
+  servername: rheinmode.rtxownerez.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+    short-id: 569eb4ca6edbd45f
 proxy-groups:
 - name: Fine
   type: select
@@ -29,11 +249,41 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇸🇪 Sweden, Stockholm | [BL]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
+  - 🇺🇸 United States | 🌐 | [BL] [828eada2]
+  - 🇺🇸 United States | 🌐 | [BL] [72b17b68]
+  - 🇺🇸 United States | 🌐 | [BL] [f371d5d6]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [545d78cb]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
+  - 🇩🇪 Germany, Berlin | [BL] [b8ac8722]
+  - 🇫🇷 France, Roubaix | [BL]
+  - 🇩🇪 Germany, Berlin | [BL] [f2b66aaa]
   default-selected: 🇸🇪 Sweden, Stockholm | [BL]
 - name: AUTO
   type: url-test
   proxies:
   - 🇸🇪 Sweden, Stockholm | [BL]
+  - 🇺🇸 United States | 🌐 | [BL] [329758ac]
+  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  - 🇺🇸 United States | 🌐 | [BL] [d5e28cef]
+  - 🇺🇸 United States | 🌐 | [BL] [828eada2]
+  - 🇺🇸 United States | 🌐 | [BL] [72b17b68]
+  - 🇺🇸 United States | 🌐 | [BL] [f371d5d6]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [545d78cb]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [05199530]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
+  - 🇱🇺 Luxembourg, Bissen | [BL] [8bfbf589]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
+  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
+  - 🇩🇪 Germany, Berlin | [BL] [b8ac8722]
+  - 🇫🇷 France, Roubaix | [BL]
+  - 🇩🇪 Germany, Berlin | [BL] [f2b66aaa]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
