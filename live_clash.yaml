@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070227 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070228 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -11,29 +11,98 @@ profile:
   store-selected: true
 proxies:
 - type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL]
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  name: 🇩🇪 Germany, Frankfurt am Main | [BL]
+  server: 104.21.46.87
   port: 443
   udp: true
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
   encryption: none
   tls: true
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  servername: lunex.zonexbest.xyz
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless
+    path: /Lunex
+    headers:
+      Host: lunex.zonexbest.xyz
+- type: vless
+  name: 🇵🇱 Poland, Warsaw | [BL]
+  server: plcdn-a1.msemse.ru
+  port: 443
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  encryption: none
+  tls: true
+  servername: plcdn-a1.msemse.ru
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  network: tcp
+- type: vmess
+  name: 🇩🇪 Germany, Frankfurt am Main | 🌐 | [BL]
+  server: 186.240.149.219
+  port: 80
+  uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  ws-opts:
+    headers:
+      Host: smarty.co.uk.elsherif123.online
+    path: /vmess
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [3993419e]
+  server: 194.156.26.13
+  port: 2083
+  udp: true
+  uuid: telegram-chaNNEL-probabblynot
+  encryption: none
+  tls: true
+  servername: Ovhgermany.faZeleXtremEisreaL.coM
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@probabblynot
+    headers:
+      Host: ovhgermany.fazelextremeisreal.com
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [ef749164]
+  server: 192.144.19.51
+  port: 2083
+  udp: true
+  uuid: telegram-chaNNEL-probabblynot
+  encryption: none
+  tls: true
+  servername: Ovhgermany.faZeleXtremEisreaL.coM
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@probabblynot
+    headers:
+      Host: ovhgermany.fazelextremeisreal.com
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇩🇪 Germany | 🌐 | [BL]
-  default-selected: 🇩🇪 Germany | 🌐 | [BL]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇵🇱 Poland, Warsaw | [BL]
+  - 🇩🇪 Germany, Frankfurt am Main | 🌐 | [BL]
+  - 🇩🇪 Germany | 🌐 | [BL] [3993419e]
+  - 🇩🇪 Germany | 🌐 | [BL] [ef749164]
+  default-selected: 🇩🇪 Germany, Frankfurt am Main | [BL]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇩🇪 Germany | 🌐 | [BL]
+  - 🇩🇪 Germany, Frankfurt am Main | [BL]
+  - 🇵🇱 Poland, Warsaw | [BL]
+  - 🇩🇪 Germany, Frankfurt am Main | 🌐 | [BL]
+  - 🇩🇪 Germany | 🌐 | [BL] [3993419e]
+  - 🇩🇪 Germany | 🌐 | [BL] [ef749164]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
