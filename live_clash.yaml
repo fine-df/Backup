@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070229 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070230 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,315 +10,113 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- udp: true
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [d2952a7e]
-  network: ws
-  server: 104.21.46.87
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
-  port: 443
-  servername: lunex.zonexbest.xyz
-  tls: true
-  ws-opts:
-    path: /Lunex
-    headers:
-      Host: lunex.zonexbest.xyz
-  type: vless
-  encryption: none
-  client-fingerprint: chrome
-- udp: true
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-  name: 🇵🇱 Poland, Warsaw | [BL] [8650e19d]
-  network: tcp
-  flow: xtls-rprx-vision
-  server: plcdn-a1.msemse.ru
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  port: 443
-  servername: plcdn-a1.msemse.ru
-  tls: true
-  type: vless
-  encryption: none
-  client-fingerprint: firefox
-- udp: true
-  name: 🇩🇪 Germany | 🌐 | [BL] [3993419e]
-  network: ws
-  server: 194.156.26.13
-  uuid: telegram-chaNNEL-probabblynot
-  port: 2083
-  servername: Ovhgermany.faZeleXtremEisreaL.coM
-  tls: true
-  ws-opts:
-    path: /@probabblynot
-    headers:
-      Host: ovhgermany.fazelextremeisreal.com
-  type: vless
-  encryption: none
-  client-fingerprint: chrome
-- udp: true
-  name: 🇩🇪 Germany | 🌐 | [BL] [ef749164]
-  network: ws
-  server: 192.144.19.51
-  uuid: telegram-chaNNEL-probabblynot
-  port: 2083
-  servername: Ovhgermany.faZeleXtremEisreaL.coM
-  tls: true
-  ws-opts:
-    path: /@probabblynot
-    headers:
-      Host: ovhgermany.fazelextremeisreal.com
-  type: vless
-  encryption: none
-  client-fingerprint: chrome
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
+- name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
   servername: cf.meiqiu816.top
+  server: cf.meiqiu816.top
+  udp: true
+  tls: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  type: vless
+  port: 2083
   network: ws
+  encryption: none
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
+- name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   servername: cf.meiqiu816.top
+  server: cf.meiqiu816.top
+  udp: true
+  tls: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  type: vless
+  port: 2083
   network: ws
+  encryption: none
   ws-opts:
     path: /cfws
-- type: vless
+- client-fingerprint: chrome
   name: 🇺🇸 United States | 🌐 | [BL] [a6234298]
-  server: 188.114.99.137
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
   servername: cf.meiqiu816.top
-  client-fingerprint: chrome
+  server: 188.114.99.137
+  udp: true
+  tls: true
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
+  type: vless
+  port: 2083
   network: ws
+  encryption: none
   ws-opts:
     path: /cfws
     headers:
       Host: cf.meiqiu816.top
 - type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  server: 141.193.213.20
-  port: 2096
+  name: 🇫🇷 France | 🌐 | [BL] [5eb60110]
+  server: 3.173.53.133
+  port: 443
   udp: true
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
+  uuid: ca4281a7-6331-4c16-ad73-482aa56d47e6
   encryption: none
   tls: true
-  servername: specialforces.asia
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
-  server: news.zoom.us
-  port: 2096
-  udp: true
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  encryption: none
-  tls: true
-  servername: specialforces.asia
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: specialforces.asia
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
-  server: news.zoom.us
-  port: 2096
-  udp: true
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  encryption: none
-  tls: true
-  servername: specialforces.asia
+  servername: d14jyezfrcyf60.cloudfront.net
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: specialforces.asia
+      Host: d14jyezfrcyf60.cloudfront.net
 - type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
-  server: 172.67.159.162
+  name: 🇫🇷 France | 🌐 | [BL] [81058081]
+  server: 3.173.53.133
   port: 443
   udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  uuid: ca4281a7-6331-4c16-ad73-482aa56d47e6
   encryption: none
   tls: true
-  servername: abibas.nl.eu.org
+  servername: d14jyezfrcyf60.cloudfront.net
   client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
+    path: /
     headers:
-      Host: abibas.nl.eu.org
+      Host: d14jyezfrcyf60.cloudfront.net
 - type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [eb245a3e]
-  server: 188.114.99.0
+  name: 🇨🇭 Switzerland, Plan-les-Ouates | [BL]
+  server: 159.246.55.74
   port: 443
   udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  uuid: 50414e45-4c5f-5a45-5553-ca08892fc8a4
   encryption: none
   tls: true
-  servername: abibas.nl.eu.org
-  client-fingerprint: firefox
+  servername: luzj8qe5u6zs.sahmad90128.workers.dev
   network: ws
   ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
+    path: /stream/PANEL_ZEUS/ca08892fc8a4/loc-0
     headers:
-      Host: abibas.nl.eu.org
-- type: vless
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [2516d3dc]
-  server: 104.21.46.87
-  port: 443
-  udp: true
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
-  encryption: none
-  tls: true
-  servername: lunex.zonexbest.xyz
-  network: ws
-  ws-opts:
-    path: /Lunex
-    headers:
-      Host: lunex.zonexbest.xyz
-- type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [a3ea1583]
-  server: 188.114.98.0
-  port: 443
-  udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  encryption: none
-  tls: true
-  servername: abibas.nl.eu.org
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-- type: vless
-  name: 🇵🇱 Poland, Warsaw | [BL] [3e364f5d]
-  server: plcdn-a1.msemse.ru
-  port: 443
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  encryption: none
-  tls: true
-  servername: plcdn-a1.msemse.ru
-  flow: xtls-rprx-vision
-  client-fingerprint: random
-  reality-opts:
-    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
-    short-id: 58b281371fb21d07
-- type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL] [608966d4]
-  server: 155.212.240.34
-  port: 2083
-  udp: true
-  uuid: telegram-chaNNEL-probabblynot
-  encryption: none
-  tls: true
-  servername: Ovhgermany.faZeleXtremEisreaL.coM
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@probabblynot
-    headers:
-      Host: ovhgermany.fazelextremeisreal.com
-- type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL] [a4f17d36]
-  server: 192.144.19.236
-  port: 2083
-  udp: true
-  uuid: telegram-chaNNEL-probabblynot
-  encryption: none
-  tls: true
-  servername: Ovhgermany.faZeleXtremEisreaL.coM
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@probabblynot
-    headers:
-      Host: ovhgermany.fazelextremeisreal.com
-- type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL] [8a1c4969]
-  server: 192.144.19.35
-  port: 2083
-  udp: true
-  uuid: telegram-chaNNEL-probabblynot
-  encryption: none
-  tls: true
-  servername: Ovhgermany.faZeleXtremEisreaL.coM
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@probabblynot
-    headers:
-      Host: ovhgermany.fazelextremeisreal.com
+      Host: luzj8qe5u6zs.sahmad90128.workers.dev
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [d2952a7e]
-  - 🇵🇱 Poland, Warsaw | [BL] [8650e19d]
-  - 🇩🇪 Germany | 🌐 | [BL] [3993419e]
-  - 🇩🇪 Germany | 🌐 | [BL] [ef749164]
   - 🇺🇸 United States | 🌐 | [BL] [0845799c]
   - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   - 🇺🇸 United States | 🌐 | [BL] [a6234298]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [eb245a3e]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [2516d3dc]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [a3ea1583]
-  - 🇵🇱 Poland, Warsaw | [BL] [3e364f5d]
-  - 🇩🇪 Germany | 🌐 | [BL] [608966d4]
-  - 🇩🇪 Germany | 🌐 | [BL] [a4f17d36]
-  - 🇩🇪 Germany | 🌐 | [BL] [8a1c4969]
-  default-selected: 🇩🇪 Germany, Frankfurt am Main | [BL] [d2952a7e]
+  - 🇫🇷 France | 🌐 | [BL] [5eb60110]
+  - 🇫🇷 France | 🌐 | [BL] [81058081]
+  - 🇨🇭 Switzerland, Plan-les-Ouates | [BL]
+  default-selected: 🇺🇸 United States | 🌐 | [BL] [0845799c]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [d2952a7e]
-  - 🇵🇱 Poland, Warsaw | [BL] [8650e19d]
-  - 🇩🇪 Germany | 🌐 | [BL] [3993419e]
-  - 🇩🇪 Germany | 🌐 | [BL] [ef749164]
   - 🇺🇸 United States | 🌐 | [BL] [0845799c]
   - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
   - 🇺🇸 United States | 🌐 | [BL] [a6234298]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [eb245a3e]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [2516d3dc]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [a3ea1583]
-  - 🇵🇱 Poland, Warsaw | [BL] [3e364f5d]
-  - 🇩🇪 Germany | 🌐 | [BL] [608966d4]
-  - 🇩🇪 Germany | 🌐 | [BL] [a4f17d36]
-  - 🇩🇪 Germany | 🌐 | [BL] [8a1c4969]
+  - 🇫🇷 France | 🌐 | [BL] [5eb60110]
+  - 🇫🇷 France | 🌐 | [BL] [81058081]
+  - 🇨🇭 Switzerland, Plan-les-Ouates | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
