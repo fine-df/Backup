@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070230 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070231 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,113 +10,33 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  servername: cf.meiqiu816.top
-  server: cf.meiqiu816.top
-  udp: true
-  tls: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
-  port: 2083
-  network: ws
-  encryption: none
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-- name: 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  servername: cf.meiqiu816.top
-  server: cf.meiqiu816.top
-  udp: true
-  tls: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
-  port: 2083
-  network: ws
-  encryption: none
-  ws-opts:
-    path: /cfws
-- client-fingerprint: chrome
-  name: 🇺🇸 United States | 🌐 | [BL] [a6234298]
-  servername: cf.meiqiu816.top
-  server: 188.114.99.137
-  udp: true
-  tls: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  type: vless
-  port: 2083
-  network: ws
-  encryption: none
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
 - type: vless
-  name: 🇫🇷 France | 🌐 | [BL] [5eb60110]
-  server: 3.173.53.133
+  name: 🇪🇸 Spain, Madrid | [BL]
+  server: escdn-a1.msemse.ru
   port: 443
   udp: true
-  uuid: ca4281a7-6331-4c16-ad73-482aa56d47e6
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   encryption: none
   tls: true
-  servername: d14jyezfrcyf60.cloudfront.net
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d14jyezfrcyf60.cloudfront.net
-- type: vless
-  name: 🇫🇷 France | 🌐 | [BL] [81058081]
-  server: 3.173.53.133
-  port: 443
-  udp: true
-  uuid: ca4281a7-6331-4c16-ad73-482aa56d47e6
-  encryption: none
-  tls: true
-  servername: d14jyezfrcyf60.cloudfront.net
+  servername: cache2-mad1.steamcontent.com
+  flow: xtls-rprx-vision
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d14jyezfrcyf60.cloudfront.net
-- type: vless
-  name: 🇨🇭 Switzerland, Plan-les-Ouates | [BL]
-  server: 159.246.55.74
-  port: 443
-  udp: true
-  uuid: 50414e45-4c5f-5a45-5553-ca08892fc8a4
-  encryption: none
-  tls: true
-  servername: luzj8qe5u6zs.sahmad90128.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/ca08892fc8a4/loc-0
-    headers:
-      Host: luzj8qe5u6zs.sahmad90128.workers.dev
+  reality-opts:
+    public-key: 6Rsny92BIrTdJ5B-ulcFeBkVpMkRvhygYUKgqjyowGc
+    short-id: 3934f1af744c49b9
+  network: tcp
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  - 🇺🇸 United States | 🌐 | [BL] [a6234298]
-  - 🇫🇷 France | 🌐 | [BL] [5eb60110]
-  - 🇫🇷 France | 🌐 | [BL] [81058081]
-  - 🇨🇭 Switzerland, Plan-les-Ouates | [BL]
-  default-selected: 🇺🇸 United States | 🌐 | [BL] [0845799c]
+  - 🇪🇸 Spain, Madrid | [BL]
+  default-selected: 🇪🇸 Spain, Madrid | [BL]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🇺🇸 United States | 🌐 | [BL] [e19cab8c]
-  - 🇺🇸 United States | 🌐 | [BL] [a6234298]
-  - 🇫🇷 France | 🌐 | [BL] [5eb60110]
-  - 🇫🇷 France | 🌐 | [BL] [81058081]
-  - 🇨🇭 Switzerland, Plan-les-Ouates | [BL]
+  - 🇪🇸 Spain, Madrid | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
