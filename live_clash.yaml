@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070233 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070234 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,48 +10,60 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- type: vless
-  tls: true
-  flow: xtls-rprx-vision
-  name: 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
-  servername: www.microsoft.com
-  reality-opts:
+- reality-opts:
     public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
     short-id: d6cd640b1c990d5a
-  client-fingerprint: firefox
-  encryption: none
-  udp: true
-  port: 443
-  server: 216.167.91.169
   uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
-- type: vless
-  tls: true
-  flow: xtls-rprx-vision
-  name: 🇺🇸 United States, Los Angeles | [BL] [5af6033e]
-  servername: www.microsoft.com
-  reality-opts:
-    public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
-    short-id: 6b15fd7d569bef61
-  client-fingerprint: firefox
-  encryption: none
-  udp: true
   port: 443
-  server: 23.238.36.72
-  uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
-- type: vless
-  tls: true
+  udp: true
+  client-fingerprint: firefox
+  name: 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
   flow: xtls-rprx-vision
-  name: 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
+  encryption: none
+  type: vless
+  server: 216.167.91.169
+  tls: true
   servername: www.microsoft.com
-  reality-opts:
+- reality-opts:
     public-key: fg-XY1q5pghsGYiwtFb0YHAbciKUb4SztShK12iJVXU
     short-id: 73d5253c134b7f70
-  client-fingerprint: firefox
-  encryption: none
-  udp: true
-  port: 443
-  server: 204.152.208.75
   uuid: 39e0897b-2a25-4c76-844c-4daa8b0ad9f3
+  port: 443
+  udp: true
+  client-fingerprint: firefox
+  name: 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
+  flow: xtls-rprx-vision
+  encryption: none
+  type: vless
+  server: 204.152.208.75
+  tls: true
+  servername: www.microsoft.com
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  udp: true
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  encryption: none
+  tls: true
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+- type: vless
+  name: 🇩🇪 Germany | 🌐 | [BL] [2b8fd6c4]
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  port: 443
+  udp: true
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  encryption: none
+  tls: true
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  network: ws
+  ws-opts:
+    path: /vless
 proxy-groups:
 - name: Fine
   type: select
@@ -59,15 +71,17 @@ proxy-groups:
   - AUTO
   - DIRECT
   - 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
-  - 🇺🇸 United States, Los Angeles | [BL] [5af6033e]
   - 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
+  - 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
+  - 🇩🇪 Germany | 🌐 | [BL] [2b8fd6c4]
   default-selected: 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
 - name: AUTO
   type: url-test
   proxies:
   - 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
-  - 🇺🇸 United States, Los Angeles | [BL] [5af6033e]
   - 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
+  - 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
+  - 🇩🇪 Germany | 🌐 | [BL] [2b8fd6c4]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
