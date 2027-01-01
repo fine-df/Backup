@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070232 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070233 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -11,345 +11,63 @@ profile:
   store-selected: true
 proxies:
 - type: vless
-  name: 🇺🇸 United States, Los Angeles | [BL] [cc96fdb1]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
   tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  server: cf.meiqiu816.top
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  network: ws
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [57acb34c]
-  server: 172.67.136.139
-  port: 2083
-  udp: true
-  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
-  encryption: none
-  tls: true
-  servername: cf.meiqiu816.top
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /cfws
-    headers:
-      Host: cf.meiqiu816.top
-- type: vless
-  name: 🇺🇸 United States | 🌐 | [BL] [948937fc]
-  server: 95.169.5.53
-  port: 443
-  udp: true
-  uuid: 97375bf7-8692-417e-bf97-96868001d593
-  encryption: none
-  tls: true
-  servername: luna.llmrelay.ai
   flow: xtls-rprx-vision
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: WlhMv-VLz_0hZTD8Bs3cbQYeKzWRnjIvInNKC6hFMQU
-    short-id: e04e5bd35eda1b07
-- type: vless
   name: 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
-  server: 216.167.91.169
-  port: 443
-  udp: true
-  uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
-  encryption: none
-  tls: true
   servername: www.microsoft.com
-  flow: xtls-rprx-vision
-  client-fingerprint: firefox
   reality-opts:
     public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
     short-id: d6cd640b1c990d5a
-- type: vless
-  name: 🇺🇸 United States, Los Angeles | [BL] [5af6033e]
-  server: 23.238.36.72
-  port: 443
-  udp: true
-  uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
-  encryption: none
-  tls: true
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
   client-fingerprint: firefox
+  encryption: none
+  udp: true
+  port: 443
+  server: 216.167.91.169
+  uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
+- type: vless
+  tls: true
+  flow: xtls-rprx-vision
+  name: 🇺🇸 United States, Los Angeles | [BL] [5af6033e]
+  servername: www.microsoft.com
   reality-opts:
     public-key: bOtgtp93iOasGrybAzLs50xivbZWbmReT2zD7k7-G10
     short-id: 6b15fd7d569bef61
-- type: vless
-  name: 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
-  server: 204.152.208.75
-  port: 443
-  udp: true
-  uuid: 39e0897b-2a25-4c76-844c-4daa8b0ad9f3
-  encryption: none
-  tls: true
-  servername: www.microsoft.com
-  flow: xtls-rprx-vision
   client-fingerprint: firefox
+  encryption: none
+  udp: true
+  port: 443
+  server: 23.238.36.72
+  uuid: 05618594-885a-4c9d-91f2-39e3c59a597d
+- type: vless
+  tls: true
+  flow: xtls-rprx-vision
+  name: 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
+  servername: www.microsoft.com
   reality-opts:
     public-key: fg-XY1q5pghsGYiwtFb0YHAbciKUb4SztShK12iJVXU
     short-id: 73d5253c134b7f70
-- type: vless
-  name: 🇺🇸 United States, Santa Clara | [BL]
-  server: webdisk.jaggyslawa.org
-  port: 443
-  udp: true
-  uuid: b62e3646-b84d-443c-9c94-718b646502e0
-  encryption: none
-  tls: true
-  servername: www.foxsports.com
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: zfsjt2A8ur0qHWIuCG7F9W4wZN3VTuL6fkTljC-9R0s
-    short-id: dda5f542d835
-  network: tcp
-- type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [414d1f7a]
-  server: 172.67.159.162
-  port: 443
-  udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  encryption: none
-  tls: true
-  servername: abibas.nl.eu.org
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-- type: vless
-  name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
-  server: 104.17.70.206
-  port: 8443
-  udp: true
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  encryption: none
-  tls: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  client-fingerprint: '360'
-  network: ws
-  ws-opts:
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- type: vless
-  name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9c4e68f1]
-  server: 104.17.70.206
-  port: 8443
-  udp: true
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  encryption: none
-  tls: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- type: vless
-  name: 🇸🇬 Singapore, Singapore | 🌐 | [BL] [e4075fa6]
-  server: 172.66.40.229
-  port: 2096
-  udp: true
-  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
-  encryption: none
-  tls: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  server: 141.193.213.20
-  port: 2096
-  udp: true
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  encryption: none
-  tls: true
-  servername: specialforces.asia
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    headers:
-      Host: specialforces.asia
-- type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [545d78cb]
-  server: 188.114.98.0
-  port: 443
-  udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  encryption: none
-  tls: true
-  servername: abibas.nl.eu.org
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
-  server: news.zoom.us
-  port: 2096
-  udp: true
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  encryption: none
-  tls: true
-  servername: specialforces.asia
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: specialforces.asia
-- type: vless
-  name: 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
-  server: news.zoom.us
-  port: 2096
-  udp: true
-  uuid: 76fbf097-5e11-4d39-9cb5-838960308c98
-  encryption: none
-  tls: true
-  servername: specialforces.asia
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: specialforces.asia
-- type: vless
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [2516d3dc]
-  server: 104.21.46.87
-  port: 443
-  udp: true
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
   encryption: none
-  tls: true
-  servername: lunex.zonexbest.xyz
-  network: ws
-  ws-opts:
-    path: /Lunex
-    headers:
-      Host: lunex.zonexbest.xyz
-- type: vless
-  name: 🇩🇪 Germany, Frankfurt am Main | [BL] [d2952a7e]
-  server: 104.21.46.87
-  port: 443
   udp: true
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
-  encryption: none
-  tls: true
-  servername: lunex.zonexbest.xyz
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Lunex
-    headers:
-      Host: lunex.zonexbest.xyz
-- type: vless
-  name: 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
-  server: 172.67.159.162
   port: 443
-  udp: true
-  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-  encryption: none
-  tls: true
-  servername: abibas.nl.eu.org
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /l33tLhx0SFASG4l9FERJ1g
-    headers:
-      Host: abibas.nl.eu.org
-- type: vless
-  name: 🇹🇼 Taiwan, Taipei | [BL]
-  server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
-  port: 443
-  udp: true
-  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
-  encryption: none
-  tls: true
-  servername: www.blender.org
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
-    short-id: afefc2e3
-  network: tcp
+  server: 204.152.208.75
+  uuid: 39e0897b-2a25-4c76-844c-4daa8b0ad9f3
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States, Los Angeles | [BL] [cc96fdb1]
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🇺🇸 United States | 🌐 | [BL] [57acb34c]
-  - 🇺🇸 United States | 🌐 | [BL] [948937fc]
   - 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
   - 🇺🇸 United States, Los Angeles | [BL] [5af6033e]
   - 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
-  - 🇺🇸 United States, Santa Clara | [BL]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [414d1f7a]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9c4e68f1]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [e4075fa6]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [545d78cb]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [2516d3dc]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [d2952a7e]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
-  - 🇹🇼 Taiwan, Taipei | [BL]
-  default-selected: 🇺🇸 United States, Los Angeles | [BL] [cc96fdb1]
+  default-selected: 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States, Los Angeles | [BL] [cc96fdb1]
-  - 🇺🇸 United States | 🌐 | [BL] [0845799c]
-  - 🇺🇸 United States | 🌐 | [BL] [57acb34c]
-  - 🇺🇸 United States | 🌐 | [BL] [948937fc]
   - 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
   - 🇺🇸 United States, Los Angeles | [BL] [5af6033e]
   - 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
-  - 🇺🇸 United States, Santa Clara | [BL]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [414d1f7a]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9d9f2b89]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [9c4e68f1]
-  - 🇸🇬 Singapore, Singapore | 🌐 | [BL] [e4075fa6]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [7846ce50]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [545d78cb]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [2f6fc1c9]
-  - 🇸🇬 Singapore, Singapore (Outram) | 🌐 | [BL] [5242b0e7]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [2516d3dc]
-  - 🇩🇪 Germany, Frankfurt am Main | [BL] [d2952a7e]
-  - 🇱🇺 Luxembourg, Bissen | [BL] [efea1378]
-  - 🇹🇼 Taiwan, Taipei | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
