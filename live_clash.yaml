@@ -1,4 +1,4 @@
-# fine-clash-unified-v3 | fine-clash-version:20261015070234 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
+# fine-clash-unified-v3 | fine-clash-version:20261015070235 | Fine=validated-pool | CN->DIRECT | MATCH->Fine
 mixed-port: 7890
 allow-lan: true
 bind-address: '*'
@@ -10,78 +10,49 @@ tcp-concurrent: true
 profile:
   store-selected: true
 proxies:
-- reality-opts:
-    public-key: BwbIjnL51uMHllelEScL3Z3ElRhF9p5y-yD61OQ-lVU
-    short-id: d6cd640b1c990d5a
-  uuid: 31c94baf-cd77-41e0-b170-f1de6ae3d15c
-  port: 443
-  udp: true
-  client-fingerprint: firefox
-  name: 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
-  flow: xtls-rprx-vision
-  encryption: none
-  type: vless
-  server: 216.167.91.169
-  tls: true
-  servername: www.microsoft.com
-- reality-opts:
-    public-key: fg-XY1q5pghsGYiwtFb0YHAbciKUb4SztShK12iJVXU
-    short-id: 73d5253c134b7f70
-  uuid: 39e0897b-2a25-4c76-844c-4daa8b0ad9f3
-  port: 443
-  udp: true
-  client-fingerprint: firefox
-  name: 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
-  flow: xtls-rprx-vision
-  encryption: none
-  type: vless
-  server: 204.152.208.75
-  tls: true
-  servername: www.microsoft.com
 - type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  name: 🌐 Anycast-IP | 🇱🇺 | [BL]
+  server: 188.114.99.0
   port: 443
   udp: true
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
   encryption: none
   tls: true
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  servername: abibas.nl.eu.org
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless
+    path: /l33tLhx0SFASG4l9FERJ1g
     headers:
-      Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+      Host: abibas.nl.eu.org
 - type: vless
-  name: 🇩🇪 Germany | 🌐 | [BL] [2b8fd6c4]
-  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  name: 🇩🇪 Germany, Eschborn | [BL]
+  server: cdn.id.supercell.com
   port: 443
   udp: true
-  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  uuid: c77f2931-db22-4823-b9f8-492b2d8b622c
   encryption: none
   tls: true
-  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  servername: dm7i0711dbuto.cloudfront.net
   network: ws
   ws-opts:
-    path: /vless
+    path: /f245f1863fca206ceacb5895
+    headers:
+      Host: dm7i0711dbuto.cloudfront.net
 proxy-groups:
 - name: Fine
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
-  - 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
-  - 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
-  - 🇩🇪 Germany | 🌐 | [BL] [2b8fd6c4]
-  default-selected: 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
+  - 🌐 Anycast-IP | 🇱🇺 | [BL]
+  - 🇩🇪 Germany, Eschborn | [BL]
+  default-selected: 🌐 Anycast-IP | 🇱🇺 | [BL]
 - name: AUTO
   type: url-test
   proxies:
-  - 🇺🇸 United States, Los Angeles | [BL] [4561ff4d]
-  - 🇺🇸 United States, Los Angeles | [BL] [6f0fc968]
-  - 🇩🇪 Germany | 🌐 | [BL] [70510c3c]
-  - 🇩🇪 Germany | 🌐 | [BL] [2b8fd6c4]
+  - 🌐 Anycast-IP | 🇱🇺 | [BL]
+  - 🇩🇪 Germany, Eschborn | [BL]
   url: https://play.google.com/store
   interval: 900
   timeout: 8000
